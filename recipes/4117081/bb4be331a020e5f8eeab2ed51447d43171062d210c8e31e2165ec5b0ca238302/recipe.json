@@ -1,0 +1,55 @@
+{
+"format": 2,
+"mod": "2242",
+"archive": "2242-5321-Wolverine Lobby Movie-2242-1-0-1741339804.rar",
+"archive_sha256": "bb4be331a020e5f8eeab2ed51447d43171062d210c8e31e2165ec5b0ca238302",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"WolverineLobbyMovie_Fixed_9999999_P.pak",
+"WolverineLobbyMovie_Fixed_9999999_P.ucas",
+"WolverineLobbyMovie_Fixed_9999999_P.utoc",
+"WolverineLobbyMovie_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"WolverineLobbyMovie_9999999_P.pak"
+]
+},
+"source": "WolverineLobbyMovie_9999999_P",
+"category": "other",
+"output": "WolverineLobbyMovie_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Movies/LoginAndLobby/LobbyLoop/LobbyLoop.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Movies/LoginAndLobby/LobbyLoop/LobbyLoop.uasset",
+"sha256": "623a96a84fddec9518facc2a45161e01a0fda0dc41630b877d5121ef58aaec01"
+},
+{
+"file": "Marvel/Content/Marvel/Movies/LoginAndLobby/LobbyLoop/LobbyLoop.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Movies/LoginAndLobby/LobbyLoop/LobbyLoop.uexp",
+"sha256": "0a1aa8724bc399568d76620153c4740a552ee7f957a82cb2c1a26bb2d6f255dd"
+},
+{
+"file": "Marvel/Content/Marvel/Movies/LoginAndLobby/LobbyLoop/S1_LobbyLoop.mp4",
+"op": "same",
+"from": "Marvel/Content/Marvel/Movies/LoginAndLobby/LobbyLoop/S1_LobbyLoop.mp4",
+"sha256": "884ebd9ddbb004ab07621496430d30097362429a0c913fe66b7418423b4585b2"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

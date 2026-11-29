@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "7915",
+"archive": "7915-27343-BalatroGambitSFX File Season 9 7915 2 2026-07-10T15-01Z 5XuOPYaT0.rar",
+"archive_sha256": "d0cd612094e1494673537f5c106a6b8ec7bf4b44d92391d9ef96d5b7b344c0c4",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"BalatroGambitSFX_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"BalatroGambitSFX_9999999_P.pak"
+]
+},
+"source": "BalatroGambitSFX_9999999_P",
+"category": "audio",
+"output": "BalatroGambitSFX_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/bnk_sfx_1058001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/bnk_sfx_1058001.bnk",
+"blob": "6abdaa39a3b313bd.bsdiff",
+"sha256": "273b8566aa6063f70d9b48f4aa36a85b16545e7dbe508366979885859f61198f",
+"size": 14044182
+},
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1058001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1058001.bnk",
+"blob": "8f990a005195998f.bsdiff",
+"sha256": "c7103fe97b46ba5d35ce1a455fcf2746e0c8205da474d4f5b87899f54034096d",
+"size": 1143563
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

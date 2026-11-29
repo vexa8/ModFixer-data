@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "12247",
+"archive": "12247-36978-Deadpool I'M NOT Picking You SilenceHoverAudio 12247 1.1 2026-10-06T04-54Z iB7AW4eIF.zip",
+"archive_sha256": "4efa670f9f1a644a54d874639ba7ed0e5cdf982b08a050c90047c1a1b79e29fd",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Deadpool-I_m_NOT_picking_you_SilenceHoverAudio_v1_1_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Deadpool-I'm NOT picking you_SilenceHoverAudio_v1.1_9999999_P.pak"
+]
+},
+"source": "Deadpool-I'm NOT picking you_SilenceHoverAudio_v1.1_9999999_P",
+"category": "audio",
+"output": "Deadpool-I_m_NOT_picking_you_SilenceHoverAudio_v1_1_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "8c5a6d0fe9f78b21fede34e80299f076ac2bc9d04c7071c3235dea394b4255b0",
+"size": 2217055
+}
+]
+}
+}
+}

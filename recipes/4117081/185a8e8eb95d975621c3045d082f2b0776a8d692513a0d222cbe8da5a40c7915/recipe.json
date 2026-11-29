@@ -1,0 +1,86 @@
+{
+"format": 2,
+"mod": "5325",
+"archive": "5325-13516-Broly-5325-1-1766017046.7z",
+"archive_sha256": "185a8e8eb95d975621c3045d082f2b0776a8d692513a0d222cbe8da5a40c7915",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Broly_Hulk_Fixed_9999999_P.pak",
+"Broly_Hulk_Fixed_9999999_P.ucas",
+"Broly_Hulk_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Broly Hulk_9999999_P.utoc",
+"Broly Hulk_9999999_P.ucas",
+"Broly Hulk_9999999_P.pak"
+]
+},
+"source": "Broly Hulk_9999999_P",
+"category": "mesh+texture+material",
+"output": "Broly_Hulk_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1011/1011001/Materials/1012/BrolyBody.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1011/1011001/Materials/1012/BrolyBody.uasset",
+"blob": "4a3c9f8fb67fd6b5.bsdiff",
+"sha256": "750e53689d01b4995dc01522a2aa32a81f9d6990f885447c9a1a2ce3be858ee1",
+"size": 1827
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1011/1011001/Materials/1012/BrolyBody.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1011/1011001/Materials/1012/BrolyBody.uexp",
+"sha256": "9d5b6c5e5dc2ca029472229e56657fae155d124463eb208e8f3968964073cc24"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1011/1011001/Meshes/10111/SK_10111_1011001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1011/1011001/Meshes/10111/SK_10111_1011001.uasset",
+"blob": "5e59fdddc9194748.bsdiff",
+"sha256": "688c1eb8e29d3d1a848cc7a1b84d8f6c1982b5dbffd5f419535396d2ae017b33",
+"size": 13358
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1011/1011001/Meshes/10111/SK_10111_1011001.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1011/1011001/Meshes/10111/SK_10111_1011001.uexp",
+"sha256": "520d344059e380bbf8ecaed6326ee3cee83b5e34ac463b07c91771291b22acb0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1011/1011001/Meshes/10111/SK_10111_1011001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1011/1011001/Meshes/10111/SK_10111_1011001_Lobby.uasset",
+"blob": "e8b07a15ff9b52ab.bsdiff",
+"sha256": "18734fe9245422b8af22d303a0d9e407be478d21bbb9899a9175eac206e9b292",
+"size": 13519
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1011/1011001/Meshes/10111/SK_10111_1011001_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1011/1011001/Meshes/10111/SK_10111_1011001_Lobby.uexp",
+"sha256": "520d344059e380bbf8ecaed6326ee3cee83b5e34ac463b07c91771291b22acb0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1011/1011001/Textures/1012/Atlas_00001.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1011/1011001/Textures/1012/Atlas_00001.uasset",
+"sha256": "dc153a91c17a85279d48d2ebb355de4ff5c6cc840abbfa46841d68abd8f8470d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1011/1011001/Textures/1012/Atlas_00001.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1011/1011001/Textures/1012/Atlas_00001.uexp",
+"sha256": "fd9041743e3360cf83e3c7ec62c03fe38d70cda137235e78db4d3f55ebe8cc0f"
+}
+]
+}
+}
+}

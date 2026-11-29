@@ -1,0 +1,156 @@
+{
+"format": 2,
+"mod": "5246",
+"archive": "5246-13297-Female Cloak-5246-1-0-1-1765679383.zip",
+"archive_sha256": "8576ebe60d61a881f8d36c29ab13e62f9f67c81439ca3c277545f51056d4d626",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"FemaleCloak-Windows_Fixed_9999999_P.pak",
+"FemaleCloak-Windows_Fixed_9999999_P.ucas",
+"FemaleCloak-Windows_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"FemaleCloak\\FemaleCloak-Windows_9999999_P.utoc",
+"FemaleCloak\\FemaleCloak-Windows_9999999_P.ucas",
+"FemaleCloak\\FemaleCloak-Windows_9999999_P.pak"
+]
+},
+"source": "FemaleCloak-Windows_9999999_P",
+"category": "texture+mesh",
+"output": "FemaleCloak-Windows_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Meshes/10251/SK_10251_1025001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Meshes/10251/SK_10251_1025001.uasset",
+"blob": "a2f19846ff7e1f44.bsdiff",
+"sha256": "4b0cd4a903c874538899b59bec0d505737428ddf000412e449020eebd890fd0e",
+"size": 16156
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Meshes/10251/SK_10251_1025001.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Meshes/10251/SK_10251_1025001.uexp",
+"sha256": "e1b8ad507aeb1ae288068bbb460917725049f0c74ea60f4bd861612ec80f0c9a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Meshes/10251/SK_10251_1025001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Meshes/10251/SK_10251_1025001_Lobby.uasset",
+"blob": "b155d373fdd72ed3.bsdiff",
+"sha256": "0b22163b611622e0bbb8c5f230626ea18c553636b199ae17de6fdabfb172d62e",
+"size": 25641
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Meshes/10251/SK_10251_1025001_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Meshes/10251/SK_10251_1025001_Lobby.uexp",
+"sha256": "24ab293c6073ecb9f4515626d1d1a2ce2931036f55026dce3ad58459da5508c7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_D.uasset",
+"sha256": "2e2ba8252183653a8e79ea977a826f360e89e31a3b791877b366ce27539ccc04"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_D.uexp",
+"sha256": "3fe22f0af66b9cede99e22c59e467f56142bea0f3f35e2e796ae4cb44dd1bf82"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_N.uasset",
+"sha256": "620f84e5a6b315dcd91f8f44efafd1e19034a4379e68741cec67cb8ea4af6b0d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_N.uexp",
+"sha256": "182d7101c822c8c5984299d48f39ee23964da6fd1c853916c8bcf98cdc374318"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_ORM.uasset",
+"sha256": "5977d9693b7678a68ed2846ced7ccf6a52aeeb0e70142f9cab6080e7c063c842"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/LobbyTextures/T_1025001_10251_Head_ORM.uexp",
+"sha256": "0afb4ad4b145f025b0efb7b230526ba883ec0774d30daba652fcf1195a754385"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Hair_Line_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Hair_Line_D.uasset",
+"sha256": "675888aeb3f8f7f7bc7d7897e98780ba87e56457ddcfae540be4192c3dbab898"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Hair_Line_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Hair_Line_D.uexp",
+"sha256": "af0a9b99ed249779b9800ad6e35fbeff3d554d215c8d97ca3c4525dc55f3b1d8"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Hair_Line_M.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Hair_Line_M.uasset",
+"sha256": "3fae5579b85e1cb895ae37391a80701ce42fd6d899f82204890847734f0c92c5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Hair_Line_M.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Hair_Line_M.uexp",
+"sha256": "f5ba9b808e0c7ed3153fb53a44dbd1834f60be0b8c09346c5dcd026ff2ed226e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_D.uasset",
+"sha256": "b8f9214f64bdfb0606e4df70801a80e95ae020447bac80f2b0da8bd33fabd63f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_D.uexp",
+"sha256": "4c617aa01ce195cd8f9ed5dc9d4bd5a2c0f6067e9ffbf6c2760abc23c8d6aac3"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_N.uasset",
+"sha256": "8718aafcb46c43316f722a725da28a14b425114b8d1e71d8a9fd03fac4fc0a5b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_N.uexp",
+"sha256": "182d7101c822c8c5984299d48f39ee23964da6fd1c853916c8bcf98cdc374318"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_ORM.uasset",
+"sha256": "6a6085207f668ffe48717063b37f2dcafe7320af73e98f5c55af5668cf0f5549"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Textures/Clock/T_1025001_10251_Head_ORM.uexp",
+"sha256": "1dede6c5685dfd92c83b773d355987bf2f2945f10e0f58270c20e5c1404eb73c"
+}
+]
+}
+}
+}

@@ -1,0 +1,259 @@
+{
+"format": 2,
+"mod": "11068",
+"archive": "11068-37657-DefaultKOPrompt Pink 11068 5 2026-10-13T14-51Z hkSbtv3FX.zip",
+"archive_sha256": "6def239be9bbe065b5b2f60397f73034419bc4689bf34ee9b144095463abd6e6",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"MC_DefaultKOBanner-Pink_Fixed_9999999_P.pak",
+"MC_DefaultKOBanner-Pink_Fixed_9999999_P.ucas",
+"MC_DefaultKOBanner-Pink_Fixed_9999999_P.utoc",
+"MC_KOPromptEffects-Pink_Fixed_9999999_P.pak",
+"MC_KOPromptEffects-Pink_Fixed_9999999_P.ucas",
+"MC_KOPromptEffects-Pink_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Pink\\MC_DefaultKOBanner-Pink_9999999_P.utoc",
+"Pink\\MC_DefaultKOBanner-Pink_9999999_P.ucas",
+"Pink\\MC_DefaultKOBanner-Pink_9999999_P.pak"
+]
+},
+"source": "MC_DefaultKOBanner-Pink_9999999_P",
+"category": "other",
+"output": "MC_DefaultKOBanner-Pink_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/UI/Blueprints/Battle/WBP_Battle_Kill.uasset",
+"op": "new",
+"from": null,
+"blob": "6f18451c5fae9ffc.xz",
+"sha256": "af05f1250731ca2986634d7fc7ef25fb483356bf55af9a4a4acf2a966c3cf1c8",
+"size": 50207
+},
+{
+"file": "Marvel/Content/Marvel/UI/Blueprints/Battle/WBP_Battle_Kill.uexp",
+"op": "new",
+"from": null,
+"blob": "163b138379522d44.xz",
+"sha256": "7019ebd61d16092ef0c2a42e24519c14818d3c8c4bfd35cdba7cb3f9b8a3dc5a",
+"size": 49944
+}
+]
+},
+"v1": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Pink\\MC_KOPromptEffects-Pink_9999999_P.utoc",
+"Pink\\MC_KOPromptEffects-Pink_9999999_P.ucas",
+"Pink\\MC_KOPromptEffects-Pink_9999999_P.pak"
+]
+},
+"source": "MC_KOPromptEffects-Pink_9999999_P",
+"category": "ui",
+"output": "MC_KOPromptEffects-Pink_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_2_4_8.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_2_4_8.uasset",
+"sha256": "b8b3342bce6dc7e795c77ec7cfa546e85a6419140a5698f07de46b0afad809ba"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_2_4_8.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_2_4_8.uexp",
+"sha256": "37b6d43f757facbefbd288db3fb4b3dacbba91f1806136a757bf6995969dbb89"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_3_3_9.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_3_3_9.uasset",
+"sha256": "c38004464efe021b0d7c274f99ef28c6313e6977690f10fb82273766c29c17e9"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_3_3_9.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_3_3_9.uexp",
+"sha256": "2bce68243d76b52513c732afec434be75067c91f667f410a95c63663e3a924db"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_3_4.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_3_4.uasset",
+"sha256": "c459e9484fc450f961498c828f07091d241229cc60f73d56b7a388d0464d368e"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_3_4.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_3_4.uexp",
+"sha256": "32380146e38a6560ceec04d69299d1e980533c384e20b82b0572182d05f04a5e"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_4_4_16.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_4_4_16.uasset",
+"sha256": "3aafbd12c1e8fdbe349dccb7889c786fa042366c370e7dc58d0e27cea1eaa46b"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_4_4_16.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_4_4_16.uexp",
+"sha256": "dbd61bd8e2df9e0e635f15e110e94fdcb2e379c6f771fe2e666b4766f0abca69"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_fadein_1_6.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_fadein_1_6.uasset",
+"sha256": "163aef7e88ec5a0b2043e7a8b38cfcc452aa89a219a0e1a0c2185ea84d2caf3c"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_fadein_1_6.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_fadein_1_6.uexp",
+"sha256": "4df05f0618e96d33e85be456f7cbb46970a3bd5091c5665cfd5cfa7c83fd8e08"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_l.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_l.uasset",
+"sha256": "a06319621e7eb32195d25a759c1f809af46fd803599a1c1ae732d5ae2dcf5403"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_l.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_l.uexp",
+"sha256": "e8ccf770947fcdf2b8934153faa6f480155895c3b24a2a90acc8e27188bf2b3a"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_r.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_r.uasset",
+"sha256": "6ee5256ac866f8b81b82f81f445dd9f1826faa1dee52c7992a110012b8af27b3"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_r.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/fb_battlekill_r.uexp",
+"sha256": "e3f18adc464961689e5f655ba6ecab3084a9260ae666636aab9fec1780479afc"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/img_battlekill_fadein_1_5.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/img_battlekill_fadein_1_5.uasset",
+"sha256": "cfc5c13b870ecb1a008f89eb2bed1286438ef914825a8b8fa5397b26956bd491"
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/img_battlekill_fadein_1_5.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/img_battlekill_fadein_1_5.uexp",
+"sha256": "d34299c082cd4b6b9b73a0a0aa0c2eff965b781c40ecb67e9da344aaeee54c00"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_2_4_8.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_2_4_8.uasset",
+"sha256": "3ff62102ebe7101586869fd74827f57348ea1585ffddef7c9e6b6fc8a629f6b2"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_2_4_8.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_2_4_8.uexp",
+"sha256": "37b6d43f757facbefbd288db3fb4b3dacbba91f1806136a757bf6995969dbb89"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_3_3_9.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_3_3_9.uasset",
+"sha256": "ebb378dac4f9290d0ab7ae5ca4857a88e961758aa8c9f41bbe9e66a8a54f1149"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_3_3_9.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_3_3_9.uexp",
+"sha256": "2bce68243d76b52513c732afec434be75067c91f667f410a95c63663e3a924db"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_3_4.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_3_4.uasset",
+"sha256": "50388415466af02668dabe5a0093ba8c68c0f6e1504ffbfe85d864afdc5b9c6c"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_3_4.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_3_4.uexp",
+"sha256": "32380146e38a6560ceec04d69299d1e980533c384e20b82b0572182d05f04a5e"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_4_4_16.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_4_4_16.uasset",
+"sha256": "54a1779f63a98fd2249d9f5315ac36767418fa641ac7612f31b810e0e60d53a0"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_4_4_16.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_4_4_16.uexp",
+"sha256": "dbd61bd8e2df9e0e635f15e110e94fdcb2e379c6f771fe2e666b4766f0abca69"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_fadein_1_6.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_fadein_1_6.uasset",
+"sha256": "3d23ffc7a5c671494606d14b26051929881022765e9a7d0ba295d22a40761859"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_fadein_1_6.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_fadein_1_6.uexp",
+"sha256": "4df05f0618e96d33e85be456f7cbb46970a3bd5091c5665cfd5cfa7c83fd8e08"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_l.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_l.uasset",
+"sha256": "1c55842014b2cc2e7ec9da560e74496b5649f31927487ace821ded753bc5e044"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_l.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_l.uexp",
+"sha256": "e8ccf770947fcdf2b8934153faa6f480155895c3b24a2a90acc8e27188bf2b3a"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_r.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_r.uasset",
+"sha256": "41005d0360b89c207357b1e8be18a6bc3cfe25f1e25bee7df52c9c12bf013e44"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_r.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/fb_battlekill_r.uexp",
+"sha256": "e3f18adc464961689e5f655ba6ecab3084a9260ae666636aab9fec1780479afc"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/img_battlekill_fadein_1_5.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/img_battlekill_fadein_1_5.uasset",
+"sha256": "95dd3b162c6bd10adafa88510796a91cb533f5f29354535a4cfff0d3b0823767"
+},
+{
+"file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/img_battlekill_fadein_1_5.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/img_battlekill_fadein_1_5.uexp",
+"sha256": "d34299c082cd4b6b9b73a0a0aa0c2eff965b781c40ecb67e9da344aaeee54c00"
+}
+]
+}
+}
+}

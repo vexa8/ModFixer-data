@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "11148",
+"archive": "11148-29114-Pull The Trigger Ult - Reload Arranged 11148 1 2026-07-22T05-31Z g0fIhFmUy.rar",
+"archive_sha256": "082a99517e32bcb4563784a5a938cbd7a11a9b7b2c7bf64d5565acd82721f636",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"PullTheTriggerUlt_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"PullTheTriggerUlt_9999999_P.pak"
+]
+},
+"source": "PullTheTriggerUlt_9999999_P",
+"category": "audio",
+"output": "PullTheTriggerUlt_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1064001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1064001.bnk",
+"blob": "52985f104b22c748.bsdiff",
+"sha256": "5ab69d2449e9dd76ed637796e317dbea7afaf2fd188dd11de54964b16bdf0e2a",
+"size": 8790651
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1064001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1064001.bnk",
+"blob": "4efcaaa0626d7279.bsdiff",
+"sha256": "2dd71d5c5457919ebaf18d7bcaee49ee2d0d9e0120d4ede34c77728e98c8b083",
+"size": 8556772
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

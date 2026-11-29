@@ -1,0 +1,34 @@
+{
+"format": 2,
+"mod": "307",
+"archive": "307-1318-disable_mouse-smoothing-307-1-1-0-1736086083.zip",
+"archive_sha256": "82245f4724fd4aee2488c7a0868dc574f62e8f97f7f0330beebd2fc693e38fef",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"mouse_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"mouse_P.pak"
+]
+},
+"source": "mouse_P",
+"category": "other",
+"output": "mouse_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Engine.ini",
+"op": "same",
+"from": "Engine.ini",
+"sha256": "66661a353175ee1aa946114713d5d1a0380316102ed6702036968b05a967e6d1"
+}
+]
+}
+}
+}

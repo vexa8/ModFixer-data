@@ -1,0 +1,322 @@
+{
+"format": 2,
+"mod": "8421",
+"archive": "8421-21672-Stormtrooper - Punisher - Mesh Mod-8421-2-1778188663.zip",
+"archive_sha256": "ea2d2af05c7e3eab8848e67768cdad84328e46925a5a2c40f15295ea764c86a5",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"A_Stormtrooper_Fixed_9999999_P.pak",
+"A_Stormtrooper_Fixed_9999999_P.ucas",
+"A_Stormtrooper_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"A_Stormtrooper_9999999_P.utoc",
+"A_Stormtrooper_9999999_P.ucas",
+"A_Stormtrooper_9999999_P.pak"
+]
+},
+"source": "A_Stormtrooper_9999999_P",
+"category": "texture+mesh+material",
+"output": "A_Stormtrooper_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperBody_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperBody_Inst.uasset",
+"blob": "26fdd019e35acc6c.bsdiff",
+"sha256": "a04b27b98516dc3fb35c3adb0cf88c6e480a3e8fb8e161af844db4f100a00cea",
+"size": 2538
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperBody_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperBody_Inst.uexp",
+"sha256": "c8e25e7379a4ec901d048cf9bfb33d81b1660a33f08b5307e9aebd0d87eedb44"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperHands_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperHands_Inst.uasset",
+"blob": "25d7f311ba56390a.bsdiff",
+"sha256": "36cb97b1932916d59805a46cfe346aa0793070a9fa139a8f6d49fda2b5f2e6b4",
+"size": 2473
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperHands_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperHands_Inst.uexp",
+"sha256": "33d0fa991460efa472be0be6251c4867736e00e102938ed919ed0db0eb1f2851"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperHelmet_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperHelmet_Inst.uasset",
+"blob": "0cd147c163fe2a5b.bsdiff",
+"sha256": "8440942d454f44aea44233d11666a8173d7f6c6ab650fbeef29ff48f75382ccc",
+"size": 2540
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperHelmet_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Materials/Lobby/StormtrooperHelmet_Inst.uexp",
+"sha256": "4a48aff31111c7e959a838a35d6abd6547a99a865515161c34b693f0602d64b6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001.uasset",
+"blob": "1714c29dce627632.bsdiff",
+"sha256": "646ade7c33dbb41358fa672195867f55b768124df6e39f83a45461e2ebc17965",
+"size": 15322
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001.uexp",
+"blob": "502801f928f2400d.bsdiff",
+"sha256": "5be31271430ec35589974e3d1f7d5fd1fe934505d68f95cc08c17206a553eeb9",
+"size": 3671525
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001_1P.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001_1P.uasset",
+"blob": "96e7be3f0468bf76.bsdiff",
+"sha256": "d16f770a38f6ea2fd3cc67a07a363b1a9cacc456b7e92ac6651aa25e6685a642",
+"size": 11466
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001_1P.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001_1P.uexp",
+"sha256": "5e901d14bd1347911613df451c87dc0b59faeb20d17c7caca2ee4d626a7a52ad"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001_Lobby.uasset",
+"blob": "bc69df7c59aea4ae.bsdiff",
+"sha256": "5269421d47b9394f7c6ce457545a12bab77e17013640281ad3ed3c0728998c76",
+"size": 23416
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_1014_1014001_Lobby.uexp",
+"sha256": "d283f844938ea0279775bf2735e021f314d2a1ee9c39d24b39dac05737ba67c2"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_Shell_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_Shell_Lobby.uasset",
+"blob": "a80fd0ae0287d23b.bsdiff",
+"sha256": "5a44cc17c0ab68d49901badf030a2288ec1f21a930e70d41aed76f5ea6c99d13",
+"size": 10803
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_Shell_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Meshes/SK_Shell_Lobby.uexp",
+"sha256": "7a170a60e06518a44fe500d4ab3d746c614afb78408a337f7b98cab62f11472f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/Punisher_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/Punisher_S.uasset",
+"sha256": "daef09e29923e425db38e50dd6e7f208fa2afa30036f9f68df85ea3e420ac239"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/Punisher_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/Punisher_S.uexp",
+"sha256": "59de174663841e55b839ad6a28c8873251a2aaf5117d25097481bdd10d8424fd"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/Stormrtrooper_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/Stormrtrooper_S.uasset",
+"sha256": "529ef08a367e8005901586e49b71660cc6cf91d2f38605f2a665a593cfc78140"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/Stormrtrooper_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/Stormrtrooper_S.uexp",
+"sha256": "c7d16c016bfe2c9c3b1f4b0b9ea9869bd11952255c8c78c92f84ccb8c6fa4b76"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormrtrooperOutfit_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormrtrooperOutfit_N.uasset",
+"sha256": "b107ce77f9644def9defe0e7daebb181229fefa0def2dc1517705474b80c31d0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormrtrooperOutfit_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormrtrooperOutfit_N.uexp",
+"sha256": "a2c45c0f3568847c91a1b1867916f836cae7ddf23a7dd9a04a277289f7b0fdb1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormrtrooperOutfit_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormrtrooperOutfit_ORM.uasset",
+"sha256": "729828aac8a027e23afc55f3a5a0f26d6948364a4e3b639dde68aabf89df8651"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormrtrooperOutfit_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormrtrooperOutfit_ORM.uexp",
+"sha256": "2dc587f5f2662562e6dd14b39afd9eb08eb49e9bff8a0584856b53a5e732ce37"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_D.uasset",
+"sha256": "bb77998a1204f5580d31996937c45a65b1ff16607993e50fcaefd9366c531f51"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_D.uexp",
+"sha256": "521dbdd30fa3eb21adb2d429b5d16b0ea5db5440a16171cd3adcbf2cd87e029a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_N.uasset",
+"sha256": "0edbe02a12c303ee7be80f190acf7abc04b81220c0e917d6c39e123e3f4e70bd"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_N.uexp",
+"sha256": "30ac7ea1fe1836caf3d775d9c800f497c39b6c3ac42f8ce23e9a9bf3602f64d9"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_ORM.uasset",
+"sha256": "1901cc8141b57af49ae364db6140f1ed0ff5c57d1fdc0cfb67ed24ed32848f02"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperGloves_ORM.uexp",
+"sha256": "9d3f8f3bba2dd34946cb2822ddd1cf96f1cd6ffd034bc9e801ccb4a114840178"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_D.uasset",
+"sha256": "1e66cd54d94afabbb3e1525225b8f4b4a6da6e5a6a4a34301944a3e8395fa16d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_D.uexp",
+"sha256": "846a6323606031f772f40db5f53b191d5a163156408f15b272885d7018ca5b47"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_N.uasset",
+"sha256": "49c5056a3bcda5b5f15a9526f1edbfefd3dbeac7a2fe92450df283b76b966fd1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_N.uexp",
+"sha256": "32090cf7023624bfeb124bcf5c51aee84fc631f9b069b919ef73ccc4eade2fa2"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_ORM.uasset",
+"sha256": "5ce7da1b2ec858c8ec39377b37295a13474008858b45b50d74230ae3df4ea105"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperHelmet_ORM.uexp",
+"sha256": "ea92eb1c994d38eda75bb35e712acc6680ecff88720fa86eaa01fef5d8de6c51"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperOutfit_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperOutfit_D.uasset",
+"sha256": "edbe03b84e4127319f0ba7b01f0acd5cffff7c08d99eaf788a70974b4cf971e7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperOutfit_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Textures/StormtrooperOutfit_D.uexp",
+"sha256": "45442ac4b0f92fc991d1f99119fa1daab5770f76445c5ac4c8a4903c1e847ac6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Weapons/Dagger/Meshes/SK_WP_1014001_Dagger.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Weapons/Dagger/Meshes/SK_WP_1014001_Dagger.uasset",
+"blob": "ec7f87cf4d952c5c.bsdiff",
+"sha256": "32482fdbc67cf1a6cddee7b5a0f144286c5c2fb64147eb0c7f8d54865e432f11",
+"size": 10851
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Weapons/Dagger/Meshes/SK_WP_1014001_Dagger.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Weapons/Dagger/Meshes/SK_WP_1014001_Dagger.uexp",
+"blob": "97e18abdd54db65c.bsdiff",
+"sha256": "47a1933b40e934119c371e3692d15cd83780c900f3cc5c563ddeec26695be065",
+"size": 43607
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Weapons/Dagger/Meshes/SK_WP_1014001_Dagger_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Weapons/Dagger/Meshes/SK_WP_1014001_Dagger_Lobby.uasset",
+"blob": "2b04b438eb15f2e9.bsdiff",
+"sha256": "93b1a8407999244049460e6e45a5416326f9aa014d8456e488c1cb4f1634fffc",
+"size": 10869
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014001/Weapons/Dagger/Meshes/SK_WP_1014001_Dagger_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014001/Weapons/Dagger/Meshes/SK_WP_1014001_Dagger_Lobby.uexp",
+"sha256": "7a170a60e06518a44fe500d4ab3d746c614afb78408a337f7b98cab62f11472f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014100/Materials/Lobby/MI_1014100_Head.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014100/Materials/Lobby/MI_1014100_Head.uasset",
+"blob": "96c36b0b23842eb7.bsdiff",
+"sha256": "c8fa822084558315e3946b130c67fb493371e56d9255209ce6517768373afb42",
+"size": 2452
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014100/Materials/Lobby/MI_1014100_Head.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014100/Materials/Lobby/MI_1014100_Head.uexp",
+"sha256": "33d0fa991460efa472be0be6251c4867736e00e102938ed919ed0db0eb1f2851"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014100/Materials/MI_1014100_Head.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014100/Materials/MI_1014100_Head.uasset",
+"blob": "7b5ad8e33b5083ae.bsdiff",
+"sha256": "d480bf95f0d6067c85fbd46007f4a828ea68da56c682d9d14bb71bf0dd034f7e",
+"size": 2440
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014100/Materials/MI_1014100_Head.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014100/Materials/MI_1014100_Head.uexp",
+"sha256": "33d0fa991460efa472be0be6251c4867736e00e102938ed919ed0db0eb1f2851"
+}
+]
+}
+}
+}

@@ -1,0 +1,368 @@
+{
+"format": 2,
+"mod": "11186",
+"archive": "11186-29156-Mantis Alien Eyes 11186 1.1 2026-07-22T23-41Z NfOR1a6rc.zip",
+"archive_sha256": "a23cdbbf7c6e295f0c79cea190c1140215aab6d7e4e9e98e84a6ea5877476376",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"MantisAlienEyes_AIO_Fixed_9999999_P.pak",
+"MantisAlienEyes_AIO_Fixed_9999999_P.ucas",
+"MantisAlienEyes_AIO_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"MantisAlienEyes_AIO_9999999_P.utoc",
+"MantisAlienEyes_AIO_9999999_P.ucas",
+"MantisAlienEyes_AIO_9999999_P.pak"
+]
+},
+"source": "MantisAlienEyes_AIO_9999999_P",
+"category": "material",
+"output": "MantisAlienEyes_AIO_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020001/Materials/Lobby/MI_1020001_Eyes.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020001/Materials/Lobby/MI_1020001_Eyes.uasset",
+"blob": "b4623350f4409bd8.bsdiff",
+"sha256": "3c0e58d82d651556aa1d763446d5d8892c96b73eb6c7bd4f71e35c30aa3f1711",
+"size": 2366
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020001/Materials/Lobby/MI_1020001_Eyes.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020001/Materials/Lobby/MI_1020001_Eyes.uexp",
+"sha256": "affd9df226cbd63afee573eac07e1e88461c617eedb93030a5f965debb834268"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020001/Materials/MI_1020001_Eyes.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020001/Materials/MI_1020001_Eyes.uasset",
+"blob": "045f58e7212c2ab9.bsdiff",
+"sha256": "67b85802168f5cd04f8d4bb1d5861d5d9cf8dc8d1a8a7d65ce40367bf9b89170",
+"size": 2332
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020001/Materials/MI_1020001_Eyes.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020001/Materials/MI_1020001_Eyes.uexp",
+"sha256": "9213b90e657535cae967227632aa6246d699e8cca70a266f59f090a52c0803d3"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020100/Materials/Lobby/MI_1020100_Eyes_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020100/Materials/Lobby/MI_1020100_Eyes_02.uasset",
+"blob": "ffe8cb64d99d0f10.bsdiff",
+"sha256": "028e5ab30bf64af0b003c9225c3c886d1a0832bb8183bd2bfcb1c2dc2b321a2b",
+"size": 2375
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020100/Materials/Lobby/MI_1020100_Eyes_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020100/Materials/Lobby/MI_1020100_Eyes_02.uexp",
+"sha256": "affd9df226cbd63afee573eac07e1e88461c617eedb93030a5f965debb834268"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020101/Materials/Lobby/MI_1020101_Eyes.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020101/Materials/Lobby/MI_1020101_Eyes.uasset",
+"blob": "9bb550efee2403c8.bsdiff",
+"sha256": "478a8564167884ee4dddaa138a4684856ed80b25865d6aea42b7a450873f5570",
+"size": 2366
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020101/Materials/Lobby/MI_1020101_Eyes.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020101/Materials/Lobby/MI_1020101_Eyes.uexp",
+"sha256": "2f213d604c0d2ebefba9c733d43531013a7d0848ba39a9a39e0d36ef0c8278e7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020101/Materials/MI_1020101_Eyes.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020101/Materials/MI_1020101_Eyes.uasset",
+"blob": "e7247bbbffe918ee.bsdiff",
+"sha256": "a3bb480d18356e8a1ad252f491b599bbafcdc73ff84abbe09a4b51e6e02781a0",
+"size": 2332
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020101/Materials/MI_1020101_Eyes.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020101/Materials/MI_1020101_Eyes.uexp",
+"sha256": "04fe9731e3438ea83e62b196e5a47c2632977bd281690ba19822ce1b6e099918"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020102/Materials/MI_1020102_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020102/Materials/MI_1020102_Eyes_01.uasset",
+"blob": "1b39fee3b9f4c639.bsdiff",
+"sha256": "e0a1c108b0a6bab407c2217cd17eeeff13b606bb5cecc181b70120b83af53670",
+"size": 2363
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020102/Materials/MI_1020102_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020102/Materials/MI_1020102_Eyes_01.uexp",
+"sha256": "87fe28b37846cd120be1ed56ba20db5b6a650e6442fea633299a9574b3c0077c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020301/Materials/Lobby/MI_1020301_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020301/Materials/Lobby/MI_1020301_Eyes_01.uasset",
+"blob": "325caeb1f34bafce.bsdiff",
+"sha256": "f9e3bda9f79882141b619deba2bb27a84474347cbacb7425ef025bdfea907b8a",
+"size": 2763
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020301/Materials/Lobby/MI_1020301_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020301/Materials/Lobby/MI_1020301_Eyes_01.uexp",
+"sha256": "069299997899bb413a3eac68296372cb7e7e29ab4e0aa3b0675d686ca81b4af8"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020301/Materials/MI_1020301_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020301/Materials/MI_1020301_Eyes_01.uasset",
+"blob": "f88ae66647649a00.bsdiff",
+"sha256": "f097eb57f8235209f1e305dc5deebd0f3f0eab60e2728f5ffb938e83c16370b7",
+"size": 2765
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020301/Materials/MI_1020301_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020301/Materials/MI_1020301_Eyes_01.uexp",
+"sha256": "74874989089d6f3add6276395ea9a2ae09b8c94b78c7686a2dde46db3cbde927"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020302/Materials/Lobby/MI_1020302_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020302/Materials/Lobby/MI_1020302_Eyes_01.uasset",
+"blob": "bef7955b630bb6b0.bsdiff",
+"sha256": "4ccf94525f507e13cfa351f8bd2e464a107b6eefa13e4e2d5611da2a31022db0",
+"size": 2735
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020302/Materials/Lobby/MI_1020302_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020302/Materials/Lobby/MI_1020302_Eyes_01.uexp",
+"sha256": "82d10348d0f5f9ce8de8059f9ec0c1179f0c5bd9c59de872b74335045ec80102"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020302/Materials/MI_1020302_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020302/Materials/MI_1020302_Eyes_01.uasset",
+"blob": "600c85b77017395e.bsdiff",
+"sha256": "745f3f4b7edd0fe5f9793eefb3b195bda409c68e72f0b64d6a834df79615ea00",
+"size": 2744
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020302/Materials/MI_1020302_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020302/Materials/MI_1020302_Eyes_01.uexp",
+"sha256": "dfdd5b3c22c00f0bfe975fabb8e42e1f877422a792bc52f584e36967a8c3321b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020303/Materials/Lobby/MI_1020303_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020303/Materials/Lobby/MI_1020303_Eyes_01.uasset",
+"blob": "cbf75eef584f1610.bsdiff",
+"sha256": "b44665291cd387492448e56ff5390b19f038e04ca6b39b4ebced3e2cc8eb0d82",
+"size": 2716
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020303/Materials/Lobby/MI_1020303_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020303/Materials/Lobby/MI_1020303_Eyes_01.uexp",
+"sha256": "b6461eeae14021840aa830e18ec4232dfd2878f78bba8f007f7ed667bcf54cf1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020303/Materials/MI_1020303_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020303/Materials/MI_1020303_Eyes_01.uasset",
+"blob": "baf7ae4257853403.bsdiff",
+"sha256": "e6459f265810bf88f3dc1bfc7e057bc05015c4aae01a6277635d7e1ccc17fd86",
+"size": 2704
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020303/Materials/MI_1020303_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020303/Materials/MI_1020303_Eyes_01.uexp",
+"sha256": "93d79a46e4be45ceb4c0f5077fcdbf09ee8d24804928bf68b564c372e30742d1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020304/Materials/Lobby/MI_1020304_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020304/Materials/Lobby/MI_1020304_Eyes_01.uasset",
+"blob": "b23424ade631d4ef.bsdiff",
+"sha256": "b521dbdfd1589836a0a207e5104e798a0ab0185d27785b4fc354f1174f47b13a",
+"size": 2756
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020304/Materials/Lobby/MI_1020304_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020304/Materials/Lobby/MI_1020304_Eyes_01.uexp",
+"sha256": "5fe46dac834d2f09c0ecc0b062270ac46059fb39ae7182b7d66971b1ef64ddad"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020304/Materials/MI_1020304_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020304/Materials/MI_1020304_Eyes_01.uasset",
+"blob": "72fc043861b634ea.bsdiff",
+"sha256": "167575d2e04c3010fe3735247369beddadc8665061497e1d939789576260a56c",
+"size": 2744
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020304/Materials/MI_1020304_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020304/Materials/MI_1020304_Eyes_01.uexp",
+"sha256": "0f4d3bc6b99b78d3dd245ada2d963dd30f23f6b636eeb96db1de7211ad282fa5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020305/Materials/Lobby/MI_1020305_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020305/Materials/Lobby/MI_1020305_Eyes_01.uasset",
+"blob": "033e96acb9fc9abf.bsdiff",
+"sha256": "2a2f81503326b2cd2fcddb9dd102cda8fbba6115ae11a18708c91fb4244107c3",
+"size": 3270
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020305/Materials/Lobby/MI_1020305_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020305/Materials/Lobby/MI_1020305_Eyes_01.uexp",
+"sha256": "71d362eb2c3ede78cfe516e84b4aa0133a5a129ee9f08d1467396a7fda7af80c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020305/Materials/MI_1020305_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020305/Materials/MI_1020305_Eyes_01.uasset",
+"blob": "452d79b7d1943ff4.bsdiff",
+"sha256": "bc30444a21e6e97f2bfd1d238c2c104ee42a634f768a7d154b73645ee6c72545",
+"size": 3266
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020305/Materials/MI_1020305_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020305/Materials/MI_1020305_Eyes_01.uexp",
+"sha256": "73f97c08fa9f933da6e495c92ef90edeaa54a01be4fa330df33b1581ff45b7b0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020306/Materials/Lobby/MI_1020306_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020306/Materials/Lobby/MI_1020306_Eyes_01.uasset",
+"blob": "6d2fbba4d5c83bab.bsdiff",
+"sha256": "f41eec67bfd89a08e7dcfcb649bd2b20f04715cf3bbf572877772611cb884a4a",
+"size": 3404
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020306/Materials/Lobby/MI_1020306_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020306/Materials/Lobby/MI_1020306_Eyes_01.uexp",
+"sha256": "9ba619ff6b8f364e37a0708fb629d175fe8400f5888463c727bf78315d1869cb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020306/Materials/MI_1020306_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020306/Materials/MI_1020306_Eyes_01.uasset",
+"blob": "835d0664025dbc98.bsdiff",
+"sha256": "c21755cdf5bfdc9256dfd6ec8c7e822a82611da67ae50c78b59a291aa92ab3c8",
+"size": 3330
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020306/Materials/MI_1020306_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020306/Materials/MI_1020306_Eyes_01.uexp",
+"sha256": "8778454cb58ea8ce16dc13cd18c84096ffeacf33c79dd754167102ec057280e2"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020307/Materials/Lobby/MI_1020307_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020307/Materials/Lobby/MI_1020307_Eyes_01.uasset",
+"blob": "7e8c1bacc619951e.bsdiff",
+"sha256": "cc42b9ff9b1a189088301611a01556acd363b8db34a79e297e11922951abf1dd",
+"size": 3914
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020307/Materials/Lobby/MI_1020307_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020307/Materials/Lobby/MI_1020307_Eyes_01.uexp",
+"sha256": "aeca44ef2204c0ffa30bcd0e7b12c063abe46f5512cf48005c7092d9a666e5a5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020307/Materials/MI_1020307_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020307/Materials/MI_1020307_Eyes_01.uasset",
+"blob": "9691abaaafb77902.bsdiff",
+"sha256": "e671c66ca58bc12f86c5cf7d55277d4c37d6dbb9765e8d132fc269597e72d1b1",
+"size": 3809
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020307/Materials/MI_1020307_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020307/Materials/MI_1020307_Eyes_01.uexp",
+"sha256": "4ca69010aab43938397ec243a3a95942137b74a135b5d9ef427c4781d202b5ac"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020501/Materials/Lobby/MI_1020501_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020501/Materials/Lobby/MI_1020501_Eyes_01.uasset",
+"blob": "d6ad415c798ca0f5.bsdiff",
+"sha256": "94ce126b8fa66398b71a23bec827deb4ca9363ed0df2ae1bd4a390a3d38c8c1c",
+"size": 3052
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020501/Materials/Lobby/MI_1020501_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020501/Materials/Lobby/MI_1020501_Eyes_01.uexp",
+"sha256": "787bd6a81041b049e48e9a845f92087708bd66da6caa7c51523f7e95698aa0c8"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020501/Materials/MI_1020501_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020501/Materials/MI_1020501_Eyes_01.uasset",
+"blob": "152f698c7a4d1c05.bsdiff",
+"sha256": "c71ec3399bccd8017c62c2b387f52aa615e24e8a3c859c2155db88bf04f4d3bc",
+"size": 3396
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020501/Materials/MI_1020501_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020501/Materials/MI_1020501_Eyes_01.uexp",
+"sha256": "fc3c821eb8f55286d6976093f9772174b9549b2b58a32ee260438d8b16f0a5cc"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/MI_1020800_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/MI_1020800_Eyes_01.uasset",
+"blob": "d9f237dd6a6346f2.bsdiff",
+"sha256": "42658d527bc721fa09ed323fafdc859dd4c4b51a871736df8bde1b7dfbd9f799",
+"size": 3442
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/MI_1020800_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/MI_1020800_Eyes_01.uexp",
+"sha256": "d590acce26f332d40b5f799ffaa5b6d83453f26026ec28a0cb23f26e1455915f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/MI_1020800_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/MI_1020800_Eyes_01.uasset",
+"blob": "7e3fa410be2ca0ee.bsdiff",
+"sha256": "c5d409507a2c0f49cd4eb985b00ef28fe94b28c0a567f78864150fc1ed23288c",
+"size": 2998
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/MI_1020800_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/MI_1020800_Eyes_01.uexp",
+"sha256": "39029012dd43cf91395c3a54f28b111027de9e5ef533d43d86d0a561a870918c"
+}
+]
+}
+}
+}

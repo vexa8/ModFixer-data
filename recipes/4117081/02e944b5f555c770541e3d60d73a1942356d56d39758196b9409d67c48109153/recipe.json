@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "8265",
+"archive": "8265-21166-WHITEFOXULT-8265-1-1777359871.zip",
+"archive_sha256": "02e944b5f555c770541e3d60d73a1942356d56d39758196b9409d67c48109153",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"WhitefoxTrailerUlt_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"WhitefoxTrailerUlt_9999999_P.pak"
+]
+},
+"source": "WhitefoxTrailerUlt_9999999_P",
+"category": "audio",
+"output": "WhitefoxTrailerUlt_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1060001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1060001.bnk",
+"blob": "1972401e41585b9e.bsdiff",
+"sha256": "786a406608318854d3042643fc230ee5bb810998028d388e80bcd7736b315d66",
+"size": 1419416
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

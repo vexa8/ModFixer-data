@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "860",
+"archive": "860-1481-Jeff GET OUT (Fix)-860-1-0-1736203006.rar",
+"archive_sha256": "a7c9828f6eda842311cf6f916f1fc7bcf2ac8099adb7059951c01d7f875968b3",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Patch_-Windows_1_1_1442701_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"JeffGetOut\\Patch_-Windows_1.1.1442701_P.pak"
+]
+},
+"source": "Patch_-Windows_1.1.1442701_P",
+"category": "audio",
+"output": "Patch_-Windows_1_1_1442701_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1047001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1047001.bnk",
+"blob": "c05753283ddbd60c.bsdiff",
+"sha256": "c0de9c2cd3266d098bd68512711fa8c8af60429a50a704964aeab0f5c9b0520d",
+"size": 9434257
+}
+]
+}
+}
+}

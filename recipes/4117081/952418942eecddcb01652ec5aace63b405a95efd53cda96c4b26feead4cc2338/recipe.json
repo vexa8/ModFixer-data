@@ -1,0 +1,990 @@
+{
+"format": 2,
+"mod": "6825",
+"archive": "6825-28178-MVP Mods V2 6825 1 2026-07-13T20-54Z yDb9gMG5t.rar",
+"archive_sha256": "952418942eecddcb01652ec5aace63b405a95efd53cda96c4b26feead4cc2338",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Adam_Cosmic_MVP_Fixed_Files_9999999_P.pak",
+"Black_Cat_Default_MVP_Fixed_Files_9999999_P.pak",
+"Black_Cat_Racer_MVP_Fixed_Files_9999999_P.pak",
+"Black_Panther_Bast_Chosen_MVP_Fixed_Files_9999999_P.pak",
+"Black_Panther_Galactic_MVP_Fixed_Files_9999999_P.pak",
+"Black_Widow_Comic_MVP_Fixed_Files_9999999_P.pak",
+"Blade_Polarit_MVP_Fixed_Files_9999999_P.pak",
+"Cap_Knight_Skin_MVP_Fixed_Files_9999999_P.pak",
+"CnD_MJ_MVP_Fixed_Files_9999999_P.pak",
+"Cyclops_MVP_Fixed_Files_9999999_P.pak",
+"Daredevil_hallway_MVP_Fixed_Files_9999999_P.pak",
+"Deadpool_Dead_Mummy_MVP_Fixed_Files_9999999_P.pak",
+"Deadpool_King_MVP_Fixed_Files_9999999_P.pak",
+"Devil_Dino_MVP_Fixed_Files_9999999_P.pak",
+"Devil_Dino_Skin_MVP_Fixed_Files_9999999_P.pak",
+"Dino_Jeff_MVP_Fixed_Files_9999999_P.pak",
+"Directah_MVP_Fixed_Files_9999999_P.pak",
+"Dr_Strange_Evil_MVP_Fixed_Files_9999999_P.pak",
+"Eclipse_Knight_MVP_Fixed_Files_9999999_P.pak",
+"Gambit_BP_Skin_MVP_Fixed_Files_9999999_P.pak",
+"Gambit_Release_Skin_MVP_Fixed_Files_9999999_P.pak",
+"Gambit_Sexy_Skin_MVP_Fixed_Files_9999999_P.pak",
+"Groot_Transformers_MVP_Fixed_Files_9999999_P.pak",
+"Human_Torch_Card_MVP_Fixed_Files_9999999_P.pak",
+"Iron_Fist_Skin_MVP_Fixed_Files_9999999_P.pak",
+"Iron_Man_Mark1_MVP_Fixed_Files_9999999_P.pak",
+"Iron_man_Avengers_Skin_MVP_Fixed_Files_9999999_P.pak",
+"Joe_Fixit_MVP_Fixed_Files_9999999_P.pak",
+"Jubilee_MVP_Fixed_Files_9999999_P.pak",
+"Maidpool_MVP_Fixed_Files_9999999_P.pak",
+"Moon_Knight_Clubs_MVP_Fixed_Files_9999999_P.pak",
+"Phoenix_Knight_MVP_Fixed_Files_9999999_P.pak",
+"Punisher_Born_Again_MVP_Fixed_Files_9999999_P.pak",
+"Spidey_Future_Foundation_MVP_Fixed_Files_9999999_P.pak",
+"White_Fox_MVP_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Adam_Cosmic_MVP_9999999_P.pak"
+]
+},
+"source": "Adam_Cosmic_MVP_9999999_P",
+"category": "audio",
+"output": "Adam_Cosmic_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1046302.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1046302.bnk",
+"blob": "6b1e58fde90eae1e.bsdiff",
+"sha256": "214317898f6e2da7be238a20b15c87f8b89baa5447bada99810b06b465d8dc5c",
+"size": 2540752
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v10": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Daredevil_hallway_MVP_9999999_P.pak"
+]
+},
+"source": "Daredevil_hallway_MVP_9999999_P",
+"category": "audio",
+"output": "Daredevil_hallway_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1055502.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1055502.bnk",
+"sha256": "49fdd1668230d778b4f95c947f215a71d8a8a90913550c2a4d7aa26acbc55163"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v11": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Deadpool_Dead_Mummy_MVP_99999999_P.pak"
+]
+},
+"source": "Deadpool_Dead_Mummy_MVP_99999999_P",
+"category": "audio",
+"output": "Deadpool_Dead_Mummy_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/Media/64/645698420.wem",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/Media/64/645698420.wem",
+"sha256": "be75ce8a62c41b281b2e9871f2a8bc167016b8871eb2339991ab2fe7cfed8d9c"
+}
+]
+},
+"v12": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Deadpool_King_MVP_9999999_P.pak"
+]
+},
+"source": "Deadpool_King_MVP_9999999_P",
+"category": "audio",
+"output": "Deadpool_King_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1057301.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1057301.bnk",
+"sha256": "9496b9f8add956b2bae455d0bbd992ea3828feb434c42a116d457359cd45cb8b"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v13": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Devil_Dino_MVP_9999999_P.pak"
+]
+},
+"source": "Devil_Dino_MVP_9999999_P",
+"category": "audio",
+"output": "Devil_Dino_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1062001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1062001.bnk",
+"blob": "da35ec7791ad9a1a.bsdiff",
+"sha256": "cdf15f955a0082fd0b1a410efe7e535b97f708fbd6cd2b8a80ae25a6f50ce850",
+"size": 2462979
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v14": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Devil_Dino_Skin_MVP_9999999_P.pak"
+]
+},
+"source": "Devil_Dino_Skin_MVP_9999999_P",
+"category": "audio",
+"output": "Devil_Dino_Skin_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1062500.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1062500.bnk",
+"blob": "e61a0161eb00d1ce.bsdiff",
+"sha256": "a42cee04f4a5d32fb9eacdacb97cb2b6f2fb6a18c65072e8b87f4f4cb470dd55",
+"size": 1801239
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v15": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Dino_Jeff_MVP_9999999_P.pak"
+]
+},
+"source": "Dino_Jeff_MVP_9999999_P",
+"category": "audio",
+"output": "Dino_Jeff_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1047309.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1047309.bnk",
+"blob": "81079760d2954866.bsdiff",
+"sha256": "83d76c46a68a8dfd5c2cb65696343464b02d82b574b4b87b9d6f962f38e995ab",
+"size": 1639519
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v16": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Directah_MVP_9999999_P.pak"
+]
+},
+"source": "Directah_MVP_9999999_P",
+"category": "audio",
+"output": "Directah_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1034503.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1034503.bnk",
+"blob": "8084f796571a5e32.bsdiff",
+"sha256": "469165d7530b7142b8c8fd52b80eadbe75778fe857c11c86b297e33c881d892e",
+"size": 4547285
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v17": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Dr_Strange_Evil_MVP_9999999_P.pak"
+]
+},
+"source": "Dr_Strange_Evil_MVP_9999999_P",
+"category": "audio",
+"output": "Dr_Strange_Evil_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1018303.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1018303.bnk",
+"blob": "0d04a8d90abb5fbd.bsdiff",
+"sha256": "7a7ae9abb0417491fb615be0cf8deb658d29aceb50f3df2708714abb72bd8ec2",
+"size": 1487915
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v18": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Eclipse_Knight_MVP_9999999_P.pak"
+]
+},
+"source": "Eclipse_Knight_MVP_9999999_P",
+"category": "audio",
+"output": "Eclipse_Knight_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1030302.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1030302.bnk",
+"blob": "a11bad1d3fc946d9.bsdiff",
+"sha256": "9a7fe2b0a9983e490eea935f44571335e4da0ccd2d0a3ec23e6b26c05dbc7b0e",
+"size": 3020975
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v19": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Gambit_BP_Skin_MVP_9999999_P.pak"
+]
+},
+"source": "Gambit_BP_Skin_MVP_9999999_P",
+"category": "audio",
+"output": "Gambit_BP_Skin_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1058500.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1058500.bnk",
+"sha256": "59f802314db6a39ac85dc617412710cbec57aeafc6d4cda6d788f7c7a6cf075f"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v1": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Black_Cat_Default_MVP_9999999_P.pak"
+]
+},
+"source": "Black_Cat_Default_MVP_9999999_P",
+"category": "audio",
+"output": "Black_Cat_Default_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1061001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1061001.bnk",
+"blob": "f1b384d0a06b4010.bsdiff",
+"sha256": "fc7e960ed5912d702d8e6c54680b5642898cad8f591f313c7f7e8ac7fc2ecc32",
+"size": 2027985
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v20": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Gambit_Release_Skin_MVP_9999999_P.pak"
+]
+},
+"source": "Gambit_Release_Skin_MVP_9999999_P",
+"category": "audio",
+"output": "Gambit_Release_Skin_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1058300.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1058300.bnk",
+"blob": "9a8fc2ea1acca8e1.bsdiff",
+"sha256": "147e3b968c22b82d084dea57336ea0805ab2a08fc916857e3555b1ee5590fb28",
+"size": 2169013
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v21": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Gambit_Sexy_Skin_MVP_9999999_P.pak"
+]
+},
+"source": "Gambit_Sexy_Skin_MVP_9999999_P",
+"category": "audio",
+"output": "Gambit_Sexy_Skin_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1058303.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1058303.bnk",
+"blob": "053d1ae071c1ef09.bsdiff",
+"sha256": "294a408bf2d156a6ccc1ae29dfc0b0dcce049ddd4076ba2c2694e42a302b1c0e",
+"size": 1781517
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v22": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Groot_Transformers_MVP_9999999_P.pak"
+]
+},
+"source": "Groot_Transformers_MVP_9999999_P",
+"category": "audio",
+"output": "Groot_Transformers_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1027303.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1027303.bnk",
+"blob": "936fefc4394b7cc8.bsdiff",
+"sha256": "c665f4fea7b3a5db02893e175a6cbd4ceab3f3a70b60d7f3960e888acc0cc11f",
+"size": 4625949
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v23": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Human_Torch_Card_MVP_9999999_P.pak"
+]
+},
+"source": "Human_Torch_Card_MVP_9999999_P",
+"category": "audio",
+"output": "Human_Torch_Card_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1017300.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1017300.bnk",
+"blob": "397bce56056b6cac.bsdiff",
+"sha256": "c0d9e18432415ce0c5c2b3fc70cc4f733344cd2c33780977b83673d8ea41b516",
+"size": 1747675
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v24": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Iron_Fist_Skin_MVP_9999999_P.pak"
+]
+},
+"source": "Iron_Fist_Skin_MVP_9999999_P",
+"category": "audio",
+"output": "Iron_Fist_Skin_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1052501.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1052501.bnk",
+"blob": "e7ec3f01fc632753.bsdiff",
+"sha256": "169e40085907c63a8265805e5ecba5c71985ccb337c8dc490067f5713c3ea8dd",
+"size": 2361939
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v25": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Iron_man_Avengers_Skin_MVP_9999999_P.pak"
+]
+},
+"source": "Iron_man_Avengers_Skin_MVP_9999999_P",
+"category": "audio",
+"output": "Iron_man_Avengers_Skin_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_display_1034801.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_display_1034801.bnk",
+"blob": "dad25633482edbf1.bsdiff",
+"sha256": "422ce7c8daa32650485ea6f53a57c77083efb80440fd0d35f9b85a7ec1779016",
+"size": 2169962
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v26": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Iron_Man_Mark1_MVP_9999999_P.pak"
+]
+},
+"source": "Iron_Man_Mark1_MVP_9999999_P",
+"category": "audio",
+"output": "Iron_Man_Mark1_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1034504.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1034504.bnk",
+"blob": "425da8fb22c3ac4c.bsdiff",
+"sha256": "c3d90119fd6569c598535ad0407d8e0a548d9522d2d628cb957da0c136a0806f",
+"size": 1943510
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v27": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Joe_Fixit_MVP_9999999_P.pak"
+]
+},
+"source": "Joe_Fixit_MVP_9999999_P",
+"category": "audio",
+"output": "Joe_Fixit_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1011502.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1011502.bnk",
+"blob": "b921b1ae5180b8fc.bsdiff",
+"sha256": "587e5fdfe90ed0e4c141353a3303f910af46a2f5520a31e5bad11370f03a1919",
+"size": 1770169
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v28": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Jubilee_MVP_9999999_P.pak"
+]
+},
+"source": "Jubilee_MVP_9999999_P",
+"category": "audio",
+"output": "Jubilee_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_display_1064001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_display_1064001.bnk",
+"blob": "8a60fc1d0dece8a4.bsdiff",
+"sha256": "78ae50f7f69ec817755b99ba52f5cd89d7986a97e4713d7e152557bfc243bba1",
+"size": 1989339
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v29": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Maidpool_MVP_99999999_P.pak"
+]
+},
+"source": "Maidpool_MVP_99999999_P",
+"category": "audio",
+"output": "Maidpool_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/Media/88/880843675.wem",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/Media/88/880843675.wem",
+"sha256": "aa2fb8c11e142fee18361018a8e3021a23087def3066bd86208cfd6ddea2110d"
+}
+]
+},
+"v2": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Black_Cat_Racer_MVP_9999999_P.pak"
+]
+},
+"source": "Black_Cat_Racer_MVP_9999999_P",
+"category": "audio",
+"output": "Black_Cat_Racer_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1061500.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1061500.bnk",
+"sha256": "0f3e1c9b269dbe64be8584fe7532888d476dd587ddc83003339ced6cede9a678"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v30": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Moon_Knight_Clubs_MVP_9999999_P.pak"
+]
+},
+"source": "Moon_Knight_Clubs_MVP_9999999_P",
+"category": "audio",
+"output": "Moon_Knight_Clubs_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1030301.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1030301.bnk",
+"blob": "14eb8bd24317317e.bsdiff",
+"sha256": "bb7509f433d82f34a8b5c9a50057dd4cf94ee38b2fa4413b807d4bce244f3fef",
+"size": 1999886
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v31": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Phoenix_Knight_MVP_99999999_P.pak"
+]
+},
+"source": "Phoenix_Knight_MVP_99999999_P",
+"category": "audio",
+"output": "Phoenix_Knight_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/Media/64/645019378.wem",
+"op": "new",
+"from": null,
+"blob": "f8216fbc1ad2bd38.xz",
+"sha256": "6b7cf71af0a80b432f17af64ce5587ef32a7fa4f33fe0536d3e348270fb78a7e",
+"size": 211548
+}
+]
+},
+"v32": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Punisher_Born_Again_MVP_99999999_P.pak"
+]
+},
+"source": "Punisher_Born_Again_MVP_99999999_P",
+"category": "audio",
+"output": "Punisher_Born_Again_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/Media/36/361602233.wem",
+"op": "new",
+"from": null,
+"blob": "b4de7e83983c9a42.xz",
+"sha256": "8a6f9b98f8247f9fae2c5c060cb2725d6275897403801c357d68b18e0fb8f715",
+"size": 262718
+}
+]
+},
+"v33": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Spidey_Future_Foundation_MVP_9999999_P.pak"
+]
+},
+"source": "Spidey_Future_Foundation_MVP_9999999_P",
+"category": "audio",
+"output": "Spidey_Future_Foundation_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1036504.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1036504.bnk",
+"blob": "366ca56d6766e188.bsdiff",
+"sha256": "d36bed299ba5980c9d3f96f6a3426786d439be96a45092810f41307449ebf655",
+"size": 2701484
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v34": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"White_Fox_MVP_9999999_P.pak"
+]
+},
+"source": "White_Fox_MVP_9999999_P",
+"category": "audio",
+"output": "White_Fox_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1060001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1060001.bnk",
+"blob": "6d320cb9b3706bc3.bsdiff",
+"sha256": "4f344a793b6a41dd413510a443c7b0595dbd336ff6424aefe58e54e5690cf6bd",
+"size": 2416931
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v3": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Black_Panther_Bast_Chosen_MVP_9999999_P.pak"
+]
+},
+"source": "Black_Panther_Bast_Chosen_MVP_9999999_P",
+"category": "audio",
+"output": "Black_Panther_Bast_Chosen_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1026500.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1026500.bnk",
+"blob": "0dab12ad83c26bd5.bsdiff",
+"sha256": "e29e31229890aa1330e8670bf314af6f0bf29c9b87c8c27fff31c1b1abef1596",
+"size": 2225073
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v4": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Black_Panther_Galactic_MVP_9999999_P.pak"
+]
+},
+"source": "Black_Panther_Galactic_MVP_9999999_P",
+"category": "audio",
+"output": "Black_Panther_Galactic_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1026300.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1026300.bnk",
+"blob": "4f149c53b2486fd5.bsdiff",
+"sha256": "6cc5befe8174c9608dd719fbef16e48f38a4cf12baf79ae5e3e7211a32f08882",
+"size": 2251481
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v5": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Black_Widow_Comic_MVP_9999999_P.pak"
+]
+},
+"source": "Black_Widow_Comic_MVP_9999999_P",
+"category": "audio",
+"output": "Black_Widow_Comic_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1033503.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1033503.bnk",
+"blob": "4cb3a87d4b89e6db.bsdiff",
+"sha256": "ebe8a64d81f6579815cc0fee94765fcc5f77c194eb01fcc088120758810f2a4c",
+"size": 1434579
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v6": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Blade_Polarit_MVP_9999999_P.pak"
+]
+},
+"source": "Blade_Polarit_MVP_9999999_P",
+"category": "audio",
+"output": "Blade_Polarit_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1044300.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1044300.bnk",
+"sha256": "b1cc3a03a61077746f6371be375aefcd6dad2d11452cbf1ad17a78d2bb72d558"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v7": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Cap_Knight_Skin_MVP_9999999_P.pak"
+]
+},
+"source": "Cap_Knight_Skin_MVP_9999999_P",
+"category": "audio",
+"output": "Cap_Knight_Skin_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1022301.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1022301.bnk",
+"blob": "3edfcf1c54a2aa19.bsdiff",
+"sha256": "393dd2d6d29f52020cc026e4f69462224c4f214cab6ea4f6e428ebf1fe7c07b5",
+"size": 1916980
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v8": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"CnD_MJ_MVP_9999999_P.pak"
+]
+},
+"source": "CnD_MJ_MVP_9999999_P",
+"category": "audio",
+"output": "CnD_MJ_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1025301.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1025301.bnk",
+"blob": "0779040e73dd63e5.bsdiff",
+"sha256": "e585446993bb9b28a028af245c5e368fb927fff679b64218b1f785270b2ce432",
+"size": 2128596
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v9": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Cyclops_MVP_9999999_P.pak"
+]
+},
+"source": "Cyclops_MVP_9999999_P",
+"category": "audio",
+"output": "Cyclops_MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1063001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1063001.bnk",
+"blob": "4387ff5353992b88.bsdiff",
+"sha256": "021b01596f24e219dd1d0e5edeab168804b6bb8cd5192bb41befa948af370570",
+"size": 1647824
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

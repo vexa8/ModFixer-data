@@ -1,0 +1,54 @@
+{
+"format": 2,
+"mod": "10716",
+"archive": "10716-33475-BlackThongs 10716 2 2026-09-05T19-13Z 5XuOPYtpj.zip",
+"archive_sha256": "ef7cb571c8d460131c21badf0178ece59534d68afed038689f4ffa61c5807f0f",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"JubileeThongs_Fixed_9999999_P.pak",
+"JubileeThongs_Fixed_9999999_P.ucas",
+"JubileeThongs_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"JubileeThongs_9999999_P.utoc",
+"JubileeThongs_9999999_P.ucas",
+"JubileeThongs_9999999_P.pak"
+]
+},
+"source": "JubileeThongs_9999999_P",
+"category": "other",
+"output": "JubileeThongs_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_D.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_D.uasset",
+"blob": "815008fefaf1cae4.bsdiff",
+"sha256": "378f951c5781e6bbc1eef2badea262997dc13b13feddd59ad87c7440a345aa74",
+"size": 1274
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_D.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_D.ubulk",
+"sha256": "8418699f2291f0e2be6c5900e409c7c729b5a1e342109e5f102b51e4a8031998"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_D.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_D.uexp",
+"blob": "f75dd9e07e0b1b0a.bsdiff",
+"sha256": "4cafd5f8d05a50a578052acbf947b4b8df6523d7feaa6598190ec64b44b10e56",
+"size": 3061
+}
+]
+}
+}
+}

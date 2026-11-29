@@ -1,0 +1,1234 @@
+{
+"format": 2,
+"mod": "13201",
+"archive": "13201-39484-Iron Fist - Sword Master (Female) 13201 1.0.3 2026-10-31T07-23Z RqBr2wmPJ.7z",
+"archive_sha256": "ac7f9eb6a413d238fe060d32d5dc3d7d0b3cc57fe0432ec58b5f3dcea257a58d",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"IronFistFem_SwordMaster_Fixed_9999999_P.pak",
+"IronFistFem_SwordMaster_Fixed_9999999_P.ucas",
+"IronFistFem_SwordMaster_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"IronFistFem_SwordMaster_9999999_P.utoc",
+"IronFistFem_SwordMaster_9999999_P.ucas",
+"IronFistFem_SwordMaster_9999999_P.pak"
+]
+},
+"source": "IronFistFem_SwordMaster_9999999_P",
+"category": "texture+material+mesh",
+"output": "IronFistFem_SwordMaster_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Bangs_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Bangs_01.uasset",
+"blob": "751cd63b3c523a08.bsdiff",
+"sha256": "14d00f651d22fb4b5c22b86ecb8702834a4057a9c7b07ead970effa2913b84e0",
+"size": 3969
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Bangs_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Bangs_01.uexp",
+"sha256": "724550fbf4c9c38a567be23d772b4be72c69ea43c8ee361fe33d1b2b5e1ef0ac"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Bangs_02.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Bangs_02.uasset",
+"sha256": "dd220f548aa4e1c4fddee6b422da8339da91919ed4dcefe679a5919c03b247b8"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Bangs_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Bangs_02.uexp",
+"sha256": "e6b9e72a32a3ffae0d8e7e3606e3bf974f5718a0a090ca989bb16c0e7f254599"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Body.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Body.uasset",
+"blob": "792d36bcd08d8f96.bsdiff",
+"sha256": "0108d8fcb937982fe6e59fd4dbf712366f83b0ff0ac0dc66643958d44633d00b",
+"size": 3238
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Body.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Body.uexp",
+"sha256": "78473e1a42fafeb2ac53484c67c393817796aa29d6fba34fdf68ca03b6ca8c4c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_01.uasset",
+"blob": "4d0303e5fcffe176.bsdiff",
+"sha256": "172dab9c0b3baa900dcc1afc8fe22930457bc085c46441ae90edaa705e2ca40f",
+"size": 3256
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_01.uexp",
+"sha256": "76425c8e4322ebef231de77ac716840a1572702f018ca6d5d28922a99da4473e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_02.uasset",
+"blob": "a632c09e9b967be6.bsdiff",
+"sha256": "569fe909118a3e11603ea77b23145b9476a45f5d44eccdd2c4b6a3b249f561da",
+"size": 3256
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_02.uexp",
+"sha256": "76425c8e4322ebef231de77ac716840a1572702f018ca6d5d28922a99da4473e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_03.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_03.uasset",
+"blob": "d9dc1a0a586e8a23.bsdiff",
+"sha256": "c59a1c36b55060565b9db99acb3f09ac8eab3dac4bd8e74a693c10555ea2a7d8",
+"size": 3256
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_03.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Equip_03.uexp",
+"sha256": "76425c8e4322ebef231de77ac716840a1572702f018ca6d5d28922a99da4473e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Eyes_01.uasset",
+"blob": "c7fbe6b11ea939f6.bsdiff",
+"sha256": "483267036ded571a6558bf95e34b4f7b84b4217d2134a1e9fb97235504f08179",
+"size": 3288
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Eyes_01.uexp",
+"sha256": "1a2ecc72e8c2c75c01f7cb0914bafa1d098ef1ee29a2eed24798d640eefee899"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Eyes_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Eyes_02.uasset",
+"blob": "608eadbdcc633bdf.bsdiff",
+"sha256": "54a372e07f12348a1e8c8a00add5a863ef606bfb62851025d06f30ad6526b0d0",
+"size": 1769
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Eyes_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Eyes_02.uexp",
+"sha256": "7d859f0b1634f2f0583b2e6e21be1ce4fe328edd4dbfa1032f629db511610aaa"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_01.uasset",
+"blob": "91c1e0978c1979e0.bsdiff",
+"sha256": "c8a2486a651cd22c9f31e026ab60b2c67fc58e22efabfc95b4236dbe6ae32696",
+"size": 3954
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_01.uexp",
+"sha256": "724550fbf4c9c38a567be23d772b4be72c69ea43c8ee361fe33d1b2b5e1ef0ac"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_02.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_02.uasset",
+"sha256": "85234bc17434f15a480c169365d34e20bef4cfb5cdb159c68ff351a367a519ce"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_02.uexp",
+"sha256": "e6b9e72a32a3ffae0d8e7e3606e3bf974f5718a0a090ca989bb16c0e7f254599"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_02_Eyelashes.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_02_Eyelashes.uasset",
+"sha256": "9bf0151462e6d73f1631ff095ccac64fb0dbd86e9e99796a755827795f523830"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_02_Eyelashes.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Hair_02_Eyelashes.uexp",
+"sha256": "e6b9e72a32a3ffae0d8e7e3606e3bf974f5718a0a090ca989bb16c0e7f254599"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Head.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Head.uasset",
+"blob": "6f3e3cc5fe0fabcf.bsdiff",
+"sha256": "063ba779f74883aa50140f9bb4b8128e722b849359c119005523c157509a016c",
+"size": 3231
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Head.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Head.uexp",
+"sha256": "760c60a58c6e2ea943865fe3a60efb56440c24b8f8537780e729e828f59d34bb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Pants.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Pants.uasset",
+"blob": "d73330b4cf9db96c.bsdiff",
+"sha256": "cb071b9cbea77aaa1612f5a7ca54875db6badd4c5d4a0d7702f42fd0c4744f5d",
+"size": 3225
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Pants.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Pants.uexp",
+"sha256": "3f860d676afe632453568449a30ea8c6102d66016b9e4a2de5c087e45bef6388"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Top.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Top.uasset",
+"blob": "12a36e6d9d72f334.bsdiff",
+"sha256": "a73a864df4f2b8a3bc9c091e64444602723ef4039cc1e82082e6f4cea01a9ed2",
+"size": 3203
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Top.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/IronFist_Top.uexp",
+"sha256": "b21a353fb4418680ad8ef5391ae0fac202ed6aec9f4152a86a036fa0e1185886"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Bangs_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Bangs_01.uasset",
+"blob": "05e7be03aeab9938.bsdiff",
+"sha256": "856aea177c09f191e0626c84b42a92acd84785d2ba3f335b4ece44866c2debdf",
+"size": 3647
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Bangs_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Bangs_01.uexp",
+"sha256": "4575d36c0605bf47a56a199361e96fd23e6845319d3e2d3722eaa1bb5c1bd567"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Bangs_02.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Bangs_02.uasset",
+"sha256": "7613ebc670cdf29a714aefa5e1a26cd75ae9bfcd9b7807e2adaa2f3905c7f0bf"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Bangs_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Bangs_02.uexp",
+"sha256": "ea260b2f8421d60a688d403dc0cb8f47f962ececc18f8dd47ef8e1e1c7454522"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Body.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Body.uasset",
+"sha256": "05a6acae9b56c6c5958515e03618906912ca85175dede9bd3c7bb7a4c453b6f4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Body.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Body.uexp",
+"sha256": "950742726605ca631e019999c81389f795ce22cf4ec6c15c87525c3fde39dae2"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_01.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_01.uasset",
+"sha256": "634af32dcb5e1a36827b4a4459214a94d4d79e5bf33e9eadbd965bda91e24b9c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_01.uexp",
+"sha256": "7b46f6e34d656ea25f51f966412ee9910d2a7c55d1d37a604f01601c60d829fd"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_02.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_02.uasset",
+"sha256": "38e73f1efdd3666c47888ff2f7034dd9366b08cf78964463d1ca4a0b80c5a729"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_02.uexp",
+"sha256": "7b46f6e34d656ea25f51f966412ee9910d2a7c55d1d37a604f01601c60d829fd"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_03.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_03.uasset",
+"sha256": "6fb708386d17b2e204c0778038284618ba5383e77b3c0d2e95bfef1ee398561a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_03.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Equip_03.uexp",
+"sha256": "7b46f6e34d656ea25f51f966412ee9910d2a7c55d1d37a604f01601c60d829fd"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Eyes_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Eyes_01.uasset",
+"blob": "d57a3b9260d534ae.bsdiff",
+"sha256": "75b12b838b45989efee581b21b9f07b408df98de2aee853d2a7122408747eee5",
+"size": 3286
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Eyes_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Eyes_01.uexp",
+"sha256": "db90044a2c0fca9d17fffc3e658ceb3e99dec56efa04d834df7964553647291b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Eyes_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Eyes_02.uasset",
+"blob": "20335aad2ea4311c.bsdiff",
+"sha256": "4e727cd17833198609ea935ba53ec7bf6deb1d652ccadaf123e804a1cd4b1a2b",
+"size": 1787
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Eyes_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Eyes_02.uexp",
+"sha256": "7d859f0b1634f2f0583b2e6e21be1ce4fe328edd4dbfa1032f629db511610aaa"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_01.uasset",
+"blob": "495b9f47fe88be2d.bsdiff",
+"sha256": "51b16328eb03f939ff0bf35e1f663bff49cdf6f980dae5ba1313b59adee4708e",
+"size": 3632
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_01.uexp",
+"sha256": "4575d36c0605bf47a56a199361e96fd23e6845319d3e2d3722eaa1bb5c1bd567"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_02.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_02.uasset",
+"sha256": "5b9d1d1bcae7e93b3f7aeb74fd1ed03244bc9403d8964c063b95b82d995177b3"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_02.uexp",
+"sha256": "ea260b2f8421d60a688d403dc0cb8f47f962ececc18f8dd47ef8e1e1c7454522"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_02_Eyelashes.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_02_Eyelashes.uasset",
+"sha256": "d32959df156d8a7a2d9d8fc5527401a1f353ae17aadaff1e19acb93d39106a05"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_02_Eyelashes.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Hair_02_Eyelashes.uexp",
+"sha256": "ea260b2f8421d60a688d403dc0cb8f47f962ececc18f8dd47ef8e1e1c7454522"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_HairFull_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_HairFull_01.uasset",
+"blob": "1edbbce83a6e5f42.bsdiff",
+"sha256": "9ca76dabc2eb283981e334d593135c445c47c5b91a17428cd01d6f4365a92fc2",
+"size": 3692
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_HairFull_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_HairFull_01.uexp",
+"sha256": "4575d36c0605bf47a56a199361e96fd23e6845319d3e2d3722eaa1bb5c1bd567"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_HairFull_02.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_HairFull_02.uasset",
+"sha256": "7224698638a78cec22342c0226ec981c9c0e6b75778fdbdde1ce7220a8f34f4a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_HairFull_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_HairFull_02.uexp",
+"sha256": "ea260b2f8421d60a688d403dc0cb8f47f962ececc18f8dd47ef8e1e1c7454522"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Head.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Head.uasset",
+"sha256": "3a4f079f6595c44c1cde9ef91e28aee6a4bcee20c38e09f0543a0b0802651a2f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Head.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Head.uexp",
+"sha256": "8d6caa6e2797f37891bb3c87e48016fcb47484b676a1bccf5dfc8262a4954dfd"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Pants.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Pants.uasset",
+"sha256": "bc2b564b6659b73e6c961b81ecf6e6620ca7620517be7e90d1dc59582eb9d050"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Pants.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Pants.uexp",
+"sha256": "9fa2f92a3ee4f513939cf58942230e68f907d1b0b87cf749c4fabf3131f6b287"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Top.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Top.uasset",
+"sha256": "fd5e06697fd7784dd22af53853854911240a2d445c8760127a8f6f96ebe4f9b7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Top.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomMaterials/Lobby/IronFist_Top.uexp",
+"sha256": "f7b95aa6e19fb1bd3d40fd79aa83fcdfc5506c19351a72a1f6d7d62b3abaa412"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_AN.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_AN.uasset",
+"sha256": "26cd12f6b123a4e6feed38bf09c992208e6558e60ff8f5935e3b6f444b4808a6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_AN.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_AN.uexp",
+"sha256": "0a55716bf95451b4ad01b71b46f4c0d3e090ef2a8ef5c12ac6efe8e9b40c21f1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_AO.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_AO.uasset",
+"sha256": "a2f935c879363c55014b5814b8903014b6da855c37faf5342ca7bfe1751f16a3"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_AO.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_AO.uexp",
+"sha256": "f8491a2a9fca09c4b26bee10de584122029c7ba168b1ef94496309b2580f294a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_D.uasset",
+"sha256": "b17382ac36ed8e98105ec12b9f226d9f3d4808d407297c7848306c9f5b4f0ec3"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_D.uexp",
+"sha256": "780225b85623f6ff7c291afa8d63039fdece0c196942dca7000890b81601a159"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_ID.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_ID.uasset",
+"sha256": "5813e7203a969b2e3792c31e2cfc059f095a0ba2b3e84e7c69fcaff308a0088f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_ID.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_ID.uexp",
+"sha256": "8d853088e167f15b06b88353b5637f7feaf92cac9f9625185711dbc713de42ec"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_M.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_M.uasset",
+"sha256": "99b110d4748eab13e00fc35b67d197ae18016437f2b6ff14e75d0485e2526eb5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_M.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_M.uexp",
+"sha256": "7ca6a67d642426bbc38e7f6345e2f2915126fe40543112130e78d5d4fb6d05eb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_N.uasset",
+"sha256": "da143e0d0cc6be3697b53dd8f5ae404e6da0cb018bf296de72b5037c36182e24"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Bangs_01_N.uexp",
+"sha256": "89925454c3ae0489d2d0ac4bb6939619a315063249328e6ea95fda2460d353a9"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_D.uasset",
+"sha256": "aa067a246addacfa1c477bf1933ab349ec2956b8b97dbe84cd4db22411c650f2"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_D.uexp",
+"sha256": "97a78ec3bba66cdaa1d83cea678881a381d6e4678209a3543f4a5e0d99ae3552"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_N.uasset",
+"sha256": "bc30173694be42bd4cdecab86bc88d46e4a3fccfc5a2c0d90e95884c33a69756"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_N.uexp",
+"sha256": "3e2cab6661f3d5c472545ee420e311e93f9e00ebb75c5873ee2ceb3a2caa9c18"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_ORM.uasset",
+"sha256": "51b6d8a7b6582023a660ce4540f6a8c7a006184c9ca6d56453336398e72daffa"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_ORM.uexp",
+"sha256": "fed5879f814af383bcaaa7c9735fb6910ed29835069acb75016c510b1c8b7941"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_S.uasset",
+"sha256": "08fa188ad37e7a84c8f68c7c4696f367133ffc2cb2aec8f25528c555af8c8f00"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_01_S.uexp",
+"sha256": "4cf6daec88beea456184727f9e4edaf79e71ed3a9d78d06e4555638fb8e39316"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_M.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_M.uasset",
+"sha256": "eadb5f10e9e650bb5db7fcadc844c7adae2a6a86b2e5a5cd45eae358440e9bc1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_M.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Body_M.uexp",
+"sha256": "8b17a580943ba913c336b3ac37dda53592d6263c71e6404822090ee7ee4b4c32"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_D.uasset",
+"sha256": "a2a4da2a45b5fb1855c8f5c41e4aba52081efa1936bfba96a173ad306b6ded47"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_D.uexp",
+"sha256": "ca3e402ad459826bfc99a452d7c88caef52de68a1ec8d12ffa6f7841ff2a650a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_N.uasset",
+"sha256": "179494914d8c9e9ac011def7a02dc48bba5d1072ebe6493c7df06fd428e7e0bb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_N.uexp",
+"sha256": "63e9432b904f325427f8171d47c1d48032b2cd965b1f892f850c065599eef0cb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_ORM.uasset",
+"sha256": "b2342fa0c7a5caf430dd6ee1b4dcb72967ba01fd8bba898242c89820310ae07c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_ORM.uexp",
+"sha256": "ad7b022e5a7b2fa00f6554ca8256e56ca5e1824af83c5410dac2a0c302b63fed"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_S.uasset",
+"sha256": "da4131b5bbafd4491ecb97e8ffdf0429127ac148726bab3106abcf96da26385d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_01_S.uexp",
+"sha256": "70dc4b8cc2b01ac9118f5d9b7df8fa76a884d31d3a784e536171c6efce906320"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_D.uasset",
+"sha256": "ba7cb76fc435cf2bafd5ca7f8666e55b9a6304d0e443e93d3765bc4304df7d8c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_D.uexp",
+"sha256": "92ad1d7ed4b68ef8328a16a03cf1c182ecbb09f129e4048df64977b4fdc9f69d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_N.uasset",
+"sha256": "e4757d0a8809887f93e48a3c008ad2bab91600e49b73c91ee53f73771ea12e2d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_N.uexp",
+"sha256": "c894cbd77dfa20df53a5c3a65cab22bc77a0f38c1881ee6a7dc25a34343bd040"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_ORM.uasset",
+"sha256": "a6790ff95931979d3647b9cdb78e834c3c5c280cfc29bf0e121e08eb1621c22f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_ORM.uexp",
+"sha256": "a3cf210b1566a284d0ea642dbcf6ac4a0a6ba18f4a1cd337d812aed9910f1085"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_S.uasset",
+"sha256": "9294f8dfa68dce48798d949d1bbba3cc542fec54f628f3a26def8ac21f7d428a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_02_S.uexp",
+"sha256": "84a30f737c46a31d1cf9e39f6bd6bf04f88d37efc9dda8afae594af97e4001f0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_D.uasset",
+"sha256": "1cda4f28baba9741fd2d7789348e4466cc2b2fa7eda8b5756a9c5c90ca8b7b93"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_D.uexp",
+"sha256": "294fdefd360b36b4a62694017518ad1b416f526905b014fe9a6a6a3afdef501d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_N.uasset",
+"sha256": "7b7d3041c9fe51507930eb8c7a195725620672652d08994ab0a184c3dcb9f045"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_N.uexp",
+"sha256": "ec2e37d81105c1e8365bb48804b34dde141438793915559e2f6e716cbd71483c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_ORM.uasset",
+"sha256": "40c604804db2e8403e02a5bf0d59c0d0dad8af589713bbe5337794f081953693"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_ORM.uexp",
+"sha256": "d1059accef321024ac9992f595ebbd5f85a1b7a51020f1fd1d5b908f585068bb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_S.uasset",
+"sha256": "4bb1ccb9cb686ed7148d553fd00a873d5097f4e6c0f1c970b2248c30a7810669"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Equip_03_S.uexp",
+"sha256": "deb1dcf5db00a831168c2dc1a289e5d600824ff4b0113302e245e42d8e200fc6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyelashes_01_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyelashes_01_D.uasset",
+"sha256": "c96235b7876a2286a03fc30200ca453752dbcd2286ac4145c8714b3c6c5932f6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyelashes_01_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyelashes_01_D.uexp",
+"sha256": "1766decac94128f09a368a90e88b02d31c96d89621f78bae850afa88be7cff96"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyelashes_01_M.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyelashes_01_M.uasset",
+"sha256": "3ab1b27cbfcd5a229017a02e04bfd93b44b55f94275636c905c3a5c39c1e5093"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyelashes_01_M.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyelashes_01_M.uexp",
+"sha256": "50f2bd679a6e27577b483bd84b505f187ec65fa3c69813c2f73ad00a5245385d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyes_01_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyes_01_D.uasset",
+"sha256": "7c29589df199fa6bb57d9e93c77535c5417da15e30815268682ccff785eb5b1a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyes_01_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Eyes_01_D.uexp",
+"sha256": "06d5801b16ba01e91f8bb5c8f374dfa9f75d53a7f4cbc57978065871e9bc1e41"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_AN.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_AN.uasset",
+"sha256": "961b9964ad8426d89509c533ef33017c777e84b3de121d3af1a30dd9f69f192d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_AN.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_AN.uexp",
+"sha256": "f6d147fb8fe2cd33431bfcc11f5a0991e196be3ad3753200925de15bfb87bd34"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_AO.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_AO.uasset",
+"sha256": "518d45b907c6b250f8b51c60c4bb971e8872c5355176bd8d30a22c0a46c2400b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_AO.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_AO.uexp",
+"sha256": "2b3ec19f2546dfccf5d6a395897e78d962de1038a382803024c4d9f5234c1daf"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_D.uasset",
+"sha256": "01751c426894337d6bd26032b70d3f15083bb53e189dcb5f679107518c38ca2a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_D.uexp",
+"sha256": "4af913ef3dfc20f7697c2e99e8f1d1673337d7820534e403960752f357edf131"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_ID.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_ID.uasset",
+"sha256": "a7a2ba65141251277233ff302e09926e8060a4e02c573b474cc3cd181df796c9"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_ID.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_ID.uexp",
+"sha256": "1ae944833962b3406d5a2d8681a8a8b586fa57b2a5c1435aca54e23f036bed10"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_M.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_M.uasset",
+"sha256": "19b453e4b3147a74cd0e53c50c3954af67018cd48f9ee2d2d08a623f5945af42"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_M.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_M.uexp",
+"sha256": "e4760985506466b31fd0f918aedbd275e5b285df9c5425a8ee5e40a6671a5f89"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_N.uasset",
+"sha256": "54278a9f450efe8d2cbe5561a5e676cdaabbf3542bfd5f644e253dc18761bbf1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Hair_01_N.uexp",
+"sha256": "968b4bab62d54e56066e7fc20dd7713ed5d9b02266c65b54494283ff90a2a2ca"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_AN.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_AN.uasset",
+"sha256": "d63c26862b497292e1711a3c3ff92263d1df1884c8782cb9e188ce4f4526bca4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_AN.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_AN.uexp",
+"sha256": "943db49e82adfff8491f3bacfadf99bc083f96f8bd2b3d42eea67f121739ac78"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_AO.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_AO.uasset",
+"sha256": "e2b2daee6d9b83dc6d375f39d5a53440623ad866d7a31d56267fbee70da60e07"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_AO.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_AO.uexp",
+"sha256": "0d16d555de629ea4e5a4655624b4216be2f70ea5c89ef0d40a4b8e5ba30f2423"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_D.uasset",
+"sha256": "d52d831e2d1077257edc715807129be6d2281c8f8c2741a34ad1eadccc5ecae5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_D.uexp",
+"sha256": "4e9594bd9023b22fbd5f539c193a2ec3f52132a61389168c5dc75a099d437c07"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_ID.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_ID.uasset",
+"sha256": "5137bd0a1fa4b6054be858dcd7cab0ff29391431c79ea4d3511ff489c1f338ee"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_ID.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_ID.uexp",
+"sha256": "a73b93fbcb4ed53f4626b29e3f09d349dcecbd5d9226f98f5e332f67185ce960"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_M.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_M.uasset",
+"sha256": "c05e3ae6b5b2f8ded95e6be0231a1441bb133d26b766c5efe52ecbe0cf2d2d3b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_M.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_M.uexp",
+"sha256": "eb5bd3673af79dcb389f36dd84b218d089030b5ac6d3e2274e763f4edb63f526"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_N.uasset",
+"sha256": "fa4473bcd6be9acfdcaba4fd03ae8bf37f049cc40f9f3e094e99fe90e10c68eb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_HairFull_01_N.uexp",
+"sha256": "c6fb7e733aeb09fa8dfdc5d2f268ba2726085a026182d0c6c714d79976c7fe87"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_D.uasset",
+"sha256": "9bfac99b501155178e60d901fc2156f23a0523e5d6bbeead06e6374450659eb3"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_D.uexp",
+"sha256": "df78b1ea7c68cf26df6a6b10d075ba075f6f340bb0ce0cf7468316d09cc3b3bd"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_N.uasset",
+"sha256": "3663c1234dc9aa52b049c4b3419f4dc06acc68c9327da777eff5c30703cec653"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_N.uexp",
+"sha256": "6a7195a48133c21f8331d8fe57512b8ce202b10b3adb5c7458c9147e4afcff2d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_ORM.uasset",
+"sha256": "77ccc4930430b6da258b186d9f239d7359e0ad694efa6f1023fa9ef7b15d491c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_ORM.uexp",
+"sha256": "aeb440424d2cc87e8d188f7738d0c08bf69d41d0dcb4ded282d19043dfffb907"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_S.uasset",
+"sha256": "f0a7147a845efee63b46d1c2c92bd4976b63109f6139918a46b289f335c29a62"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Head_S.uexp",
+"sha256": "751d9290e798d4a47b39c6c5fce206c791e0bb31cee33e83d437394be459b098"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_D.uasset",
+"sha256": "d0333e23de5fb0c1a27d1748aeb00fee6de0037d65aa6f7991aeeb1b28031e68"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_D.uexp",
+"sha256": "fe889cf4bdf363a28290b6f99f2f86fc22ff758c4f075fa01ac3bdbb6b5ecccc"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_NM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_NM.uasset",
+"sha256": "4e85f0dcf3c3984cfb9752494cfffa913c3c13c5a0fe5db996085c3f149976de"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_NM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_NM.uexp",
+"sha256": "89d704d01ce648fa8c71560cf56aa94b15a5d43663c9648672e1ac158f78317c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_ORM.uasset",
+"sha256": "b2be7c8fbac6365d050b02613f10cff45a7c6745df192f6823b5dc9781b56449"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_ORM.uexp",
+"sha256": "1201fa42272ec7051db1b4da1ffcd017d27e8039c2d7d4c6adff346a3ec793ef"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_S.uasset",
+"sha256": "2575416820fa8b8bd17a41b108445ccd752aa052be83169b8877447034d96770"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Pants_S.uexp",
+"sha256": "7aa09857dbd8f91083eab5964983d60ae6ce636b5c1ee74436703acecd8ef7b8"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_D.uasset",
+"sha256": "26c2fc18a6b364fd4fd55eb68a995533c42b2e85172fd202fb63c35318d2749a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_D.uexp",
+"sha256": "5aa44ba6c7b80da1429cbf47af04e46a61eec510d2ff9e7e1627e295bdbcc39f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_NM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_NM.uasset",
+"sha256": "2454f43ab4e110efbe88478c3119ec3324a34241fd6256af5e2b2ad580ee97ed"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_NM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_NM.uexp",
+"sha256": "803b1861342ce9f721b82b74e4fc364962a9b67bc1ace022d6195de142ccbf17"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_ORM.uasset",
+"sha256": "477f2d561ea0dc3f3693805fe86764d3302e1d9b8d757b5e6a572527cdf46cdf"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_ORM.uexp",
+"sha256": "b0ad4f61f194bc9068bb555b808eebba3d3a8e1a023d7b6ba8e912df768af77e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_S.uasset",
+"sha256": "2287b5c533fdd6e8a93362845a87d58912ac098403f39e5b25b59c13e19c0565"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/CustomTextures/IronFist_Top_S.uexp",
+"sha256": "bc92253586cc6b8d68c6c9936fabaaa9d4e0b3252f02ccf632555cca856386e4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Body.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Body.uasset",
+"blob": "b291698ee335958a.bsdiff",
+"sha256": "e7449cde892d67ee1c394e62525da541bce11cf189e9ea4c353cb3e45149d0a7",
+"size": 2797
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Body.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Body.uexp",
+"sha256": "2cc3822d4766cc4115327f0eda18f9795a14a1eaf80cb81c922964be8c9fae32"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Equip_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Equip_01.uasset",
+"blob": "522331f6268b1802.bsdiff",
+"sha256": "a461bc795f4880e39c57d5658e5eb53bbb849ab5e2ad75170a97ac2bb6da91af",
+"size": 2858
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Equip_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Equip_01.uexp",
+"sha256": "cb8b26597e3a089b87b1a5b15dbc1007fc443c21b7446fb283cbe707e55fb543"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Equip_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Equip_02.uasset",
+"blob": "830fca011756d128.bsdiff",
+"sha256": "7d22c0548c63347ebf416d38c76606ff4c1bc3062cf7cc2b8cd898948f31ec82",
+"size": 2858
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Equip_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Equip_02.uexp",
+"sha256": "cb8b26597e3a089b87b1a5b15dbc1007fc443c21b7446fb283cbe707e55fb543"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Hair_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Hair_01.uasset",
+"blob": "8573767e0fbebc78.bsdiff",
+"sha256": "534fcb68190a13f50938ac2f1cdf078123ccee9e0c10ea4477cc2d8acaaa13d8",
+"size": 3561
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Hair_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Hair_01.uexp",
+"sha256": "fca1ac8b01ac6b397836f8b8e30d7c6d0e710c5cdef822d08c71917f1c07f2e6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Hair_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Hair_02.uasset",
+"blob": "63a0b0f6f4f65506.bsdiff",
+"sha256": "0dcff7ff556de7068664549e320d97cd38032ba9242603f7ec641c05cc165fd4",
+"size": 2193
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Hair_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Hair_02.uexp",
+"sha256": "ea260b2f8421d60a688d403dc0cb8f47f962ececc18f8dd47ef8e1e1c7454522"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Head.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Head.uasset",
+"blob": "222115e2b3472845.bsdiff",
+"sha256": "07d006f11ca49728f65bcc49e1a27808f2f75369d716a55dd3a2ccbc0d2839b2",
+"size": 2924
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Head.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/Lobby/MI_1052500_Head.uexp",
+"sha256": "2f0d0f6449edfea25a1a3360295472a83ac3137e69d3caed27fcb5d0830ceb13"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Body.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Body.uasset",
+"blob": "bf8fa10e976fc0d6.bsdiff",
+"sha256": "e985fb2993020e694a2b61e937bab1ed6ad12fc415d4ab1c1fd75c31a2cab433",
+"size": 3195
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Body.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Body.uexp",
+"sha256": "8a14bd5cb0e1efb1b5c60def9d5ee90d603b91121a2015c43d8100bac3923a71"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Equip_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Equip_01.uasset",
+"blob": "b90ce00bc5c8e13f.bsdiff",
+"sha256": "fcde1501e1448737e970887923b2f72d6f9841c927427a3d143a379cba3cac97",
+"size": 3256
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Equip_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Equip_01.uexp",
+"sha256": "762cfa5f91e7146f2f72e91bdcdf7749ab379957f5352ae4e6831bc39e98530a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Equip_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Equip_02.uasset",
+"blob": "06e987c29c66315b.bsdiff",
+"sha256": "df2fc6ee10782ce2db3c41a4af3df4512fd4b3dbf251b1d5c47f413c6046935d",
+"size": 3256
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Equip_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Equip_02.uexp",
+"sha256": "762cfa5f91e7146f2f72e91bdcdf7749ab379957f5352ae4e6831bc39e98530a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Hair_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Hair_01.uasset",
+"blob": "db3cb2c88f97274d.bsdiff",
+"sha256": "f9b555b9c3a78d35b5a429fda79da831356bf5a7e53ca5befaab9dfba12a0b5b",
+"size": 3959
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Hair_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Hair_01.uexp",
+"sha256": "97f1cb5839a16756c88cc8209e83eeacbdc7933e8a4c6831efcec483104e616c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Hair_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Hair_02.uasset",
+"blob": "edce167a354a4cde.bsdiff",
+"sha256": "bac254e86058cbc539352492c2bb2cf5f6cae5ef1651a1ce80ab3a882a271f42",
+"size": 2402
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Hair_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Hair_02.uexp",
+"sha256": "4b4f9da7533db9474439cf23c93fe415ff01efc5781df68b3a1ceb6f9343bcee"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Head.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Head.uasset",
+"blob": "f808c09c1edbf1fb.bsdiff",
+"sha256": "91d742ae23a0b218376c3d11117bd5c090a56a93136aa9b941376f2355a6fd3f",
+"size": 3322
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Head.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Materials/MI_1052500_Head.uexp",
+"sha256": "4b8df86809fe1fd4001a85f1cfa2de0b1327cdd5dcf1a44e0482ef8525575fb1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_1052_1052500.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_1052_1052500.uasset",
+"blob": "d9f4e7fd4d8e5b98.bsdiff",
+"sha256": "9e09e310048c11c9d63291c5867d53bbe62a4ea6479af050fcf4122c29477c0e",
+"size": 16958
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_1052_1052500.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_1052_1052500.uexp",
+"sha256": "ba76dfb9d81e0d0d02769324572529807dc0a14b1d4361350c0a5da813a5628d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_1052_1052500_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_1052_1052500_Lobby.uasset",
+"blob": "0b78dc64dce7b72a.bsdiff",
+"sha256": "6cec7a9718e101cfa12aff33d080a6d6789235387c17df3c70a527cceaaba623",
+"size": 17246
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_1052_1052500_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_1052_1052500_Lobby.uexp",
+"sha256": "2800e5c906706a1eafbdc09425fa2c63ad9a30b671bd86634f05c8deb8cb5f6c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_Shell_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_Shell_Lobby.uasset",
+"blob": "06f814d1fae2ae8f.bsdiff",
+"sha256": "248b037b0ee41aa1eef08fcfa4321915a635a60b95d6a60e681e321b32092da7",
+"size": 11731
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_Shell_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052500/Meshes/SK_Shell_Lobby.uexp",
+"sha256": "9d960fb0df72e3e256018a2c98824c6886c1a570961f07d52fd9221b48c00e42"
+}
+]
+}
+}
+}

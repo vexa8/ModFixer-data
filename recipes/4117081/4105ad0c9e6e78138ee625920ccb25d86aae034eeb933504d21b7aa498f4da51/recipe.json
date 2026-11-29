@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "8758",
+"archive": "8758-22762-PokemonSFXAudioFixes-8758-1-2-1779497566.zip",
+"archive_sha256": "4105ad0c9e6e78138ee625920ccb25d86aae034eeb933504d21b7aa498f4da51",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"PokemonSFX_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"PokemonSFX_9999999_P.pak"
+]
+},
+"source": "PokemonSFX_9999999_P",
+"category": "audio",
+"output": "PokemonSFX_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"blob": "2ebe3bbd92d05a64.bsdiff",
+"sha256": "4324f02d53bbc728bba598b871d69f5a21405c1e8c69c78877ed41cf25d9c0b9",
+"size": 129746610
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "5306",
+"archive": "5306-13717-(1) MvC2 announcer voice pack (Mute Galacta)-5306-1-1-1766261688.zip",
+"archive_sha256": "c179235be3c076149fbee73497c0ad79c795803b9e76a0a22001a6f9a620978b",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"MvC2_galacta_mute_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"MvC2_galacta_mute_9999999_P.pak"
+]
+},
+"source": "MvC2_galacta_mute_9999999_P",
+"category": "audio",
+"output": "MvC2_galacta_mute_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"blob": "2ebe3bbd92d05a64.bsdiff",
+"sha256": "f072f42a5af3d5e9a0e91f4d745175098579756e04c76261fea9f6901507ac28",
+"size": 13408219
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "deb29db2c312f7cd1455bd1b75ab696e03153015eb5399ff81835c88b9dff921",
+"size": 2700297
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

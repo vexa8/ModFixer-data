@@ -1,0 +1,60 @@
+{
+"format": 2,
+"mod": "12808",
+"archive": "12808-34085-No Tie for White Fox (Cosmic Kumiho) 12808 1 2026-09-11T16-58Z 2UyHOCZ9m.rar",
+"archive_sha256": "3d9d08eb7ea264cc4495d5b51f39cd7f407f1ba18ea0f03032cf44ab3eabdc8a",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"CG_WhiteFoxCosmic_NoTie_Fixed_9999999_P.pak",
+"CG_WhiteFoxCosmic_NoTie_Fixed_9999999_P.ucas",
+"CG_WhiteFoxCosmic_NoTie_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"CG_WhiteFoxCosmic_NoTie_9999999_P.utoc",
+"CG_WhiteFoxCosmic_NoTie_9999999_P.ucas",
+"CG_WhiteFoxCosmic_NoTie_9999999_P.pak"
+]
+},
+"source": "CG_WhiteFoxCosmic_NoTie_9999999_P",
+"category": "other",
+"output": "CG_WhiteFoxCosmic_NoTie_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060302/Materials/Lobby/MI_10600_1060302_Body_03.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1060/1060302/Materials/Lobby/MI_10600_1060302_Body_03.uasset",
+"blob": "5d38cba5cbd041b5.bsdiff",
+"sha256": "4c201f4b71c4a3e48ad9beea732a5203cb0088ffd64631fb11f9a52d7b63b646",
+"size": 1240
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060302/Materials/Lobby/MI_10600_1060302_Body_03.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1060/1060302/Materials/Lobby/MI_10600_1060302_Body_03.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060302/Materials/MI_10600_1060302_Body_03.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1060/1060302/Materials/MI_10600_1060302_Body_03.uasset",
+"blob": "e645a442165a9cb8.bsdiff",
+"sha256": "d599332582e04e61eb39a4b68394ebdd0029539a13a1c3158019f3755bf19852",
+"size": 1228
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060302/Materials/MI_10600_1060302_Body_03.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1060/1060302/Materials/MI_10600_1060302_Body_03.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+}
+]
+}
+}
+}

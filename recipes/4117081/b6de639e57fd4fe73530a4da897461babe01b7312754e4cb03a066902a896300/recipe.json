@@ -1,0 +1,74 @@
+{
+"format": 2,
+"mod": "9015",
+"archive": "9015-25905-Devil Of Hells Kitchen Overhaul 9015 1.1 2026-06-29T06-40Z GRi0mPTji.zip",
+"archive_sha256": "b6de639e57fd4fe73530a4da897461babe01b7312754e4cb03a066902a896300",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"DaredevilMCU_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DaredevilMCU_9999999_P.pak"
+]
+},
+"source": "DaredevilMCU_9999999_P",
+"category": "audio",
+"output": "DaredevilMCU_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1055001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1055001.bnk",
+"blob": "951b0dacab495c92.bsdiff",
+"sha256": "b44a705bad21d180039c7a5b067ba4050b45f46db481af2a283bee71f3ddbdca",
+"size": 4174864
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1055500.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1055500.bnk",
+"blob": "24fcdb725f94d9f9.bsdiff",
+"sha256": "a9714d95b0423e42cd6b3611f09527322470c48a4c01c9146ae950d1cef4dfb8",
+"size": 3206543
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1055501.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1055501.bnk",
+"blob": "2424377d45889a18.bsdiff",
+"sha256": "428682a8340ea801016c48f3b97de0191990b9a6d9cd4c79c10fc7f3317ae781",
+"size": 1346473
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1055502.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1055502.bnk",
+"sha256": "41f4086c692e6282034fe38d61361992b632ca5337ff491159cc535458564a01"
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1055800.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1055800.bnk",
+"blob": "bc5f30732d5d6f0c.bsdiff",
+"sha256": "374b102859a68e7e95d7b7a49772a3cc6835e41a73f45de9f95c210f958699e4",
+"size": 1803643
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1055001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1055001.bnk",
+"blob": "82cd7ebf014e71fc.bsdiff",
+"sha256": "e5c220d7a88be47e204b289adf08aac223299126b9128085cd7729c4ebea0121",
+"size": 11750048
+}
+]
+}
+}
+}

@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "5371",
+"archive": "5371-13607-Ali your a nice guy-5371-1-0-1766135419.zip",
+"archive_sha256": "f3be965b8d84e478ba09f56341a1877c82e531a527dc024c57ad0ce5bdf6df06",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"YSGTD_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Yes King Hulk ult audios\\YSGTD_9999999_P.pak"
+]
+},
+"source": "YSGTD_9999999_P",
+"category": "audio",
+"output": "YSGTD_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1011001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1011001.bnk",
+"blob": "bcb07a3b983483fe.bsdiff",
+"sha256": "293992bab83ba588fd085afaae7cbbb26451b2183d61a14973818dac6328182a",
+"size": 4019437
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

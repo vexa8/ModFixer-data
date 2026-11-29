@@ -1,0 +1,74 @@
+{
+"format": 2,
+"mod": "2949",
+"archive": "2949-6797-Emma - Top Heavy-2949-1-0-1746371625.zip",
+"archive_sha256": "a0866c114a7bb9c6a268af53b722675ba4bbeae3368cdcf3a9cd463574f75835",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Emma_-_Top_Heavy_Fixed_9999999_P.pak",
+"Emma_-_Top_Heavy_Fixed_9999999_P.ucas",
+"Emma_-_Top_Heavy_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Emma - Top Heavy\\Emma - Top Heavy_9999999_P.utoc",
+"Emma - Top Heavy\\Emma - Top Heavy_9999999_P.ucas",
+"Emma - Top Heavy\\Emma - Top Heavy_9999999_P.pak"
+]
+},
+"source": "Emma - Top Heavy_9999999_P",
+"category": "mesh+anim",
+"output": "Emma_-_Top_Heavy_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001.uasset",
+"blob": "fc066df98a955af2.bsdiff",
+"sha256": "ee96064c55fed3e07c54c2b38e94392fb7c3b512c3c917e74a7a4cebc398b578",
+"size": 13942
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001.uexp",
+"sha256": "29467d1000e8f03d0077222d81ebfb1eb2e3a348f80d6658b58b1934910c5b1a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001_Lobby.uasset",
+"blob": "6a52fc8dda3d73f7.bsdiff",
+"sha256": "d1e545e9b415980fe2297f2004c0b8a521f6e26caf5fae7a0badf76233e67f3e",
+"size": 14326
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001_Lobby.uexp",
+"sha256": "85530935ff0937f96500667cceb2d35cc40a004b94e167c7fd871225f93b633d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001_Lobby_Skeleton_AnimBlueprint.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001_Lobby_Skeleton_AnimBlueprint.uasset",
+"blob": "4820feb5baa15125.bsdiff",
+"sha256": "83246487da632cfb4f4b59730676d935c437cef277e9fc3977e16053ace55f3f",
+"size": 6048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001_Lobby_Skeleton_AnimBlueprint.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1053/1053001/Meshes/SK_1053_1053001_Lobby_Skeleton_AnimBlueprint.uexp",
+"sha256": "c76c8324acd38c217e99cd50132bfac87f77a9f40d4dd1848e302c06410aeebb"
+}
+]
+}
+}
+}

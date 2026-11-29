@@ -1,0 +1,824 @@
+{
+"format": 2,
+"mod": "3322",
+"archive": "3322-8090-XTron Grey 3-3322-3-0-1749078494.rar",
+"archive_sha256": "4400edc332acf176433c0614b3e00de4b20624ce24d8715c15d57a4e140308a6",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"XTronGREY3_Fixed_9999999_P.pak",
+"XTronGREY3_Fixed_9999999_P.ucas",
+"XTronGREY3_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"XTronGREY3_9999999_P.utoc",
+"XTronGREY3_9999999_P.ucas",
+"XTronGREY3_9999999_P.pak"
+]
+},
+"source": "XTronGREY3_9999999_P",
+"category": "texture",
+"output": "XTronGREY3_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_D.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_D.uasset",
+"blob": "7b09cef89496faad.bsdiff",
+"sha256": "fec252ab472b957030fffa973193fec2a9e31db084b9ca78ebd6633c9356b665",
+"size": 1274
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_D.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_D.ubulk",
+"blob": "51a2e0081bc3c5f1.bsdiff",
+"sha256": "a4a04d99d041fb430cb25db8e70fe7b00acb83467d056ef0bea04d6f35689d5c",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_D.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_D.uexp",
+"blob": "78d4c5bb4b7172e3.bsdiff",
+"sha256": "85295a63ebf81a14b65d3ba83314a18d47368bce7e0e7361ef8cf0e3999da55f",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "1120bf92d4724d71.xz",
+"sha256": "79dccdb5310b6efbc7ed9bd83823352e7d0627d98ea3137756910e657101afda",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_ORM.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_ORM.uasset",
+"blob": "8ef5df662edd0f77.bsdiff",
+"sha256": "36d056c7f2af373dfb2d1ce8e9389012969903772561be69d2ad2569e159708a",
+"size": 1236
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_ORM.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_ORM.ubulk",
+"blob": "60547545f8746d06.bsdiff",
+"sha256": "437464f53c77c8d6bb1a0ec94b1bf091434c4ba78823e1dace6dc69ef4883885",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_ORM.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_ORM.uexp",
+"blob": "97a60ab0556bee82.bsdiff",
+"sha256": "592d771a6078d24904779162037d33748bb7c5ba9813bcc116386598ffda6c23",
+"size": 3048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_S.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_S.uasset",
+"blob": "84a5e2ef3ef6265b.bsdiff",
+"sha256": "04340f7e46fbe5b09d3830a6e98ee461869b37d8c75cf78a22bae33e053ad37c",
+"size": 1230
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_S.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_S.ubulk",
+"blob": "f9710cc3bf75888b.bsdiff",
+"sha256": "88393f17baf60415dda3fe50d65f9a74dc1444cc53df7f30038cea05a503b8ad",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_S.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Body_S.uexp",
+"blob": "d83b31237b887d3a.bsdiff",
+"sha256": "aa964cc458fb123ed6b6e64885bcfa57bfc58fa9a192d13ed1bf3fbb82f01de7",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_D.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_D.uasset",
+"blob": "b2355a74aa5d34f3.bsdiff",
+"sha256": "1ab8f43d4a15db6e27f0337a62f0e72ff102a1e36295f4200a85710e48aa0649",
+"size": 1286
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_D.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_D.ubulk",
+"blob": "049a385ecdafff1c.bsdiff",
+"sha256": "3ea6acc6890390ed453799f891d6b8305c7ce8adbc75e7b248cb3a8394768f20",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_D.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_D.uexp",
+"blob": "a30342585f2f5dc5.bsdiff",
+"sha256": "b8a7f0e16dad5621d9dc3f72bd71f6c48469c41a2adef54e7177e487e3d99e0a",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "8e1f6aa8f87519aa.xz",
+"sha256": "90a20eb71491f2383e095f335bf2c9091ff75040554a643a768d82b9f5e9bbe2",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_ORM.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_ORM.uasset",
+"blob": "aca0c5d3271bfaed.bsdiff",
+"sha256": "72f657c4834dc4251bd51950cec403151a0630678e91ec660e8d9c0cc95c3728",
+"size": 1248
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_ORM.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_ORM.ubulk",
+"blob": "a88d919688308201.bsdiff",
+"sha256": "3912884c5ee4221de57ae44e40a5922bb78f2fa2ee771290340083515b785e5e",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_ORM.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_ORM.uexp",
+"blob": "2ae709a3d977eb82.bsdiff",
+"sha256": "0cdead22ae6319e1117c9855859a2770bbe660abc1ee6f0b72ad196f5e785aca",
+"size": 3048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_S.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_S.uasset",
+"blob": "279eac81072a9671.bsdiff",
+"sha256": "7cda702eb5489c737246d406b5a00a39e36584ef1a0887aa3358bda0b65461e8",
+"size": 1242
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_S.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_S.ubulk",
+"blob": "87ef8573374fecd0.bsdiff",
+"sha256": "efa9736d511024ce5ba0da7917f27a52194932d53be681d311907562275a4c21",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_S.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_01_S.uexp",
+"blob": "049a7a3362087c42.bsdiff",
+"sha256": "f147f06d492caf4cb8f4d532ce956bb949bba4a5e65a3c5176a03fcebe01c16f",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_D.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_D.uasset",
+"blob": "9a61785967d367af.bsdiff",
+"sha256": "99ad91807dcfdb187667a14114e0506fc3203e1e900848cca8059d31b8c01d2d",
+"size": 1286
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_D.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_D.ubulk",
+"blob": "f642651eeb56b5db.bsdiff",
+"sha256": "e8458c2ab83c42bf54dff51605f1e7c7c7185b2662b00f7cdb83038ba7d1acd0",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_D.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_D.uexp",
+"blob": "1a8e69d0b87cff96.bsdiff",
+"sha256": "9c8f34d4534c0f29892a79fbba7c5697bfa751a55d85c349a7a01b4b21b8f477",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "b1ecea78a6b8cd39.xz",
+"sha256": "b7a245691380f521c66414f44cc6c0657fcb4a529c809e442a0b4f74b25a6aa7",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_ORM.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_ORM.uasset",
+"blob": "ff856fd7b4cebbcc.bsdiff",
+"sha256": "7f1e955aecfb496fb27aea5c66268596f064b35ee74caa929e77453c48da46ba",
+"size": 1248
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_ORM.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_ORM.ubulk",
+"blob": "f2089a7b1b0238ef.bsdiff",
+"sha256": "6c624d745f263a177cc409d7da40bfc3a0da01716152ed85c820ee1c989bda77",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_ORM.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_ORM.uexp",
+"blob": "306fc9ff777573f7.bsdiff",
+"sha256": "80a93ccc232d7e00c63a6bd9f8d744ce3de1c1161a2f0cf8eacc9d33aef5e076",
+"size": 3048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_S.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_S.uasset",
+"blob": "0610aecf78bd60d7.bsdiff",
+"sha256": "2181cb1d7063c9bb2c9b62c2c7882f3e7dcf9dea9a4ab7973e281d90928d7e42",
+"size": 1242
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_S.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_S.ubulk",
+"blob": "16ce77b400615be0.bsdiff",
+"sha256": "e93f132ed39da365831b50bc2ed0850dfd3b282d3f035247b96a8058355c3e65",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_S.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_02_S.uexp",
+"blob": "bf61a9284b7114e3.bsdiff",
+"sha256": "3872c4de66d3f287488b28e332bc283020f7be871a94b08b209cee4f2040a148",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_D.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_D.uasset",
+"blob": "8989baf492c54343.bsdiff",
+"sha256": "b3b905fc2a2f6d28f7b4dfa8bc93300b65487902b9cf3c93a0175480e01a98b0",
+"size": 1286
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_D.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_D.ubulk",
+"blob": "4aadda8c6877a22d.bsdiff",
+"sha256": "c14e17ee5ec8aa9492f325e01850756b2e27038955d2f37ec5ac0e8e88245bb4",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_D.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_D.uexp",
+"blob": "0f7c8f2a9541ddd3.bsdiff",
+"sha256": "388d36edc46264365e97fe0c8eeaf593524a2b4ce645172e950184be264924a2",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "9dad897a5199f1c0.xz",
+"sha256": "6d42f08afb71c71777a2fbf18a750dd4f298190d3ceeddb12baeeecf7a5a0693",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_ORM.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_ORM.uasset",
+"blob": "1ef093deab65b3e3.bsdiff",
+"sha256": "df64893c36dbc20a9ec95ba4e9ea7e69426ebd182f40552fc3d1a4a2fac220a3",
+"size": 1248
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_ORM.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_ORM.ubulk",
+"blob": "853bd40db904ecb0.bsdiff",
+"sha256": "4697e3ef367c998b72b7aa856bb1a8f88d614b5397678fa168b7e5dd542bbd7a",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_ORM.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_ORM.uexp",
+"blob": "c3da435e17268e14.bsdiff",
+"sha256": "52f18a60cc7b9a12b9736556f7a2ff85ffd779311c7ce9515a119d812bcc98de",
+"size": 3048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_S.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_S.uasset",
+"blob": "6f1976600045d9bf.bsdiff",
+"sha256": "7016744f8383ca836a071c707c726f03d55420e67e72561b0cdfacc013dce115",
+"size": 1242
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_S.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_S.ubulk",
+"blob": "c5101d51ddc8303b.bsdiff",
+"sha256": "c2f347021e549dfc149360113b57bbe86c1c34033ec0a02247274d6aff52a048",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_S.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_03_S.uexp",
+"blob": "c54e85499f3675d7.bsdiff",
+"sha256": "51dc1b67e9772d5bce77f9f8f2c81c59715b0019e38888a3d7c20fcbff805960",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_D.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_D.uasset",
+"blob": "59326739dac49f83.bsdiff",
+"sha256": "239159a2f580fa5a62f53facd23ac05b3749cf2178226c6e787c643c9dccd65b",
+"size": 1286
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_D.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_D.ubulk",
+"blob": "5e39d7034d7a289a.bsdiff",
+"sha256": "634ade880e5a0b77314191f22250197f0c547b19923d120366f20f95eaf17de5",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_D.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_D.uexp",
+"blob": "46cf85d9f06e8867.bsdiff",
+"sha256": "c3203dc6f5e2247e7a7eea5be8fe533c363e30c2f77537c2bfda139fb159eeb7",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "05d457d2139a53ab.xz",
+"sha256": "5199f476f715450d4987fd66b5927129eda42dfef89966619c673b4d507b0a0d",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_ORM.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_ORM.uasset",
+"blob": "8492ab6ec92c4ca8.bsdiff",
+"sha256": "7a8920acc8a1a0a7a2df5e2a30608f32bb37adeab6c8a5e62467c943d2a2fff7",
+"size": 1248
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_ORM.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_ORM.ubulk",
+"blob": "b4f5ea287a7f9ce4.bsdiff",
+"sha256": "8f2a1f85c58009ca01bdf4357c6bb123f7aba0f83236581504f62e11d3a6fe9d",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_ORM.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_ORM.uexp",
+"blob": "6dd24153bdb546c7.bsdiff",
+"sha256": "f6338fdd3e2d8f6eab11b07dc74a158bd6bc7ee1ad72618fad99d54275a56c64",
+"size": 3048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_S.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_S.uasset",
+"blob": "515a34271c817222.bsdiff",
+"sha256": "b2ee93ddec7f3edee976d7594c6dce094eaf3595255ce3c6069adb1ff1d9c63c",
+"size": 1242
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_S.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_S.ubulk",
+"blob": "e4ec7b0caf323daa.bsdiff",
+"sha256": "41156b0879684f1a1c7573fbd1de7904debc226c60b823f9f665273126b400ef",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_S.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Equip_04_S.uexp",
+"blob": "36fc69c657bbbbec.bsdiff",
+"sha256": "f321cdecf8aad3616beafa21b6b0960cfe8332faf13f8ae4549aa856741ea3da",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_D.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_D.uasset",
+"blob": "6f5ee1d262050b6f.bsdiff",
+"sha256": "d3b05ad6600b25fb6c482839ed6de676ef1f697eae68d79cd87614de47d60d4c",
+"size": 1274
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_D.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_D.ubulk",
+"blob": "fcf759742edee2a5.bsdiff",
+"sha256": "70b8370930b0cdac8c8b617d8cfbb7fbc3218e0388478efda70718f96dd4bccc",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_D.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_D.uexp",
+"blob": "1e8524b30118578b.bsdiff",
+"sha256": "f588b97a149123fcbaa085cdd871dc1988eaadd61654a1f0f105c3e5b7f862a7",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "b38c5bec17a7f328.xz",
+"sha256": "3de0f2a3199c7c8f2df2afcef06ea51e9f274cbf1f437454344ceac63bf471e5",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_ORM.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_ORM.uasset",
+"blob": "620697781fcf5a6c.bsdiff",
+"sha256": "ae4a7e7f5fe9ec605749b1f6a02a26c9b73c5e3a64a6c46e58f966f0667105ee",
+"size": 1236
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_ORM.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_ORM.ubulk",
+"blob": "b563b3a61ef7dfba.bsdiff",
+"sha256": "8b8fa6064eefc54c5af373ed2b44d812bc3a873090db9b5d5af2ceb26e7ef4ad",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_ORM.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_ORM.uexp",
+"blob": "6818c646ef21049b.bsdiff",
+"sha256": "b6c154b6265c76d0d636b55e8e5e4c4b5573c3f001b7e0d65ad1fd153d5b4d89",
+"size": 3048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_S.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_S.uasset",
+"blob": "407764b7f0310dff.bsdiff",
+"sha256": "450f3e21bf4a2e8b09cf325cde9d15a3d9bb98a6ccc35f059e332de9031d2bef",
+"size": 1230
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_S.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_S.ubulk",
+"blob": "c14f94b0637a6af2.bsdiff",
+"sha256": "d2cd7657d94dda9d603c0224e66ef964a0376402becd7b9a3a895974ea94500a",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_S.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Textures/T_1028500_Head_S.uexp",
+"blob": "caecaade114e763b.bsdiff",
+"sha256": "e308ca9ec2c5209158713aefbf45c4bbb9d031d604ec93a164b73f2c186f0116",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/Hand_Cannon/Textures/T_1028500_Weapon_02_ColorID.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/Hand_Cannon/Textures/T_1028500_Weapon_02_ColorID.uasset",
+"blob": "ec44a63989de2f92.bsdiff",
+"sha256": "4c172f60e5209a0d8bc2943bc29ce546c922e1af62256c5a154ff7760206151f",
+"size": 1347
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/Hand_Cannon/Textures/T_1028500_Weapon_02_ColorID.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/Hand_Cannon/Textures/T_1028500_Weapon_02_ColorID.ubulk",
+"blob": "be4073e6b3cbd797.bsdiff",
+"sha256": "ba0c9d3c8cbf0352553ef33e64680d3aa96ca8f55d2a8b0d336d79495e3dccb7",
+"size": 1392640
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/Hand_Cannon/Textures/T_1028500_Weapon_02_ColorID.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/Hand_Cannon/Textures/T_1028500_Weapon_02_ColorID.uexp",
+"blob": "c66d0ea49477cde6.bsdiff",
+"sha256": "672d34ce5df2fd3cbd3504346590db145d72537c1757374a8d327a389feb4c59",
+"size": 5811
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/Hand_Cannon/Textures/T_1028500_Weapon_02_ColorID.uptnl",
+"op": "new",
+"from": null,
+"blob": "233dd83b1335681f.xz",
+"sha256": "a05b8257a04c36a2dd92ccdea5194d4c27b05a07f6ed50f0e9dbd94206a56f6c",
+"size": 4194304
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_01_ColorID.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_01_ColorID.uasset",
+"blob": "841b3af74f031c09.bsdiff",
+"sha256": "cdd420a80a0926290ee8ff9e231b777dd654275eb5e78646bdb09afdd203de3a",
+"size": 1401
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_01_ColorID.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_01_ColorID.ubulk",
+"blob": "6f8a433c0923f8c6.bsdiff",
+"sha256": "073986b738c718a0ec675bcf0dfdb0cd420a69e2ba113d6a66f8019836f15a1a",
+"size": 1392640
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_01_ColorID.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_01_ColorID.uexp",
+"blob": "921a01f4bb16cab8.bsdiff",
+"sha256": "1d405d3755e22a25ea0718ca781aeafafccea649f671aae22c7cabab615660a5",
+"size": 5811
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_01_ColorID.uptnl",
+"op": "new",
+"from": null,
+"blob": "04c317a6830f5c46.xz",
+"sha256": "15a1a663acb9f0f1f0b727d8d014ded0ee4a2f20a083846cb6a73dcbcad2d968",
+"size": 4194304
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_02_ColorID.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_02_ColorID.uasset",
+"blob": "f00b50744b716e25.bsdiff",
+"sha256": "3e067a3ec745582404ed8b233f65cdbb03c7318049c2d5ec6d32658ae7911032",
+"size": 1401
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_02_ColorID.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_02_ColorID.ubulk",
+"blob": "6658972650a86537.bsdiff",
+"sha256": "ce982550111056cb06b079bd9dc6deec34fa5df67c514aa27f62c88d61b2606f",
+"size": 1392640
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_02_ColorID.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_02_ColorID.uexp",
+"blob": "65ac87287311269b.bsdiff",
+"sha256": "4196ee08003642343cb30f66b3f534ff3b18b39836774eead5ad53f5a59fea1a",
+"size": 5811
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_02_ColorID.uptnl",
+"op": "new",
+"from": null,
+"blob": "1dd4f68f0abfc88e.xz",
+"sha256": "e8682fb55cb50a5092b575b6332075ab98db3218f12d92a72362229d5e9b3868",
+"size": 4194304
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_03_ColorID.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_03_ColorID.uasset",
+"blob": "3959366097001328.bsdiff",
+"sha256": "b4d58cae14829acfa064926c2f5eec4f1b44b8d625a81c1438f98e3b4de2402f",
+"size": 1401
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_03_ColorID.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_03_ColorID.ubulk",
+"blob": "b68130af70f3d9e7.bsdiff",
+"sha256": "94c8f4b821f4ef6c2ac97b7c0e8be6e613119dc1f85ffdc48d0e3bce6e1ad6d1",
+"size": 1392640
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_03_ColorID.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_03_ColorID.uexp",
+"blob": "5581d8baf2015e60.bsdiff",
+"sha256": "7ad51650e2e3d8e4a2ef6872048828443ead9d1ff5f257e75af4a7026ffcb385",
+"size": 5811
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_03_ColorID.uptnl",
+"op": "new",
+"from": null,
+"blob": "21d7e0fdfc6adf8a.xz",
+"sha256": "ad798541934b36d1a957f97d71c87943918ea62aba420fa646f0a3ad2551c3d7",
+"size": 4194304
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_04_ColorID.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_04_ColorID.uasset",
+"blob": "e148e6311741ca3d.bsdiff",
+"sha256": "6631fd5ba46a465dad12d5df453bece3575c46acd3b397b79fb481ca3378ce65",
+"size": 1401
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_04_ColorID.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_04_ColorID.ubulk",
+"blob": "c0472f09c7187376.bsdiff",
+"sha256": "78ee3c2f5fa1515af9ca3f1db2745c45e708e5cd9a4200b98d0faf9812bd82eb",
+"size": 1392640
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_04_ColorID.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_04_ColorID.uexp",
+"blob": "f86edfe5127ff315.bsdiff",
+"sha256": "c7e2cf7af21f0edd452463e7f06be8d262765ffd4089864cc2c6886b028dddc5",
+"size": 5811
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_1028Legion/Textures/T_1028500_SpecUAV_Weapon_04_ColorID.uptnl",
+"op": "new",
+"from": null,
+"blob": "9c8cce7fc85af495.xz",
+"sha256": "11021aadb2db7d1975b0b62429c748f25997b3540c0a1a37f9a3fb8670696e87",
+"size": 4194304
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_02_D.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_02_D.uasset",
+"blob": "e237bf5139295ae3.bsdiff",
+"sha256": "822be9858d96d808027023fb329a6ca31f6d103b273e8c1f91853016ed241eb7",
+"size": 1382
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_02_D.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_02_D.ubulk",
+"blob": "f2393a62eb4ce258.bsdiff",
+"sha256": "53884911d9c9e7482b2df59d03dbb27caa99e8bcf5e2fc1770e158808cf927ea",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_02_D.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_02_D.uexp",
+"blob": "0024b5ccec4b7780.bsdiff",
+"sha256": "94b8d4d6dbee42db7b70d1a2494fbbeb46429403fdce4602bc216b1f4580987e",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_02_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "8345fab7d3018983.xz",
+"sha256": "9630ec3b89a13effea54f0525626d7f4433febb0f19e7b19f33d8f440f6544cb",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_D.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_D.uasset",
+"blob": "041d0a73155a1d0f.bsdiff",
+"sha256": "d4874d9009cd4ea350d1151c86492afff298a09276a5c08b187ee32c3050a534",
+"size": 1373
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_D.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_D.ubulk",
+"blob": "2c2b4fccb9cdd6fd.bsdiff",
+"sha256": "b8b559a0c51252e261b9482f36fd04db5c1638cc39dde082f15869add56962c3",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_D.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_D.uexp",
+"blob": "a7f1f08af2d2dd7d.bsdiff",
+"sha256": "eb0af59e99f5b5e148e8788df3747083de165123ce0f4eff67aef37fee90e3f1",
+"size": 3064
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_GiantUAV/Textures/T_1028500_GiantUAV_Weapon_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "786d9b3feab12a0c.xz",
+"sha256": "3a128c51297106a52b9f48f605a977546ffaaf3a932902a296c7dcd3b9952b12",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_D.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_D.uasset",
+"blob": "3d087140b63a36fa.bsdiff",
+"sha256": "400bcfc637d01b26ea5028e48c070a6fcf471e55132eede2d58caa561a46735f",
+"size": 1373
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_D.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_D.ubulk",
+"blob": "4e191a24a2d64efe.bsdiff",
+"sha256": "b8b559a0c51252e261b9482f36fd04db5c1638cc39dde082f15869add56962c3",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_D.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_D.uexp",
+"blob": "9a798c1f214e1e74.bsdiff",
+"sha256": "eb0af59e99f5b5e148e8788df3747083de165123ce0f4eff67aef37fee90e3f1",
+"size": 3064
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "a77e2a34ee2b95e8.xz",
+"sha256": "3a128c51297106a52b9f48f605a977546ffaaf3a932902a296c7dcd3b9952b12",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_S.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_S.uasset",
+"blob": "2108f12a8b6db1cd.bsdiff",
+"sha256": "d5ba31fca42be511af68532f511a7ceec65d83dc4e4b1b78ea97fddc3c221e98",
+"size": 1329
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_S.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_S.ubulk",
+"blob": "83f03d65fa851b2a.bsdiff",
+"sha256": "133bb0889d8003d7421aa6b64eedf6fce19690ebf841142297e5877f6026d17a",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_S.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/SK_EQPT_1028500_MicroUAV/Textures/T_1028500_MicroUAV_Weapon_S.uexp",
+"blob": "08236dd7df8844b6.bsdiff",
+"sha256": "67baa9f2486ad360c2f2a096abc7ecf381e59c2ca3a431b40f3ff64cbddaf800",
+"size": 3048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/Sword/Textures/T_1028500_Weapon_01_ColorID.uasset",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/Sword/Textures/T_1028500_Weapon_01_ColorID.uasset",
+"blob": "742ed9c13032afbe.bsdiff",
+"sha256": "0e14a30402f04faab30aa2a8df30659b4fa1d46c87561cdad69c3762857c0bc8",
+"size": 1335
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/Sword/Textures/T_1028500_Weapon_01_ColorID.ubulk",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/Sword/Textures/T_1028500_Weapon_01_ColorID.ubulk",
+"blob": "ba1cc14eba7a7c59.bsdiff",
+"sha256": "8a7cc8bb7662db27774667bdffb3433aec7d51ef5c18d442d03ad918d6a32588",
+"size": 1392640
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/Sword/Textures/T_1028500_Weapon_01_ColorID.uexp",
+"op": "patch",
+"from": "Ultron/Content/Marvel/Characters/1028/1028500/Weapons/Sword/Textures/T_1028500_Weapon_01_ColorID.uexp",
+"blob": "bfb04019762d2467.bsdiff",
+"sha256": "140e534df1708a05531858d6a22cfd3e5aae88af77850e332b044ff1c62764ef",
+"size": 5811
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1028/1028500/Weapons/Sword/Textures/T_1028500_Weapon_01_ColorID.uptnl",
+"op": "new",
+"from": null,
+"blob": "716dfd7fe2efb585.xz",
+"sha256": "27273070e6ddcaa0f2d6ccb00568489d2fc116c64e57bfeeb41bf29d073a37fa",
+"size": 4194304
+}
+]
+}
+}
+}

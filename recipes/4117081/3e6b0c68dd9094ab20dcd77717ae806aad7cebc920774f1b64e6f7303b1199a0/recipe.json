@@ -1,0 +1,46 @@
+{
+"format": 2,
+"mod": "12294",
+"archive": "12294-32252-Mod Compatible MVP Daredevil Attorney At Law 12294 1 2026-08-21T12-49Z 4m6hsHwQV.7z",
+"archive_sha256": "3e6b0c68dd9094ab20dcd77717ae806aad7cebc920774f1b64e6f7303b1199a0",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Mod_compatible_MVP_-_Daredevil_Attorney_at_law_Fixed_9999999_P.pak",
+"Mod_compatible_MVP_-_Daredevil_Attorney_at_law_Fixed_9999999_P.ucas",
+"Mod_compatible_MVP_-_Daredevil_Attorney_at_law_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Mod compatible MVP - Daredevil Attorney at law_9999999_P.utoc",
+"Mod compatible MVP - Daredevil Attorney at law_9999999_P.ucas",
+"Mod compatible MVP - Daredevil Attorney at law_9999999_P.pak"
+]
+},
+"source": "Mod compatible MVP - Daredevil Attorney at law_9999999_P",
+"category": "material",
+"output": "Mod_compatible_MVP_-_Daredevil_Attorney_at_law_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/VFX/Materials/MVP/1055/MI_MVP_1055503_PP.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/VFX/Materials/MVP/1055/MI_MVP_1055503_PP.uasset",
+"blob": "d5f87c2d896b7747.bsdiff",
+"sha256": "7d945aed98ea563e9035bfd401de2994906e1ed20097e345a7aaa95d6d94fc76",
+"size": 1218
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Materials/MVP/1055/MI_MVP_1055503_PP.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/VFX/Materials/MVP/1055/MI_MVP_1055503_PP.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+}
+]
+}
+}
+}

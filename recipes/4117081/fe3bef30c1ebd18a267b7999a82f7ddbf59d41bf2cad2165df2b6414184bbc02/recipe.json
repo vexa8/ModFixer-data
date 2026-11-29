@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "946",
+"archive": "946-1887-Luna tiktok sound-946-1-2-1736478061.zip",
+"archive_sha256": "fe3bef30c1ebd18a267b7999a82f7ddbf59d41bf2cad2165df2b6414184bbc02",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"lunaulttiktoksound_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"LUNAMOD\\lunaulttiktoksound.pak"
+]
+},
+"source": "lunaulttiktoksound",
+"category": "audio",
+"output": "lunaulttiktoksound_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/bnk_sfx_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/bnk_sfx_1031001.bnk",
+"blob": "1143b8b7ec1c2011.bsdiff",
+"sha256": "2645557d60ea7d1faf2b62d16fa2e12f86b70236275edcc1f1b11d2cef9274c8",
+"size": 9459343
+}
+]
+}
+}
+}

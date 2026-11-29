@@ -1,0 +1,62 @@
+{
+"format": 2,
+"mod": "4299",
+"archive": "4299-10829-Luna Snow Abyssal Glow - Mask and Tail ONLY-4299-1-1-1758646111.zip",
+"archive_sha256": "c06e8916af7b28accfe4fc1f5d30458706196ed09ae16ca86eed76d00a79b212",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"FixFireLuna_Fixed_9999999_P.pak",
+"FixFireLuna_Fixed_9999999_P.ucas",
+"FixFireLuna_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"FixFireLuna_9999999_P.utoc",
+"FixFireLuna_9999999_P.ucas",
+"FixFireLuna_9999999_P.pak"
+]
+},
+"source": "FixFireLuna_9999999_P",
+"category": "mesh",
+"output": "FixFireLuna_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1031/1031305/Meshes/SK_1031_1031305.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1031/1031305/Meshes/SK_1031_1031305.uasset",
+"blob": "1755f6f09b9b5ad4.bsdiff",
+"sha256": "34e452e49f63e5ef433386328f3ba26a7c8b5de8f87d1d13bebf20290794d108",
+"size": 26783
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1031/1031305/Meshes/SK_1031_1031305.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1031/1031305/Meshes/SK_1031_1031305.uexp",
+"sha256": "16ae58e9f1eb6cea1cfd5aa058a241b75e8b87f9eac531100a4fae6b5f5fdc9e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1031/1031305/Meshes/SK_1031_1031305_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1031/1031305/Meshes/SK_1031_1031305_Lobby.uasset",
+"blob": "3c53f98d7e34fd85.bsdiff",
+"sha256": "79ed1f2144ef0fc34e2f5eb04bdea794df8deb78c6fe2a9ec535367adb6704b5",
+"size": 26845
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1031/1031305/Meshes/SK_1031_1031305_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1031/1031305/Meshes/SK_1031_1031305_Lobby.uexp",
+"blob": "a436f3704822e1e5.bsdiff",
+"sha256": "07d5d03c423352f7ccbe9ddc2b5211077d8718c3ae55f10997559554025853e1",
+"size": 6158624
+}
+]
+}
+}
+}

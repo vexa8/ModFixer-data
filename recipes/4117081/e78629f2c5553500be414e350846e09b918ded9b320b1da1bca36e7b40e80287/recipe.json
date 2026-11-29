@@ -1,0 +1,294 @@
+{
+"format": 2,
+"mod": "1153",
+"archive": "1153-7808-Luffy-1153-1-1748178532.zip",
+"archive_sha256": "e78629f2c5553500be414e350846e09b918ded9b320b1da1bca36e7b40e80287",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Luffy_Fixed_9999999_P.pak",
+"Luffy_Fixed_9999999_P.ucas",
+"Luffy_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Luffy_9999999_P.utoc",
+"Luffy_9999999_P.ucas",
+"Luffy_9999999_P.pak"
+]
+},
+"source": "Luffy_9999999_P",
+"category": "texture+mesh+material",
+"output": "Luffy_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10401/MI_1040001_10401_Body_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10401/MI_1040001_10401_Body_Inst.uasset",
+"blob": "bbfd1f37563979b7.bsdiff",
+"sha256": "bfd06bd4dd27ebf2cbc02352088f2dada749ba50eca0d5ee69535b9d38cbfc5d",
+"size": 2214
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10401/MI_1040001_10401_Body_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10401/MI_1040001_10401_Body_Inst.uexp",
+"sha256": "0299eaa144c614069e4920ae29ceda4a96cadc8a74be96ce23be40299a3884ed"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10403/plankbody_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10403/plankbody_Inst.uasset",
+"blob": "60b09cbb6564805a.bsdiff",
+"sha256": "265cf1fea061b40a12edf32d9175713eafa5a19aa09e6430ede39e6bfb2c3f00",
+"size": 2213
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10403/plankbody_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10403/plankbody_Inst.uexp",
+"sha256": "1ddb9d491353c37dcb92cdce801cd95c99083f0e143df5c8c48e9570abd8833b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10403/plankhair_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10403/plankhair_Inst.uasset",
+"blob": "ae8b455bca41d0ed.bsdiff",
+"sha256": "f2e3b8cb786749f69d69ffda02a6d147284d4c235be319d3e6018e4c966ceff1",
+"size": 2237
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10403/plankhair_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/10403/plankhair_Inst.uexp",
+"sha256": "1453d679d4b73a39bdbd12cd7e081d64d1e15e59dd6147e790d953998ff2c4a6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/Luffy_Texture_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/Luffy_Texture_Inst.uasset",
+"blob": "ad9a494a3ff0c093.bsdiff",
+"sha256": "2897b5f1ceac4a189b5a317c1126fc975e4b247e4deae4154792a20e092e576c",
+"size": 2023
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/Luffy_Texture_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Materials/Luffy_Texture_Inst.uexp",
+"sha256": "0028acd3417951944e429754ca5d95baa325acc28dd4f5def979d2a8f51f01e7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10400/SK_10400_1040001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10400/SK_10400_1040001.uasset",
+"blob": "c8c635675f83d304.bsdiff",
+"sha256": "ee8ebfef019fc7db6bcbf5b0eef9b4b346de5c13ae2eb5c9bedae36dd8eb6c95",
+"size": 10726
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10400/SK_10400_1040001.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10400/SK_10400_1040001.uexp",
+"blob": "dde991edf79b049e.bsdiff",
+"sha256": "a8bca63bb91ec9434c9f7f2d13e064aa5078caa23150d6b02c9459f63ac54fb9",
+"size": 2885214
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10400/SK_10400_1040001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10400/SK_10400_1040001_Lobby.uasset",
+"blob": "f9351cf1a2eeb43a.bsdiff",
+"sha256": "e2f0179561034c184102565ed6cab11dd744475675230d9194af9a2095c0db52",
+"size": 19733
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10400/SK_10400_1040001_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10400/SK_10400_1040001_Lobby.uexp",
+"sha256": "5b97e80a8cc87ff77ebc4e100b535fd0e854e6f4ea47b9baf0a6c261a466c28a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10401/SK_10401_1040001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10401/SK_10401_1040001.uasset",
+"blob": "ad6a7c69363ca534.bsdiff",
+"sha256": "c778c707ba016c2d4ec81e34f9ddae4f4b46e0f03cebcbdc7961ed3ac82df72e",
+"size": 9550
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10401/SK_10401_1040001.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10401/SK_10401_1040001.uexp",
+"sha256": "b2c27f798650b5ebe77857b6e7aef8d9fe273b8d6f03a6e343de8a80835e2c1a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10401/SK_10401_1040001_lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10401/SK_10401_1040001_lobby.uasset",
+"blob": "c31bd105c5a77f4f.bsdiff",
+"sha256": "887bde907059e5ae3b79776dff4bd6a25e210a636fcea23423e6abcbaf767508",
+"size": 9596
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10401/SK_10401_1040001_lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10401/SK_10401_1040001_lobby.uexp",
+"sha256": "b2c27f798650b5ebe77857b6e7aef8d9fe273b8d6f03a6e343de8a80835e2c1a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10403/SK_10403_1040001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10403/SK_10403_1040001.uasset",
+"blob": "f3b37d057b75ab93.bsdiff",
+"sha256": "f98931f1ab4c8f4267aeaff1c47ec45b2cfa4a3322f520b656f9f83ec24d2f31",
+"size": 11351
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10403/SK_10403_1040001.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Meshes/10403/SK_10403_1040001.uexp",
+"blob": "517fc23ec547df40.bsdiff",
+"sha256": "0dd21a3ca5ce268ee7ee65bec1f21ff34c81146120c00b42ae7fe3651886d60a",
+"size": 2693135
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10401/Gear4_Atlas.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10401/Gear4_Atlas.uasset",
+"sha256": "ee9f70d8143682ac2f91cbff30326b5f1c73a22968a2ebd606d2a9b1146f1cbc"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10401/Gear4_Atlas.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10401/Gear4_Atlas.uexp",
+"sha256": "9c0424459d5ea3679e09ec32290cde19d9e4fa8b4f6b43bb4199fe1858768e94"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10401/Gear4_AtlasN.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10401/Gear4_AtlasN.uasset",
+"sha256": "a42c4aff8487dbcecbf7a2f9f61235478a1efa6d16e7de0fc6f4baa896f8a609"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10401/Gear4_AtlasN.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10401/Gear4_AtlasN.uexp",
+"sha256": "ebaa48c47f436d5da0803f6a61f7f7f6f445e4cfdb275887852253ef1bbd3b78"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_a.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_a.uasset",
+"sha256": "53231569504004e07b62a4286f9f01f1b2a0fa213b6a2a69a1017c6e5b9c02f6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_a.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_a.uexp",
+"sha256": "06a19f6b2c9ea3d4dcbafb8655a4fd3230a0474e493605a6234838a923daeec0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_n.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_n.uasset",
+"sha256": "84cb6430a84127304b8e8f54d6a8cb91b8274d2856d1bdf6687ef6bdf465ad8a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_n.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_n.uexp",
+"sha256": "ea454d30754b06e171790e7d419ebd1c429a8166f7eee8e3d560bdc181444656"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_ORM.uasset",
+"sha256": "497552dbf3c67d51d75145c00449651f1b75ad6585992f4c9b5caad403ecac5d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/LuffyPlank_ORM.uexp",
+"sha256": "9580b54f0814558394b2e6ba1b5573cd6686fddcf78b7208f450ad2d5d5a1946"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_C.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_C.uasset",
+"sha256": "2d26856c496a6e11219a6dcc3af11425ca87bb7836a5070fb95bf69982967555"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_C.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_C.uexp",
+"sha256": "add3798936a4c3e9aff5df82485e38b82d7ed99ee4a4d4fb36c10d44586172d0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_N.uasset",
+"sha256": "8554bf40e1fb20c59aa8b2481a9cf8060360bc32c2b925e7a079938103a27ed0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_N.uexp",
+"sha256": "ba4701c3d978b7fb064487b940f3f897383967498f14eba2d3e87eeb7b93bb76"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_ORM.uasset",
+"sha256": "643f15afb8fdd01f41101b5e0c063341e981e759e37c6a9c37f53f74a66ea469"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/10403/T_Chr0060_hair_ORM.uexp",
+"sha256": "7eb7523b0d3c93c90a767b8c2b8bb5b10a34f640bf7afaed0e6b58135f1a6ab2"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_Texture.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_Texture.uasset",
+"sha256": "31213bc578fc1059f93e8ab0b6b264661922aaaaaf9ee4f0ce4060365d701c1c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_Texture.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_Texture.uexp",
+"sha256": "fd10f602b8a21d729522676cb252540f55be53053004baf84b0f8995c87d4ef3"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_TextureN.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_TextureN.uasset",
+"sha256": "e315c9c798097fd52c077eaf9c6cfc2a0c0bc04e6332fcdcb674c4fc7b01af58"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_TextureN.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_TextureN.uexp",
+"sha256": "fbe311a9faf1b0c753d8f037f0e36e027366e01c5a77ee079de4c52a4252da48"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_TextureORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_TextureORM.uasset",
+"sha256": "c7c002be4f850883adf82d36728b72701a534bc27c389312d6f75aa14b4783d6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_TextureORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1040/1040001/Textures/Luffy_TextureORM.uexp",
+"sha256": "1c1d19ba6172ff122c3dc17ad2cf4d30f17e7931b7490b244c841fda9821258f"
+}
+]
+}
+}
+}

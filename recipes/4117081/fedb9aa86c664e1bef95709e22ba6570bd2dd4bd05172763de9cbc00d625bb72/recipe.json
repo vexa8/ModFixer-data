@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "1280",
+"archive": "1280-20197-PeniSpiderDanceV2_P-1280-1-7-1776090525.rar",
+"archive_sha256": "fedb9aa86c664e1bef95709e22ba6570bd2dd4bd05172763de9cbc00d625bb72",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"PeniSpiderDanceV2_P_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"PeniSpiderDanceV2_P_9999999_P.pak"
+]
+},
+"source": "PeniSpiderDanceV2_P_9999999_P",
+"category": "audio",
+"output": "PeniSpiderDanceV2_P_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "f0408e8142b8299543ed8a5df2fe395236a7ca7bf37096cbc6abe773bc5ff47f"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1042001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1042001.bnk",
+"blob": "c35ae971ab52a517.bsdiff",
+"sha256": "99a0f8574ec003275db480cdc52025c5c190cf084a2e7003877d6d8264a2d602",
+"size": 7129287
+}
+]
+}
+}
+}

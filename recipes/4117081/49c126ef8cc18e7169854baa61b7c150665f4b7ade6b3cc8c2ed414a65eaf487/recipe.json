@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "333",
+"archive": "333-566-LunaSowLatina-333-1-1735251446.rar",
+"archive_sha256": "49c126ef8cc18e7169854baa61b7c150665f4b7ade6b3cc8c2ed414a65eaf487",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"LunaSnowLatina_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"LunaSnowLatina.pak"
+]
+},
+"source": "LunaSnowLatina",
+"category": "audio",
+"output": "LunaSnowLatina_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/bnk_sfx_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/bnk_sfx_1031001.bnk",
+"blob": "1143b8b7ec1c2011.bsdiff",
+"sha256": "2645557d60ea7d1faf2b62d16fa2e12f86b70236275edcc1f1b11d2cef9274c8",
+"size": 9459343
+}
+]
+}
+}
+}

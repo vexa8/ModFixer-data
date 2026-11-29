@@ -1,0 +1,58 @@
+{
+"format": 2,
+"mod": "5268",
+"archive": "5268-13490-Luca Snow-5268-3-0-1765975012.zip",
+"archive_sha256": "559678ab8184095d8d05724fb3d57bfc9beb3daea7d597cc5ccc021b8754d097",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Luca_Snow_3_0_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Luca Snow 3.0\\Luca Snow 3.0_9999999_P.pak"
+]
+},
+"source": "Luca Snow 3.0_9999999_P",
+"category": "audio",
+"output": "Luca_Snow_3_0_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1031001.bnk",
+"blob": "5a32b7d029ee5776.bsdiff",
+"sha256": "7de851a99682d29d1e9980387c16d30824e775e395764bf37354a553e5dde3a9",
+"size": 607922
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1031301.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1031301.bnk",
+"blob": "4ef529e06eecb1a2.bsdiff",
+"sha256": "584c2797256b2c95d2ea0ec25449c6abe7b24678bb6aed7ae6ae4268c5182950",
+"size": 890945
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1031001.bnk",
+"blob": "9c1212798680eafc.bsdiff",
+"sha256": "69b4e9f716173ff29c6801e353f36638d289e424673b5a4bee7bcf7c817b7c07",
+"size": 83859274
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

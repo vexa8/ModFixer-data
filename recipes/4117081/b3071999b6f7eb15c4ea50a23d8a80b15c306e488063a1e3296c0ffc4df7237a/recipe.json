@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "2075",
+"archive": "2075-4864-Luna Snow Ult Replacement-2075-1-0-1740749772.zip",
+"archive_sha256": "b3071999b6f7eb15c4ea50a23d8a80b15c306e488063a1e3296c0ffc4df7237a",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"LunaUltReplacement_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Luna Snow Ult Replacement\\LunaUltReplacement_9999999_P.pak"
+]
+},
+"source": "LunaUltReplacement_9999999_P",
+"category": "audio",
+"output": "LunaUltReplacement_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/bnk_sfx_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/bnk_sfx_1031001.bnk",
+"blob": "1143b8b7ec1c2011.bsdiff",
+"sha256": "697b0425910ec036e525b187971ba3ba877a02a063a617ffff13593f5328862b",
+"size": 9501631
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

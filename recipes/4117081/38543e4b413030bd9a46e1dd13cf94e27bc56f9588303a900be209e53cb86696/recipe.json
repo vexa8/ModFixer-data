@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "1315",
+"archive": "1315-20194-zAdamUltVoice_P-1315-1-7-1776090207.rar",
+"archive_sha256": "38543e4b413030bd9a46e1dd13cf94e27bc56f9588303a900be209e53cb86696",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"zAdamUltVoice_P_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"zAdamUltVoice_P_9999999_P.pak"
+]
+},
+"source": "zAdamUltVoice_P_9999999_P",
+"category": "audio",
+"output": "zAdamUltVoice_P_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "b121c8962d4bb42e53ce9065d43a59d1a85b0a278affa9b03820098c25f9f9aa"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1046001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1046001.bnk",
+"blob": "4df6db14684dcc02.bsdiff",
+"sha256": "6588835ae1bc2ee93908f1f998a6c421625d876b2dd9b1664cf33a75174a8049",
+"size": 4898962
+}
+]
+}
+}
+}

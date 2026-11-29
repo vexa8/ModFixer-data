@@ -1,0 +1,168 @@
+{
+"format": 2,
+"mod": "4481",
+"archive": "4481-11064-Shego Shade Black Top Lip Only Version-4481-1-0-1759571375.rar",
+"archive_sha256": "f701a3072b2527559821cc19ff6cd192cc23dc038b5e2e1e19cb9356139ff30f",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"0InvisSummerShegoLip_Fixed_9999999_P.pak",
+"0InvisSummerShegoLip_Fixed_9999999_P.ucas",
+"0InvisSummerShegoLip_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"0InvisSummerShegoLip_9999999_P.utoc",
+"0InvisSummerShegoLip_9999999_P.ucas",
+"0InvisSummerShegoLip_9999999_P.pak"
+]
+},
+"source": "0InvisSummerShegoLip_9999999_P",
+"category": "texture",
+"output": "0InvisSummerShegoLip_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Body_D.uasset",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Body_D.uasset",
+"blob": "75babdd95c912b25.bsdiff",
+"sha256": "e68c7f95390bada83b6eec2f438439a82d29226e0859ece8dbd8d7717b3a16d7",
+"size": 1272
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Body_D.ubulk",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Body_D.ubulk",
+"blob": "65d5da3e31e9160c.bsdiff",
+"sha256": "cbf7661c30ea076245536b12a92cfb8d412ff789bd28d3cdd859f706209ccaa3",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Body_D.uexp",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Body_D.uexp",
+"blob": "f6438a3845f6d907.bsdiff",
+"sha256": "3fe6f06ac61e2fabde1f02c26e1a3db9520d4b9214b423a3782f5369b1b1f4d3",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Body_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "64129750a72e5095.xz",
+"sha256": "a23baf4dfc9d6e0e9a61778e191a62715ee17dd415a053c14447da23134cfab3",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Eyes_01_D.uasset",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Eyes_01_D.uasset",
+"blob": "be67ba0f37e0cf3b.bsdiff",
+"sha256": "9040ad44410b3a4f6378815097ec2c362146d413018ae5052177e91c92aa0f64",
+"size": 1237
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Eyes_01_D.ubulk",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Eyes_01_D.ubulk",
+"blob": "fcbf4f2c6c2362a0.bsdiff",
+"sha256": "4e71ca4f7641912dc74c3ed40458d65e2792f1ba7cdcbef418dfb3e197b2a810",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Eyes_01_D.uexp",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Eyes_01_D.uexp",
+"blob": "8dc661c7c8774ddb.bsdiff",
+"sha256": "783545492f434a809c0de280db0950737bf8f2765472a2b9767d04ce53ff9408",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Hair_D.uasset",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Hair_D.uasset",
+"blob": "0b428195273a8d7f.bsdiff",
+"sha256": "37d563f5776a4bcf7b0c89fd2ae981e17e15884a456c0a1e8e0e2437338ab3d8",
+"size": 1228
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Hair_D.ubulk",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Hair_D.ubulk",
+"blob": "8f573a266036dadc.bsdiff",
+"sha256": "d251b83ab5d61d4c87c0664754f361a7cc926690e5cc6cffa31a61492e1a5168",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Hair_D.uexp",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Hair_D.uexp",
+"blob": "f95136f3e2c86ca9.bsdiff",
+"sha256": "90d68b3e1bc88bd6033f31d99310c689185c9b93404e3b5306586855b627d332",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_D.uasset",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_D.uasset",
+"blob": "d1d550e31c68f8ae.bsdiff",
+"sha256": "cd85b9245f43f6c1ac83ba5208dbbcb1e31741df0e9afd4402a112f7bb9de989",
+"size": 1272
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_D.ubulk",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_D.ubulk",
+"blob": "c517774a74540ccc.bsdiff",
+"sha256": "b657c79b2290a5aa01e7e99b3ab8e84670dce923caa3e5880dbf2b202b9bc168",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_D.uexp",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_D.uexp",
+"blob": "3175c270aee3e068.bsdiff",
+"sha256": "fa6369c7a8671abef33ea9a5740149276c6740e56681f734eb8efc4d7fe5b41a",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "aa21ee47e094bd69.xz",
+"sha256": "3fa694be82337c2021c0df6cc124a9f5cdb23fcd3c5876fe870a82cd306ffd0e",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_S.uasset",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_S.uasset",
+"blob": "fae9c2a787f068a0.bsdiff",
+"sha256": "3a87b195a9767f1aef8ff69f78175674b952c9d94a8df1e58d403f2aea67079a",
+"size": 1228
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_S.ubulk",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_S.ubulk",
+"blob": "8bbd1386b2bb48dc.bsdiff",
+"sha256": "1f668b3c9cdc67e12e230d29a1b3537a9197ea51af889e0ecab1b83aa544ba06",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_S.uexp",
+"op": "patch",
+"from": "Invis/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Head_S.uexp",
+"blob": "cae3ad2384abdbb8.bsdiff",
+"sha256": "3d8cc0199a5c055e36aaf38813a14769f699e6cf96181baa01930a22be810a98",
+"size": 3045
+}
+]
+}
+}
+}

@@ -1,0 +1,178 @@
+{
+"format": 2,
+"mod": "5406",
+"archive": "5406-16271-CapWolf w Tail-5406-1-1-1770240378.zip",
+"archive_sha256": "90296c7dd0e4c5f4b0444a033e13132577021d3a2d34c13b196cc8df44c20bd8",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"CapWolf_Tail_Fixed_9999999_P.pak",
+"CapWolf_Tail_Fixed_9999999_P.ucas",
+"CapWolf_Tail_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"CapWolf+Tail_9999999_P.utoc",
+"CapWolf+Tail_9999999_P.ucas",
+"CapWolf+Tail_9999999_P.pak"
+]
+},
+"source": "CapWolf+Tail_9999999_P",
+"category": "mesh+material+anim",
+"output": "CapWolf_Tail_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/Lobby/MI_1049301_Equip_06_Brown.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/Lobby/MI_1049301_Equip_06_Brown.uasset",
+"blob": "5a052b6129ee89c4.bsdiff",
+"sha256": "ec78e23cd93ff958a79b822f5109bc33baf659282d2baf5dc93bb59430ab94f9",
+"size": 2060
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/Lobby/MI_1049301_Equip_06_Brown.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/Lobby/MI_1049301_Equip_06_Brown.uexp",
+"sha256": "5718dbc522417bd441565827cc9c119ace42cecbd192c6a2833a6787a465517b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/Lobby/MI_1049301_Line_04_Cap.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/Lobby/MI_1049301_Line_04_Cap.uasset",
+"blob": "e4eff0279e4c58d9.bsdiff",
+"sha256": "5645e1133cbc200e924a8873c0878015ae4c56d7bee44583188de37f1eb7e802",
+"size": 1617
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/Lobby/MI_1049301_Line_04_Cap.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/Lobby/MI_1049301_Line_04_Cap.uexp",
+"sha256": "dc1febea71eff874f18ec7940f86e8eaac826ff4e962a82a7546fb54d259e152"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/MI_1049301_Equip_06_Brown.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/MI_1049301_Equip_06_Brown.uasset",
+"blob": "95a0940240062992.bsdiff",
+"sha256": "1bdf92e550739e63a57b9054825d13cc47a4f32317a0057075c120ca534f9051",
+"size": 1891
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/MI_1049301_Equip_06_Brown.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/MI_1049301_Equip_06_Brown.uexp",
+"sha256": "e438190c1fc37a717ba8598f163b99093f6b30e8f091580ddf14e639cdc4f418"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/MI_1049301_Line_04_Cap.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/MI_1049301_Line_04_Cap.uasset",
+"blob": "bd578b56d4bd8d98.bsdiff",
+"sha256": "bcc58064dd3581eab529507e6b6ce1ef0ac9b06c9b872ef30453d75fba71b739",
+"size": 1599
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/MI_1049301_Line_04_Cap.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Materials/MI_1049301_Line_04_Cap.uexp",
+"sha256": "15ea762261563dc3b2d556de63c5308ba5c3dee857cf54d01ead9d2f2a655514"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/CapWolfSkele_Ingame.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/CapWolfSkele_Ingame.uasset",
+"sha256": "33f0ec064f4356430e9379c7ccb55fb750e48fab68d18152909f66d029ae513c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/CapWolfSkele_Ingame.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/CapWolfSkele_Ingame.uexp",
+"sha256": "304c126e8fcb05e63a0a35b97fd3ece2ca1765cfd7b71a01e9e9dc3a2f5d93a1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/CapWolfSkele_Lobby.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/CapWolfSkele_Lobby.uasset",
+"sha256": "1a16f8bf3c27b23d1feac8122032992cb1f76d1ad4cfae8b0e1be57fee595d82"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/CapWolfSkele_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/CapWolfSkele_Lobby.uexp",
+"sha256": "b62477cc0f34caec9b102c1c38d36e450f5680d3a895187f6a72d936db1a63cb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/SK_1022_1022504.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/SK_1022_1022504.uasset",
+"blob": "e67282fd2cbafa55.bsdiff",
+"sha256": "26a881377bad9e53211e3fea3fa9a5dd28d57912443b74b9b65e79a537f14b4c",
+"size": 18246
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/SK_1022_1022504.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/SK_1022_1022504.uexp",
+"sha256": "47dc0b12e9b630f7a86f7f9ad540c1e569654b70b7bd6a6631008aa10780ba3e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/SK_1022_1022504_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/SK_1022_1022504_Lobby.uasset",
+"blob": "2a4427c148f8af08.bsdiff",
+"sha256": "c96c889524538aba50b3f65bfd3c7d68bc4b84cc87a2e79efac8d6f8d416278e",
+"size": 18534
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/SK_1022_1022504_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Meshes/SK_1022_1022504_Lobby.uexp",
+"blob": "a55ff69afa8dbf53.bsdiff",
+"sha256": "77fc31cbb159d06cdb244d35e74b2456d85867381585ea3c5c70493bc31acdfb",
+"size": 8409668
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/TailPhysics_Ingame.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/TailPhysics_Ingame.uasset",
+"sha256": "44f8e6b9b65ef8c34afa0fa7b590d456c64a8fb592ead018e629edd4bcf32ea2"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/TailPhysics_Ingame.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/TailPhysics_Ingame.uexp",
+"sha256": "5e0a57af96f6e3a3316a4dfcea666b1244420d8e5ce542a509f4cf449f71d258"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/TailPhysics_Lobby.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/TailPhysics_Lobby.uasset",
+"sha256": "902a7f70629cdbaefd767040a9aea48b589f0d5136df2c7129fb93d43ca31f81"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/TailPhysics_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/TailPhysics_Lobby.uexp",
+"sha256": "282b188e8ef7c9d3c20c167e2452aaabf0125854560064a94a5a1c0802cc67a8"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Textures/T_1049301_Equip_06_D_Brown.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Textures/T_1049301_Equip_06_D_Brown.uasset",
+"sha256": "611043ba7047f3f6355289b1712092165663a71c4e03402ef1bf71b7b08cd4da"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1022/1022504/Textures/T_1049301_Equip_06_D_Brown.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1022/1022504/Textures/T_1049301_Equip_06_D_Brown.uexp",
+"sha256": "75830bb4ae2d2e31e7a3d05fdc7636392a7209339e7e96bd7b61d46682886c42"
+}
+]
+}
+}
+}

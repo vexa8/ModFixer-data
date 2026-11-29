@@ -1,0 +1,464 @@
+{
+"format": 2,
+"mod": "4572",
+"archive": "4572-11437-Shadowland-4572-1-5-1760843397.rar",
+"archive_sha256": "c677c078480cf351d5b7206f14576bdc3079528c37901f4dc18574173894c9e5",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"0DaredevilShadowland_Fixed_9999999_P.pak",
+"0DaredevilShadowland_Fixed_9999999_P.ucas",
+"0DaredevilShadowland_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"0DaredevilShadowland_9999999_P.utoc",
+"0DaredevilShadowland_9999999_P.ucas",
+"0DaredevilShadowland_9999999_P.pak"
+]
+},
+"source": "0DaredevilShadowland_9999999_P",
+"category": "texture",
+"output": "0DaredevilShadowland_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_D.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_D.uasset",
+"blob": "99cec96b43059772.bsdiff",
+"sha256": "ffc4b74fce3d49c177be28b742b5797ded75bf07bea0f5dc6b7f87d1fb617912",
+"size": 1272
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_D.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_D.ubulk",
+"blob": "74722bf984fb1a3b.bsdiff",
+"sha256": "51ac28e63dbb4d4c388fc719d4ea37560db3fdf22b18d5bb130f74bb5acc4f9d",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_D.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_D.uexp",
+"blob": "eb0d58fe60aac252.bsdiff",
+"sha256": "40012b604db76c7e075b2c81593d2eefda8e755d3b858bc4e903b59e17dbb058",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "6a4e8774f1d86ee7.xz",
+"sha256": "c1f050a164d739fc2c870dfbff664709f478fc33fc29269d0ea2a6e72e3bb6ae",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_ORM.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_ORM.uasset",
+"blob": "f2d7ff80b041c491.bsdiff",
+"sha256": "f40f8abadb9d0dc93d19a9e9a003c1f10e3d2ea01a0998151cb96507b5bcacc3",
+"size": 1234
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_ORM.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_ORM.ubulk",
+"blob": "56b737b1a4bf9693.bsdiff",
+"sha256": "ba11046d0c56272bfcd6bc3ca2bb04130437aba731daac873b5899d7abcf14e1",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_ORM.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_ORM.uexp",
+"blob": "f787e8c672d094df.bsdiff",
+"sha256": "fb44d72e5040f40afb36907b6db9c947c4eb6a42b67dc1e2c37283476b4849ef",
+"size": 3048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_S.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_S.uasset",
+"blob": "c18cef3c9687d578.bsdiff",
+"sha256": "18dc84c819abf4f7384cfb65ca5b2bc7dcb8d40666128f391b03f3a48bba17d1",
+"size": 1228
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_S.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_S.ubulk",
+"blob": "b7ad2a661831951d.bsdiff",
+"sha256": "cb639aeb4fc6b8e13ee5efb71e613f0d0d00bb4a1cebaf28240ef032bdd82389",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_S.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Body_S.uexp",
+"blob": "f1e643712e209778.bsdiff",
+"sha256": "a26226de959b511ec7f9357760bb639976c4094bad32073ac8b47db3a50de32e",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_D.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_D.uasset",
+"blob": "413b0ad3201d8e7a.bsdiff",
+"sha256": "a03c9f9625d931ed699a21550c025499bee826152baf39bccb603f4a1ba6b772",
+"size": 1284
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_D.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_D.ubulk",
+"blob": "eca18d181df14444.bsdiff",
+"sha256": "550ab3741cd971f2305d3167567e38d2f504766a837190c827f7cf49fd444aa5",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_D.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_D.uexp",
+"blob": "845556e951286e11.bsdiff",
+"sha256": "c03c8ad493665ba8877687db2a77f5d30bcfe8f6ba4027d48c0c01af199acabf",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "6b85de4eb39578e5.xz",
+"sha256": "b0adeac72581e8a35db766ac2171e7609a3f97c71667db29dfe3d3750c95cff7",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_ORM.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_ORM.uasset",
+"blob": "039f24f863e7780e.bsdiff",
+"sha256": "bb7b2456d06d2b7fa1349a987bffb1602da4df4d10a143391ca3c548f84e7270",
+"size": 1246
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_ORM.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_ORM.ubulk",
+"blob": "a0c934f81ada8b5e.bsdiff",
+"sha256": "e1d400b1939037c2ed3ea17ae969d6af66c75a3895c32c18232771aab5cc7953",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_ORM.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_ORM.uexp",
+"blob": "cc1b5b68c2ed4760.bsdiff",
+"sha256": "7d370fff8398b5e8bcac4d3528a018d68ae4f3e9ae2f6a7d4211298d380c6b40",
+"size": 3048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_S.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_S.uasset",
+"blob": "dbaba7d1cfdfd3c3.bsdiff",
+"sha256": "fb7d39e0a612af209e1c95750daeafd46fa85200a70682ee45dd744c48968c09",
+"size": 1240
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_S.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_S.ubulk",
+"blob": "1048d66319c916b6.bsdiff",
+"sha256": "761520af0a90034e10befe4779f38e13fc089db87fcc5f6b3abc01d05d4ed32b",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_S.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_01_S.uexp",
+"blob": "b54e03d122904cc6.bsdiff",
+"sha256": "65ad30292d81ec3465a2b98c75123215e9c8b2b525646a9b5c73f26567e31e1b",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_D.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_D.uasset",
+"blob": "371ab9a0a206c643.bsdiff",
+"sha256": "e6bb648722ada1ea46e3ad32d7d651ad705b475fc932641508bbaecbdd212a54",
+"size": 1284
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_D.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_D.ubulk",
+"blob": "604e82fa5d9c246b.bsdiff",
+"sha256": "bd3728bf746dcfc32fdc8312f9519098eaf08097723a7a4fdba46760f0f7dfcf",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_D.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_D.uexp",
+"blob": "86ea7d1aef7a7dda.bsdiff",
+"sha256": "cb27b6058f9b2f31a86a9800ab606a1eca68df84e06a95c182564bc6191d03a7",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "9735a364c5879111.xz",
+"sha256": "b0a0ac41f195d06486cb94b1fc5e61dad3ddf0c1dea982c1a28e630c7fb5f004",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_ORM.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_ORM.uasset",
+"blob": "3eb6639aead7cb31.bsdiff",
+"sha256": "4c67eda994bc0aa51cc9ec3d4c989e685dcb927186e4d30309090f8b7aca7e64",
+"size": 1246
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_ORM.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_ORM.ubulk",
+"blob": "18289c780c249085.bsdiff",
+"sha256": "dd15b9530c042d45d7bbfb1553498725e9964a50652e74a2f055024da5dc5b2c",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_ORM.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_ORM.uexp",
+"blob": "c1c332ba469b70c3.bsdiff",
+"sha256": "368b562f36c932dc5bfcfab3aad39b225edc5e2f43377f5ee11e4400559ce378",
+"size": 3048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_S.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_S.uasset",
+"blob": "daebe4e66041fd0e.bsdiff",
+"sha256": "99eb569ee3cd036a080bcbc799c9b5625246aceb5c7a3b787cdf14845fb547f2",
+"size": 1240
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_S.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_S.ubulk",
+"blob": "7e349d37f232bf94.bsdiff",
+"sha256": "079f72ebb285fce4a82107af845c4c96321cee9c763a8cec3c784f034a2feb19",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_S.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Texture/T_1055001_Equip_02_S.uexp",
+"blob": "1eb3a83770a6bb8b.bsdiff",
+"sha256": "a96fa2ebbf08432ab623066fb536307339152e423d16af363bb3834819bf0d3e",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_D.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_D.uasset",
+"blob": "71064e688a4dfd6f.bsdiff",
+"sha256": "36abe5b94202c490a5410072264dda5fd0ef1c274c33f553c8e41c3be16934f2",
+"size": 1370
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_D.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_D.ubulk",
+"blob": "99a39247202428cb.bsdiff",
+"sha256": "b3af4a022dd5782bc4a8dc5c80264b6ebc69309e428ba63b4e289f6f42cd1775",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_D.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_D.uexp",
+"blob": "a001a6034cae2e60.bsdiff",
+"sha256": "396f2bf718997e16292e24a47b11ca1644d302a50963bdbfa7f4b0010b9ce20f",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "78083b964332757a.xz",
+"sha256": "5c188c76cdeb0de61a3853e81bf29b78a233cc5b616111a12f6ce080d75b0741",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_ORM.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_ORM.uasset",
+"blob": "22f0281b57fb685b.bsdiff",
+"sha256": "f94d6aa109793e7d3181c245c0e4e4fc789d53194e8415e1896453c5254b9966",
+"size": 1332
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_ORM.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_ORM.ubulk",
+"blob": "161a4a976f0d0351.bsdiff",
+"sha256": "14e75723839d0b92f484c35f84ea7c87e90ea5ccbfde64d0e5e862b4ed4d1ca7",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_ORM.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_ORM.uexp",
+"blob": "c21c3283abaf7543.bsdiff",
+"sha256": "8a6272af534f27a88a611fb4e2f6a010a51388d18b4b3df29abd8d54c469279c",
+"size": 3048
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_S.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_S.uasset",
+"blob": "45f4cfc131d5bf66.bsdiff",
+"sha256": "728ca14565b22d4e07346402ab2218f2f76edd663b0382fcc14389834864d9d1",
+"size": 1326
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_S.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_S.ubulk",
+"blob": "ac2879c6c432ceae.bsdiff",
+"sha256": "d7e475776bc4b1a38e3dcbb30c5ae738a8c6a426f21daa1e1c49d90cb682f6d5",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_S.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_01_S.uexp",
+"blob": "c30b4e4480d56870.bsdiff",
+"sha256": "54d46ac0967a5e8bdda64b3edbc24b81b6362746062fe3977ce064cce2f4072e",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_D.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_D.uasset",
+"blob": "209f48c76dcb3189.bsdiff",
+"sha256": "393e8b11a73fdac0b822b4bdac84e5f7776199442f7d74d1b9dd7178ea032a31",
+"size": 1370
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_D.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_D.ubulk",
+"blob": "8ac55edae38d6de0.bsdiff",
+"sha256": "d3ff67f33fa8ffc8f3719504048d52babee08507e27341cf6773c2d38494e313",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_D.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_D.uexp",
+"blob": "fd1c08caa20a5f8e.bsdiff",
+"sha256": "c831040257c72c289b2d8e45157fb5fc3aaeac776f937575ebf5ca1f3adc7d3c",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "1376c88fa9856639.xz",
+"sha256": "32c76c17c196acb7a21fc095ea6975da471860734f10a51045f7c0d0460b2e2d",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_S.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_S.uasset",
+"blob": "77466b5fc8855bc8.bsdiff",
+"sha256": "e7d6824b72787f7b682731cfddc3a173a29d3e5938c404a267480fd0d8d92acc",
+"size": 1326
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_S.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_S.ubulk",
+"blob": "0bcfd6c3400ddb96.bsdiff",
+"sha256": "9f036091885b7283d9e3b3524d3dbec2ffdfe0cf513ac528cfab0af79684f873",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_S.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_02_S.uexp",
+"blob": "c2a9a42f557e1359.bsdiff",
+"sha256": "b619d34aaff4d25131b41778efe354d518e80f43272e85a2b7ff337e2d660ae5",
+"size": 3045
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_D.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_D.uasset",
+"blob": "19cde531f65080bd.bsdiff",
+"sha256": "8b31a8344fc71b0a048785cff8c814c3c97758975e928a3d7bbbf491be997487",
+"size": 1370
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_D.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_D.ubulk",
+"blob": "e9a48847413f515a.bsdiff",
+"sha256": "50a9818871ac74363277222ca61565f98ffd0f00d20f7a9a78667deb23f8cf0a",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_D.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_D.uexp",
+"blob": "f623b0192f3325bd.bsdiff",
+"sha256": "44943830351454db3943b683e33deee5399a6c05be5592c65355f8d1090503d3",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_D.uptnl",
+"op": "new",
+"from": null,
+"blob": "5e578c3951d7f6f0.xz",
+"sha256": "7d7070d1c0358a39e52831548801a6b098f3d80b54106cc5a1a9780783708166",
+"size": 2097152
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_S.uasset",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_S.uasset",
+"blob": "7fb97ee3d1e0e5ac.bsdiff",
+"sha256": "66524699d6e4161f306fd21ac2b9bf40290b72f8c14965ba19d5152a6939f733",
+"size": 1326
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_S.ubulk",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_S.ubulk",
+"blob": "709f2b2438bbf4ed.bsdiff",
+"sha256": "d1250723156b93044dee854f14d83c812e3fbc05eec57cf69804c2d2d29d16c5",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_S.uexp",
+"op": "patch",
+"from": "Daredevil/Content/Marvel/Characters/1055/1055001/Weapons/Nunchaku_L/Texture/T_WP_1055001_Nunchaku_L_Weapons_03_S.uexp",
+"blob": "8f433fa91f8d72b2.bsdiff",
+"sha256": "3f8b6b4831395fe900bc7226fd8402c986c0494590b65ac463d02052be7ca1d6",
+"size": 3045
+}
+]
+}
+}
+}

@@ -1,0 +1,122 @@
+{
+"format": 2,
+"mod": "4853",
+"archive": "4853-12049-(Capeless version) Yugi Muto over Gambit-4853-1-1763158254.rar",
+"archive_sha256": "f2ed72602cafc4e2e1ffbcdf3938f8719640aa2c43ee87e6528b2289ffa15ee1",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"_NoCape_YugiGambit_Fixed_9999999_P.pak",
+"_NoCape_YugiGambit_Fixed_9999999_P.ucas",
+"_NoCape_YugiGambit_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"[NoCape]YugiGambit_9999999_P.utoc",
+"[NoCape]YugiGambit_9999999_P.ucas",
+"[NoCape]YugiGambit_9999999_P.pak"
+]
+},
+"source": "[NoCape]YugiGambit_9999999_P",
+"category": "texture+mesh+material",
+"output": "_NoCape_YugiGambit_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Materials/MI_1058001_Head_Inst.uasset",
+"op": "patch",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Materials/MI_1058001_Head_Inst.uasset",
+"blob": "19affb72b089459b.bsdiff",
+"sha256": "8be3d37952009266d7fcd2533a4efe2bb18986deb02bccbf4a347cd71206f240",
+"size": 2353
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Materials/MI_1058001_Head_Inst.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Materials/MI_1058001_Head_Inst.uexp",
+"sha256": "2a9843c080818f0acb31d7dc106e692478bdd866a2701d3d78a4b99e18c93ce8"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Meshes/SK_1058_1058001.uasset",
+"op": "patch",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Meshes/SK_1058_1058001.uasset",
+"blob": "23ce9039d39e895a.bsdiff",
+"sha256": "c65a5848b98f18fe6295b4d7c9649ceec19d852235d116c39f2265672559d358",
+"size": 13157
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Meshes/SK_1058_1058001.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Meshes/SK_1058_1058001.uexp",
+"sha256": "3884bc4b05b091da2b520a7c51cba15eca50c2b1a0dd64365ace5268bfbee7ec"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Meshes/SK_1058_1058001_Lobby.uasset",
+"op": "patch",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Meshes/SK_1058_1058001_Lobby.uasset",
+"blob": "cb75438c8bf730fb.bsdiff",
+"sha256": "1cf9af5b292fa54d049727d9269a13b1c9512bf3af5d3da05e3bd545e4edbd7f",
+"size": 13215
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Meshes/SK_1058_1058001_Lobby.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Meshes/SK_1058_1058001_Lobby.uexp",
+"sha256": "3884bc4b05b091da2b520a7c51cba15eca50c2b1a0dd64365ace5268bfbee7ec"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyDiffuse.uasset",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyDiffuse.uasset",
+"sha256": "e7f7506f91d88e1af08633275f696a0a9ffe8e2334ca479a6f8544bd0605ecbb"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyDiffuse.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyDiffuse.uexp",
+"sha256": "1e7771c0d32333e2f12684e4af402c11118c0fbbd9313e095cfdfdbe1f2f84f3"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyNormals.uasset",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyNormals.uasset",
+"sha256": "0372edece83d83c460b7fb5e595f8ad610b3c7ff50249a668c20445a68d6f0fa"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyNormals.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyNormals.uexp",
+"sha256": "b5ac3b5aba6b64356fdf0e7866345b1f4fecc0c98b837c58f170395f0181bc3b"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyORM.uasset",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyORM.uasset",
+"sha256": "4915d4b8608305c8163426c4ba46c9a92e7fb9f9b6e43deee0057461688c9eff"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyORM.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxyORM.uexp",
+"sha256": "6e7cff513854f613d78f5a83ec806a03117f01d83d88eb2a0c62225b6b81cda1"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxySpecular.uasset",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxySpecular.uasset",
+"sha256": "4a9450cf8d2a28c544bee4bec7ab952c94c0ae469a1eabf96d006811e79cb66a"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxySpecular.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1058/1058001/Textures/JinxySpecular.uexp",
+"sha256": "eab46b116858718e6612a3aa8fc0af10c0c3583f2a747b521df22f989fd65be0"
+}
+]
+}
+}
+}

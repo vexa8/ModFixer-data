@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "88",
+"archive": "88-155-Satisfasnow Luna Snow Ult Benassi Satisfaction-88-1-1734617254.rar",
+"archive_sha256": "9511ebc457282b6658ffe976d6b9c3c42de18b993d174969800946ce58b6af03",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"zzLunaSnow_Satisfaction_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"zzLunaSnow_Satisfaction_p.pak"
+]
+},
+"source": "zzLunaSnow_Satisfaction_p",
+"category": "audio",
+"output": "zzLunaSnow_Satisfaction_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1031001.bnk",
+"blob": "fae018127ebdad2e.bsdiff",
+"sha256": "44412008961a4fe2f9597d82bbe78e97ddd290fd6052fc575cad9760a3250ba2",
+"size": 9495695
+}
+]
+}
+}
+}

@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "6141",
+"archive": "6141-15842-STFU Galacta-6141-1-1-1-1769632118.zip",
+"archive_sha256": "f9710ba1ecba66f84ced2f8c4c0e4ecb23dcfdde71ef4e46fd37ba6537e837e4",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"ZZZShutTheFuckUpGalacta_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"ZZZShutTheFuckUpGalacta_9999999_P.pak"
+]
+},
+"source": "ZZZShutTheFuckUpGalacta_9999999_P",
+"category": "audio",
+"output": "ZZZShutTheFuckUpGalacta_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1057001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1057001.bnk",
+"blob": "2e24d60fdf3b855d.bsdiff",
+"sha256": "f7c1a171357c770d11003e76b9a6699e473b5528b7b84385c94b42ec67d346c0",
+"size": 2316904
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "7e2546cf0e6874d3d2bcb76ecb855b3cd4fca6f84caa87a872f9f7889deedfcf",
+"size": 3814268
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

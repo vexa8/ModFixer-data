@@ -1,0 +1,186 @@
+{
+"format": 2,
+"mod": "2023",
+"archive": "2023-33141-The Ting 2023 1.1.4 2026-09-04T03-48Z UeDTxNdh3.zip",
+"archive_sha256": "58d7394c245872be71505ec79dc2e5f03637448a3ac0eef85dae8e286ca918bb",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"theting_Fixed_9999999_P.pak",
+"theting_Fixed_9999999_P.ucas",
+"theting_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"theting_9999999_P.utoc",
+"theting_9999999_P.ucas",
+"theting_9999999_P.pak"
+]
+},
+"source": "theting_9999999_P",
+"category": "other",
+"output": "theting_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1051/1051001/Meshes/SK_1051_1051001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1051/1051001/Meshes/SK_1051_1051001.uasset",
+"blob": "26c1d87fd195c658.bsdiff",
+"sha256": "906c6750d8acb225844076ed0721d3fae1f9d9e4904a8ca2cf3ba9c62c9927c0",
+"size": 20142
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/1051001/Meshes/SK_1051_1051001.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1051/1051001/Meshes/SK_1051_1051001.uexp",
+"blob": "72590a73044f9365.bsdiff",
+"sha256": "fc925e156fc689ea4d35fb2953745c88a908021ffc41f51e04686038985a701c",
+"size": 4392404
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/1051001/Meshes/SK_1051_1051001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1051/1051001/Meshes/SK_1051_1051001_Lobby.uasset",
+"blob": "153bebb49f47f4c0.bsdiff",
+"sha256": "1e9964873694b1fc2d2aaf0b14bf61614b80b8623a4a730a3861ca335200afde",
+"size": 18787
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/1051001/Meshes/SK_1051_1051001_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1051/1051001/Meshes/SK_1051_1051001_Lobby.uexp",
+"blob": "d961f5ac7ea47317.bsdiff",
+"sha256": "afd7d77e68b9563cb84edc9cf1728e4f1e73686ab49943d2b1c3753357d518d4",
+"size": 4468428
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/1051001/Textures/T_1051001_Equip_01_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/1051001/Textures/T_1051001_Equip_01_D.uasset",
+"sha256": "05f8866dea4ef9b00a2e64166b5f9742af53e89d72ebd83b06d32e6192466764"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/1051001/Textures/T_1051001_Equip_01_D.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/1051001/Textures/T_1051001_Equip_01_D.ubulk",
+"sha256": "c22f93ccf32f36ea025d483f2d878903f006b1b874ae156a026cc5b3574d5c6d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/1051001/Textures/T_1051001_Equip_01_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/1051001/Textures/T_1051001_Equip_01_D.uexp",
+"sha256": "f958249ec642c4b34d732f7981456dd2346cda21201361f9ee7ab11b529463d4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/1051001/Textures/T_1051001_Equip_01_D.uptnl",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/1051001/Textures/T_1051001_Equip_01_D.uptnl",
+"sha256": "6d3c204913a85acc0fc0eaa59eacc063b57968017b7be2a0ddbe85677013d5e0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/MI_RastaHat.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/MI_RastaHat.uasset",
+"blob": "c4f2b7b5c4bc0739.bsdiff",
+"sha256": "5ace4acf25d1fdd9a20c92c3b24f697725d250db603767bedff90713cfa38db3",
+"size": 2657
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/MI_RastaHat.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/MI_RastaHat.uexp",
+"sha256": "d7f40a3aaefcda5d0122be8cdef4a3a455aabc252ef16eddffaa501cb3a2dc8a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_d.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_d.uasset",
+"sha256": "d50511df47ef437434ebafc84db49a5adb011a9c1939cebc48c02b3e92a4695e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_d.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_d.ubulk",
+"sha256": "7ca61c3ec25d31ff03b20970508b80d73f89f9af3506b1db736fa7cc7ba8ac7f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_d.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_d.uexp",
+"sha256": "bbd79a7f3eb933cff5da86eabb81cb33a8df698c18aea23a50bc8301732f5028"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_N.uasset",
+"sha256": "4b5e62b7445e819b8099d0a54617b17ef1a455eac6a02a6b5075483e1d4393d9"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_N.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_N.ubulk",
+"sha256": "9cc2a4af44cad6e83c3f983d3f597f3f8fecbe43518f5e6812192039128964a5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_N.uexp",
+"sha256": "b457a97cea4bfe19a927a7317187b1fda2b987def32be3bd85f323f4361695bf"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_ORM.uasset",
+"sha256": "331f65c79b5504e02953279c463d257743d910023845c4a3d20628566df82db3"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_ORM.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_ORM.ubulk",
+"sha256": "394d90671c8992f23f050121c2617da04d8c79e02ce5daf62e3d0e9263b2da2d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_ORM.uexp",
+"sha256": "a5dbc2fd623e212b6e997ce8d9a4018b560d2f482e809ccb52049b26502fc63d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_S.uasset",
+"sha256": "e4151f5c774a15eb8b0c6cedc08f419cb8908ccd1b617f490e0cdcf18d72a4fa"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_S.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_S.ubulk",
+"sha256": "b3cbe88b7a7d08c8cfa3234cbb53bca65bf07e6b9b8a5b552b4ea3b1b100ebe9"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1051/TheTing/Textures/T_RastaHat_S.uexp",
+"sha256": "dadcecffad60641cb9b9fbefc25988739d05e89964528737800fcffb9c2f4d06"
+},
+{
+"file": "Marvel/Content/Marvel/Data/StringTable/Hero_ST/1051/601_HeroUIAsset_1051_ST.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Data/StringTable/Hero_ST/1051/601_HeroUIAsset_1051_ST.uasset",
+"sha256": "277de0c20c41e59b75f50819a175e9010f7e2ad4a0c99cade6acc9a8939ad4dd"
+},
+{
+"file": "Marvel/Content/Marvel/Data/StringTable/Hero_ST/1051/601_HeroUIAsset_1051_ST.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Data/StringTable/Hero_ST/1051/601_HeroUIAsset_1051_ST.uexp",
+"sha256": "250fb73e688f0dfd1f52416ad66df4ee20e94b49f1e8bac208357d7401fbb39c"
+}
+]
+}
+}
+}

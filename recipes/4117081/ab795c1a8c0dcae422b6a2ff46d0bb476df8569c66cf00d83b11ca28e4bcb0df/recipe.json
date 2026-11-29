@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "8065",
+"archive": "8065-20820-Drifter-8065-1-1776904586.zip",
+"archive_sha256": "ab795c1a8c0dcae422b6a2ff46d0bb476df8569c66cf00d83b11ca28e4bcb0df",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Driftv2_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Driftv2_9999999_P.pak"
+]
+},
+"source": "Driftv2_9999999_P",
+"category": "audio",
+"output": "Driftv2_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "2897c534a8f0228289f4b7766a55c069959d5a0369ac72f05da6e18a395c62dc",
+"size": 41447754
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

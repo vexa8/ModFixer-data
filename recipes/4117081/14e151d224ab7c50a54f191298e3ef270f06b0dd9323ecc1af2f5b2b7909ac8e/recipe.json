@@ -1,0 +1,60 @@
+{
+"format": 2,
+"mod": "7828",
+"archive": "7828-20188-Wolverine_Default_NoJacket-7828-1-1776080938.zip",
+"archive_sha256": "14e151d224ab7c50a54f191298e3ef270f06b0dd9323ecc1af2f5b2b7909ac8e",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"wolverineDefaultNoJacket_Fixed_9999999_P.pak",
+"wolverineDefaultNoJacket_Fixed_9999999_P.ucas",
+"wolverineDefaultNoJacket_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"wolverineDefaultNoJacket_9999999_P.utoc",
+"wolverineDefaultNoJacket_9999999_P.ucas",
+"wolverineDefaultNoJacket_9999999_P.pak"
+]
+},
+"source": "wolverineDefaultNoJacket_9999999_P",
+"category": "mesh",
+"output": "wolverineDefaultNoJacket_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1049/1049001/Meshes/SK_1049_1049001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1049/1049001/Meshes/SK_1049_1049001.uasset",
+"blob": "f4b4aeef8ba1d7ca.bsdiff",
+"sha256": "aa3b70e212d843f1304380adfe2b8d40a09a4964d4125d95bc8e3bd43dd6d754",
+"size": 18948
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1049/1049001/Meshes/SK_1049_1049001.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1049/1049001/Meshes/SK_1049_1049001.uexp",
+"sha256": "6f0e0396da19c38320a5e717ffe702ef74658abe9ce5beafa0c85659b3a5b46c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1049/1049001/Meshes/SK_1049_1049001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1049/1049001/Meshes/SK_1049_1049001_Lobby.uasset",
+"blob": "935e497759d26688.bsdiff",
+"sha256": "f27f0f5aa4a7dfa3b5a3acf5e1dc6081fc1e1ba5bb18334222e94619b14f8c6c",
+"size": 19177
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1049/1049001/Meshes/SK_1049_1049001_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1049/1049001/Meshes/SK_1049_1049001_Lobby.uexp",
+"sha256": "b9adcaf605d5e2cae0f067a8b81f50b44a1a5cef7918c332efc4990227a7f2b7"
+}
+]
+}
+}
+}

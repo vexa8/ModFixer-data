@@ -1,0 +1,48 @@
+{
+"format": 2,
+"mod": "3798",
+"archive": "3798-9203-Warzone Caldera Final Circle Overtime Music-3798-1-0-1753536489.zip",
+"archive_sha256": "90c6404dd9b36444b69bce155cdade5e5b7f08dcecb6a6f2dc9a070714fa9edc",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"WZ-Caldera-Final-Circle-Overtime_Music_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"WZCalderaFinalCircleOvertimeMusic\\WZ-Caldera-Final-Circle-Overtime_Music_9999999_P.pak"
+]
+},
+"source": "WZ-Caldera-Final-Circle-Overtime_Music_9999999_P",
+"category": "audio",
+"output": "WZ-Caldera-Final-Circle-Overtime_Music_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "9f2ecf286f7c571bd54e653b586e1aca47d0253ae4200ab127537b70a33d6c7f"
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"blob": "2ebe3bbd92d05a64.bsdiff",
+"sha256": "5e35c12df2d89afb7b7087653d773c360ca620533b88664f15073a3d108f1def",
+"size": 29262652
+},
+{
+"file": "WZ-Caldera-Final-Circle-Overtime_Music_9999999_P.pak",
+"op": "same",
+"from": "WZ-Caldera-Final-Circle-Overtime_Music_9999999_P.pak",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

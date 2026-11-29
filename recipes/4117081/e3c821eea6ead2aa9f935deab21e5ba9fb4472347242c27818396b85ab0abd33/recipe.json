@@ -1,0 +1,76 @@
+{
+"format": 2,
+"mod": "111",
+"archive": "111-1937-ReplaceIronFistwithJeff(Unpack)-111-1-0-1736591937.zip",
+"archive_sha256": "e3c821eea6ead2aa9f935deab21e5ba9fb4472347242c27818396b85ab0abd33",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"loose_Fixed_9999999_P.pak",
+"loose_Fixed_9999999_P.ucas",
+"loose_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "loose",
+"Files": [
+"Marvel\\Content\\Marvel\\Characters\\1052\\1052001\\Meshes\\SK_1052_1052001.uasset",
+"Marvel\\Content\\Marvel\\Characters\\1052\\1052001\\Meshes\\SK_1052_1052001_Lobby.uasset",
+"Marvel\\Content\\Marvel\\Characters\\1052\\1052001\\Meshes\\SK_1052_1052001_Skeleton1.uasset"
+]
+},
+"source": "loose",
+"category": "mesh",
+"output": "loose_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001.uasset",
+"blob": "88861226223cb4f3.bsdiff",
+"sha256": "882eadc378c3cc0af72239f99ca9a3facee659b50b6842d86b81708af51467d6",
+"size": 18999
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001.uexp",
+"blob": "d6876872cd37aec0.bsdiff",
+"sha256": "14d8c018c0b06f447274c5d04f8565e43afa2fb770971837c479ffdf5f9200f5",
+"size": 1484724
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001_Lobby.uasset",
+"blob": "eda691c194cdfb49.bsdiff",
+"sha256": "05e1e2ebee17adea46b08bd0264bba02d8580daf3d7b9aaef15228e9b6baa5aa",
+"size": 18648
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001_Lobby.uexp",
+"blob": "c3030fe91e063009.bsdiff",
+"sha256": "50332923a50f798c828e4083880da5202bc9fc51dd0a3cbc5ccb4445380010d7",
+"size": 1483527
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001_Skeleton1.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001_Skeleton1.uasset",
+"sha256": "440ef6093ee250c899a6060961d9a864cca9b39a2c6748b29ec42163aba7e460"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001_Skeleton1.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1052/1052001/Meshes/SK_1052_1052001_Skeleton1.uexp",
+"sha256": "09b4023a1dcba030d13393545adaaa2f284444e5bbcfc939a4a8cd0f0413764b"
+}
+]
+}
+}
+}

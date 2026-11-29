@@ -1,0 +1,214 @@
+{
+"format": 2,
+"mod": "615",
+"archive": "615-7453-Season 2 Twili Midna-615-3-1-1747440662.zip",
+"archive_sha256": "295ff546efc7188e14e42856e3290fd2a7cb8e9407a64d2a2ad28ac2b806534b",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"zTrueMidnaAdamWarlock_Fixed_9999999_P.pak",
+"zTrueMidnaAdamWarlock_Fixed_9999999_P.ucas",
+"zTrueMidnaAdamWarlock_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"zTrueMidnaAdamWarlock_9999999_P.utoc",
+"zTrueMidnaAdamWarlock_9999999_P.ucas",
+"zTrueMidnaAdamWarlock_9999999_P.pak"
+]
+},
+"source": "zTrueMidnaAdamWarlock_9999999_P",
+"category": "texture+material+mesh",
+"output": "zTrueMidnaAdamWarlock_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Body_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Body_Inst.uasset",
+"blob": "bfb10a357c1778ed.bsdiff",
+"sha256": "6e8170006a0b1b65fbd67d61f8bd16cd1c6d8ca313c7bb7ca78e5ae1b67e83cb",
+"size": 2220
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Body_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Body_Inst.uexp",
+"sha256": "3d2264e677e13cc03be51d67e4764fec3fe1733e9e99b730a4ff3f8dc7ce2826"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Cloak_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Cloak_Inst.uasset",
+"blob": "5c4259a8779ced30.bsdiff",
+"sha256": "877042b17b112d979ca5f348b6fae911ef952a8726154ef58a0a152ffed226a4",
+"size": 2190
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Cloak_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Cloak_Inst.uexp",
+"sha256": "d6e24411a0d90fcc513ebfc478e1fdb9436b4b7eb1026202aebf6baba4dc332f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Eye_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Eye_Inst.uasset",
+"blob": "393097feac8f66a3.bsdiff",
+"sha256": "0c6ebf0206555737c99035f98d618e5ca8aa1b074b68337e2ef188d16470277e",
+"size": 1845
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Eye_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Eye_Inst.uexp",
+"sha256": "e8082bb92ba770f0c2e0de55c607561d5fce43097c1151011b1daa29a8c78705"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Hair_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Hair_Inst.uasset",
+"blob": "a621a9622337e259.bsdiff",
+"sha256": "a396a746605bf9027fd0cb04737bf58b6eed513383ec6a140b47d74ba657ff3e",
+"size": 2173
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Hair_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Hair_Inst.uexp",
+"sha256": "8e4ff10d101d926c9f4a92c5773f9d129952a2651b74d107d0cd6b5f5e189f70"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Metals_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Metals_Inst.uasset",
+"blob": "c0ac6e1fa0d02b30.bsdiff",
+"sha256": "8bc456bb35b67b2d92346691a37b468b8c9015ac71adecb50fdd95baac0fa8c8",
+"size": 1843
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Metals_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Materials/Metals_Inst.uexp",
+"sha256": "ca2569dd77bc4a0ae03cd7ed536294c845a1d13e4b7b89f2635da93e92782c4d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Meshes/SK_1046_1046001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Meshes/SK_1046_1046001.uasset",
+"blob": "3d45f1669a6f6948.bsdiff",
+"sha256": "986cbbe9275cf04438eaef2470ab50e652a1409db524b4b7e9c4ce11e3ae2231",
+"size": 13327
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Meshes/SK_1046_1046001.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Meshes/SK_1046_1046001.uexp",
+"sha256": "c16c91b957f4512f4635d9a7e951824fb9e32ffc9f267863833b734d0fdf23f5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Meshes/SK_1046_1046001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Meshes/SK_1046_1046001_Lobby.uasset",
+"blob": "4c74623237bdf01b.bsdiff",
+"sha256": "2634a32b8ac3a8b2fe91ddc3a1665334fbec5c40414667cfb93f2c70973da13c",
+"size": 13385
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Meshes/SK_1046_1046001_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Meshes/SK_1046_1046001_Lobby.uexp",
+"sha256": "f6fa9fbfc06e56e1ba39d9c2ab7c8e73d62d8e25c58dc15787e529bc3cac0505"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_d.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_d.uasset",
+"sha256": "a9c0042104257dcf24f7e0356a4ca39ddb4f0ac57b264170f77a60a97a253fd8"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_d.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_d.ubulk",
+"sha256": "eb8dcd6915410c0d5d3f147546af00d463ed5143aba1dccab9cac352574ad140"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_d.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_d.uexp",
+"sha256": "975bdd4f298f69ef7d9232013005c43415dbac2f426131a067361d0b5940124a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_n.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_n.uasset",
+"sha256": "a30e2ef6b716bcfe90aa99d36aa4ad6f626048e8e2d52390fa2bf419a9757d97"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_n.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_n.ubulk",
+"sha256": "ac257069bf3132789720d34111b0252c6372d8357d28dfb2b05ab42573fa319a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_n.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_n.uexp",
+"sha256": "702bb555f6becf2397d9f9275bff51951d487ea2a740f691dd81f89533c2319f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_ORM.uasset",
+"sha256": "fa020e57e49be57a1e13c400bc90a35390a8d2c78be1699cc53acb782ad99be5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_ORM.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_ORM.ubulk",
+"sha256": "222f5ce83d3c949392644d404983b0401f77bef1b10ef798792aaf3e99dbfa80"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_ORM.uexp",
+"sha256": "f50a6859721bcb585242dbe47e3ec9264c97a51523eedba101a264b13c549c72"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_s.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_s.uasset",
+"sha256": "0b94356a310f26d74fb6951fd743cb837ef180ed670ab6864efe33aaf4a1cfb1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_s.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_s.ubulk",
+"sha256": "5969fa3073c74399cdd0872426e7ffe355d77fc6fa195ccf44695e808137a670"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_s.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/midna_princess_s.uexp",
+"sha256": "c9b33bcec155b480e31a4071e7550ea0b87610c4e02994954eea00b116cc2f63"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/WhiteSquareTexture.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/WhiteSquareTexture.uasset",
+"sha256": "99dccbdb3fc2f9df640ef96688024c724ba31ec817ce8831757af00bd2b698a3"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/WhiteSquareTexture.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1046/1046001/Texture/WhiteSquareTexture.uexp",
+"sha256": "5bc37d3ffcd81fed82ac290aa4bd62d7e3941d52e81ac0c42a0365586804af68"
+}
+]
+}
+}
+}

@@ -1,0 +1,60 @@
+{
+"format": 2,
+"mod": "3213",
+"archive": "3213-7804-Kariudo Hairstyle (Mesh)-3213-2-0-1748162946.rar",
+"archive_sha256": "d5cbb0a9b99e8c075abb7c4b19e6c33b0ab4efe71c64166a858667c2cf68d17a",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Kariudo-Hairstyle_Fixed_9999999_P.pak",
+"Kariudo-Hairstyle_Fixed_9999999_P.ucas",
+"Kariudo-Hairstyle_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Kariudo-Hairstyle_9999999_P.utoc",
+"Kariudo-Hairstyle_9999999_P.ucas",
+"Kariudo-Hairstyle_9999999_P.pak"
+]
+},
+"source": "Kariudo-Hairstyle_9999999_P",
+"category": "mesh",
+"output": "Kariudo-Hairstyle_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1048/1048300/Meshes/SK_1048_1048300.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1048/1048300/Meshes/SK_1048_1048300.uasset",
+"blob": "7c7444c438b55def.bsdiff",
+"sha256": "64d8eb6a5bdb460031190b9d2997b4b8dc7ca4110d686ea4ffaf4b57145ca949",
+"size": 19164
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1048/1048300/Meshes/SK_1048_1048300.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1048/1048300/Meshes/SK_1048_1048300.uexp",
+"sha256": "200a678e205313701d87bd296f2ae83f9c049333448ad5cf6e84d0308cda1f30"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1048/1048300/Meshes/SK_1048_1048300_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1048/1048300/Meshes/SK_1048_1048300_Lobby.uasset",
+"blob": "3b862b78bfacb042.bsdiff",
+"sha256": "2e14889b82c44387d6878d241ff6aa83d74cfe6119dc6aaaa60b0d39f471b5aa",
+"size": 29972
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1048/1048300/Meshes/SK_1048_1048300_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1048/1048300/Meshes/SK_1048_1048300_Lobby.uexp",
+"sha256": "c4b57eda5e9c70c6ff6f866868495c9bd07d9e38860105008c90b027e33ccaef"
+}
+]
+}
+}
+}

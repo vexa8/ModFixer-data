@@ -1,0 +1,69 @@
+{
+"format": 2,
+"mod": "21",
+"archive": "21-3475-hela battle pass skin with no cape-21-1-0-0-3-1739363087.zip",
+"archive_sha256": "0159c0db27a393ef6b70958bba1f1fb4d84e1d62177d1227bfd3631b2e9373cd",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"zHelaBPNoCape_Fixed_9999999_P.pak",
+"zHelaBPNoCape_Fixed_9999999_P.ucas",
+"zHelaBPNoCape_Fixed_9999999_P.utoc",
+"zHelaBPNoCape_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"zHelaBPNoCape_9999999_P.pak"
+]
+},
+"source": "zHelaBPNoCape_9999999_P",
+"category": "mesh",
+"output": "zHelaBPNoCape_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024301/Meshes/SK_1024_1024301.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1024/1024301/Meshes/SK_1024_1024301.uasset",
+"blob": "fdfefb64a1ba12b2.bsdiff",
+"sha256": "30336352a9fc95cf0cd99c7fee1c0937b3923b8f2c22a9ab1cc514d933e4fbca",
+"size": 10912
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024301/Meshes/SK_1024_1024301.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1024/1024301/Meshes/SK_1024_1024301.uexp",
+"blob": "69d3e41104a01df6.bsdiff",
+"sha256": "bd31b90b3872f4e0c4772ef7bbaecd9c78d7f6190693b15bd9395ba064d8b778",
+"size": 3529466
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024301/Meshes/SK_1024_1024301_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1024/1024301/Meshes/SK_1024_1024301_Lobby.uasset",
+"blob": "74da7d3f7d906d10.bsdiff",
+"sha256": "2beb42bb50df261c72333fa9d2f85c74ea0263131b31a2451fd2bd5e3c834c39",
+"size": 10997
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024301/Meshes/SK_1024_1024301_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1024/1024301/Meshes/SK_1024_1024301_Lobby.uexp",
+"blob": "27b64627a51d6391.bsdiff",
+"sha256": "add2fe36f30a5623478f922f41a425d9b5ae6bd6ae507a5e2509f42e303d8cc9",
+"size": 3529466
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "26cd95afc0d4ea2d4a86cfed1570267a4c2a0e821410a48f37b7b72f4500490e"
+}
+]
+}
+}
+}

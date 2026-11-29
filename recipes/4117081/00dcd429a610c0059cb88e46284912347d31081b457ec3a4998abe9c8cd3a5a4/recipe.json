@@ -1,0 +1,86 @@
+{
+"format": 2,
+"mod": "211",
+"archive": "211-406-SkibidiToiletJeff-211-1-0-1735002571.zip",
+"archive_sha256": "00dcd429a610c0059cb88e46284912347d31081b457ec3a4998abe9c8cd3a5a4",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"SkibidiJeff_Fixed_9999999_P.pak",
+"SkibidiJeff_Fixed_9999999_P.ucas",
+"SkibidiJeff_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"SkibidiJeff_P.pak"
+]
+},
+"source": "SkibidiJeff_P",
+"category": "mesh+texture",
+"output": "SkibidiJeff_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1047/1047001/Meshes/SK_1047_1047001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1047/1047001/Meshes/SK_1047_1047001.uasset",
+"blob": "79e4939e1c8deb94.bsdiff",
+"sha256": "3d1a5dd088a378a0dedc131f627c34eecac7f22b8bffe2bac45286d2b5634223",
+"size": 9301
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1047/1047001/Meshes/SK_1047_1047001.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1047/1047001/Meshes/SK_1047_1047001.uexp",
+"blob": "f4c99b4d4e950e4d.bsdiff",
+"sha256": "523e3535da6b55991cf2646dcdb2cd1148313cdf1bdef922b3935ce7b7eebef4",
+"size": 314684
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1047/1047001/Meshes/SK_1047_1047001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1047/1047001/Meshes/SK_1047_1047001_Lobby.uasset",
+"blob": "82aa090ca32ee01b.bsdiff",
+"sha256": "edb2223e8ee4e47485e509b455eea1ad30666b53c658af9ad70015df85bd9ed5",
+"size": 9351
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1047/1047001/Meshes/SK_1047_1047001_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1047/1047001/Meshes/SK_1047_1047001_Lobby.uexp",
+"blob": "a9947ff35a87fc3f.bsdiff",
+"sha256": "523e3535da6b55991cf2646dcdb2cd1148313cdf1bdef922b3935ce7b7eebef4",
+"size": 314684
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1047/1047001/Textures/T_1047001_Body_D.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1047/1047001/Textures/T_1047001_Body_D.uasset",
+"blob": "9c552a2e32058aa3.bsdiff",
+"sha256": "87c13a2765065161fdd6f490ab6edf41c6e117d574066963506c327d75620b30",
+"size": 1230
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1047/1047001/Textures/T_1047001_Body_D.ubulk",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1047/1047001/Textures/T_1047001_Body_D.ubulk",
+"blob": "c614e841e7803683.bsdiff",
+"sha256": "9db6b2a517a4ca13a24504ed6f69169d26459e2dc8e2f3a08d18d89cab5c2733",
+"size": 696320
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1047/1047001/Textures/T_1047001_Body_D.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1047/1047001/Textures/T_1047001_Body_D.uexp",
+"blob": "23b30b6d907b788a.bsdiff",
+"sha256": "1f4f92e68fd0dfeb3c52ffa5aabc17bb7132599c2837022cd29c90102f877dcd",
+"size": 3045
+}
+]
+}
+}
+}

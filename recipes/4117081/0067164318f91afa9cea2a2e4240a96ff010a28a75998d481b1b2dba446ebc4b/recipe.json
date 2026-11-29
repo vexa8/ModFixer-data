@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "5226",
+"archive": "5226-13226-Voz de la Mujer Invisible de Kate Mara-5226-1-0-1765576532.zip",
+"archive_sha256": "0067164318f91afa9cea2a2e4240a96ff010a28a75998d481b1b2dba446ebc4b",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"KateMaraInvis_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"KateMaraInvis_9999999_P.pak"
+]
+},
+"source": "KateMaraInvis_9999999_P",
+"category": "audio",
+"output": "KateMaraInvis_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1050001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1050001.bnk",
+"blob": "e759917baa1a021c.bsdiff",
+"sha256": "755d5dcf0f1cee1f5c80bcaaba3ffbd9a9d0a3ea45c895e2b91f39c47cb57391",
+"size": 10903004
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1050001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1050001.bnk",
+"blob": "d4c3cb52a4df573e.bsdiff",
+"sha256": "e72caff44cec6d69f5b8ae766983361a3f7c4f7ca21cd6455a3d8621e39e94c4",
+"size": 66808126
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

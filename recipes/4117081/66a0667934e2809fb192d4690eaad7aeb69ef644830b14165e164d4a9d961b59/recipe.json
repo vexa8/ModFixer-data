@@ -1,0 +1,46 @@
+{
+"format": 2,
+"mod": "889",
+"archive": "889-1449-Main-889-1-1736184356.zip",
+"archive_sha256": "66a0667934e2809fb192d4690eaad7aeb69ef644830b14165e164d4a9d961b59",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Peni_OnNeck_Fixed_9999999_P.pak",
+"Peni_OnNeck_Fixed_9999999_P.ucas",
+"Peni_OnNeck_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Peni_OnNeck_01_P.pak"
+]
+},
+"source": "Peni_OnNeck_01_P",
+"category": "mesh",
+"output": "Peni_OnNeck_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1042/1042001/Meshes/SK_1042_1042001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1042/1042001/Meshes/SK_1042_1042001.uasset",
+"blob": "d86031d275a01a08.bsdiff",
+"sha256": "137059a286c781f83e47072ad251ae93ec3573ad2f14df55b92886e41cfc5cd8",
+"size": 18365
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1042/1042001/Meshes/SK_1042_1042001.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1042/1042001/Meshes/SK_1042_1042001.uexp",
+"blob": "ab78cc9b99e1f2a0.bsdiff",
+"sha256": "192e3f9bbb8074ec86acbe61bc343e8011386d06e79466fcdca50172fed7b896",
+"size": 13757343
+}
+]
+}
+}
+}

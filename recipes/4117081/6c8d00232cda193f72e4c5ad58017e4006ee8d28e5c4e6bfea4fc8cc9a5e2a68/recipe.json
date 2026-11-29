@@ -1,0 +1,110 @@
+{
+"format": 2,
+"mod": "5045",
+"archive": "5045-12715-Galacta Rivals Day 2025 over Luna Snow-5045-1-1764371953.rar",
+"archive_sha256": "6c8d00232cda193f72e4c5ad58017e4006ee8d28e5c4e6bfea4fc8cc9a5e2a68",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"GalactaLuna_Fixed_9999999_P.pak",
+"GalactaLuna_Fixed_9999999_P.ucas",
+"GalactaLuna_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"GalactaLuna_9999999_P.utoc",
+"GalactaLuna_9999999_P.ucas",
+"GalactaLuna_9999999_P.pak"
+]
+},
+"source": "GalactaLuna_9999999_P",
+"category": "texture+mesh+material",
+"output": "GalactaLuna_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "marvel/Content/Marvel/Characters/1028/1028001/Materials/MI_1028001_Body_Inst.uasset",
+"op": "patch",
+"from": "marvel/Content/Marvel/Characters/1028/1028001/Materials/MI_1028001_Body_Inst.uasset",
+"blob": "2c44150b81ba310e.bsdiff",
+"sha256": "20d6929595ae655add9bd56ea57c04d1c88e8036eaeb1755c282edb489e7f3a2",
+"size": 2335
+},
+{
+"file": "marvel/Content/Marvel/Characters/1028/1028001/Materials/MI_1028001_Body_Inst.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1028/1028001/Materials/MI_1028001_Body_Inst.uexp",
+"sha256": "5a9524ee6cf97e260d77659831d72c0822f53385425bf0344a7430b30a2f5a67"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001.uasset",
+"op": "patch",
+"from": "marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001.uasset",
+"blob": "e13d8c3e8150cbef.bsdiff",
+"sha256": "e8c232ae74a3c80b2005553f254471e6d9a27a35cccf634eddc16690c0943817",
+"size": 23242
+},
+{
+"file": "marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001.uexp",
+"sha256": "5bf145abc742e8ad5ab284b3e6f72f1d9f09b591dc6e5d68044fdd053c3b77dd"
+},
+{
+"file": "marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001_Lobby.uasset",
+"op": "patch",
+"from": "marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001_Lobby.uasset",
+"blob": "a2eec2d8a922e2b4.bsdiff",
+"sha256": "c8c23abcb58f65ebf241b4d66a5fcf6629310365b38ea65cca8ac1ce281455f2",
+"size": 23298
+},
+{
+"file": "marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001_Lobby.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001_Lobby.uexp",
+"sha256": "5bf145abc742e8ad5ab284b3e6f72f1d9f09b591dc6e5d68044fdd053c3b77dd"
+},
+{
+"file": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyEmmissive.uasset",
+"op": "same",
+"from": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyEmmissive.uasset",
+"sha256": "2f52efc8110f445a65d1c57a5694751f21885db8e5a308e280274c3836d97cae"
+},
+{
+"file": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyEmmissive.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyEmmissive.uexp",
+"sha256": "f1e542a7f7705f22eb01c289bce8b59d0c627b8f56d92475acfba7aa07130027"
+},
+{
+"file": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyNormal.uasset",
+"op": "same",
+"from": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyNormal.uasset",
+"sha256": "0b9c960b0226fbfc781e5fe253f0079448f88aeaa3c616f502458a7c17667fda"
+},
+{
+"file": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyNormal.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyNormal.uexp",
+"sha256": "d930bbc50415cb226add87f37759da588e93d98962f7dffee651fbcc0513ac4f"
+},
+{
+"file": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyORM.uasset",
+"op": "same",
+"from": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyORM.uasset",
+"sha256": "517ad5ea83917a464133b184ab727fef6bd40010e2f14608bf802ce0ee278c64"
+},
+{
+"file": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyORM.uexp",
+"op": "same",
+"from": "marvel/Content/Marvel/VFX/Activity/151/Materials/JinxyORM.uexp",
+"sha256": "7703512c793f8538f24dbc2fa47e962fcf9b171c901bd21de0e36db0c03064db"
+}
+]
+}
+}
+}

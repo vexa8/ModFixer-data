@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "851",
+"archive": "851-1387-RainThunderVO-851-1-0-1736129283.rar",
+"archive_sha256": "02ec01d66ce4894b90499b24ec9ee443bf6852528bfd209e34112ae651d6847c",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"RainThunder2_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"RainThunder2.pak"
+]
+},
+"source": "RainThunder2",
+"category": "audio",
+"output": "RainThunder2_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1039001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1039001.bnk",
+"blob": "e7ae6afea52a189f.bsdiff",
+"sha256": "3306e805205605b3ff0f879703eafaf04eeebf8fcf515687335c5f1f44ea139a",
+"size": 2292836
+}
+]
+}
+}
+}

@@ -1,0 +1,94 @@
+{
+"format": 2,
+"mod": "150",
+"archive": "150-17476-Thomas The Tank Engine (Yggsgard Yggdrasill Path)-150-2-0-1771901328.7z",
+"archive_sha256": "7001109a6a5ac71a77646ee25e803c65b94818822fef29e23b9f45baf969e31f",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"zThomasTheTankEngine_YggsgardYggdrasillPath__Fixed_9999999_P.pak",
+"zThomasTheTankEngine_YggsgardYggdrasillPath__Fixed_9999999_P.ucas",
+"zThomasTheTankEngine_YggsgardYggdrasillPath__Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"zThomasTheTankEngine(YggsgardYggdrasillPath)_9999999999_P.utoc",
+"zThomasTheTankEngine(YggsgardYggdrasillPath)_9999999999_P.ucas",
+"zThomasTheTankEngine(YggsgardYggdrasillPath)_9999999999_P.pak"
+]
+},
+"source": "zThomasTheTankEngine(YggsgardYggdrasillPath)_9999999999_P",
+"category": "texture+mesh",
+"output": "zThomasTheTankEngine_YggsgardYggdrasillPath__Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Mesh/SK_Asgard_GoatChariot.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Mesh/SK_Asgard_GoatChariot.uasset",
+"blob": "0ecbdd574ea6ec69.bsdiff",
+"sha256": "d01d8e8de729f267deef43cd5abdf419096efdc7d27ab74d44d8af2677cd5d6c",
+"size": 8534
+},
+{
+"file": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Mesh/SK_Asgard_GoatChariot.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Mesh/SK_Asgard_GoatChariot.uexp",
+"sha256": "03f212f92a6e3c184ee93159b87ba0245574667b3e87d5eafaf9fd6a21d47cf5"
+},
+{
+"file": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_D.uasset",
+"sha256": "81c47f6a84aef0350e7371ecc74dc9bf72d8a0d7d5025192c41cfaa9b126b178"
+},
+{
+"file": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_D.uexp",
+"sha256": "4c4700fa660c567b1a10e9fc416baf6dc5b413e546eccac618e4234ca44c4790"
+},
+{
+"file": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_N.uasset",
+"sha256": "234095ceff5e9ded0ea175286454ea2c64099f6984016986a6b3a2b4b5f203b5"
+},
+{
+"file": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_N.uexp",
+"sha256": "b00cfa99ec9f290ffa9de89d019d967ebd755a262ef2ab12be92be03401036f4"
+},
+{
+"file": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_ORM.uasset",
+"sha256": "d75a911195f48777aeb2ebe898fecfa0f76e2bcb2b8c9e0458f9d3e1e3abea8f"
+},
+{
+"file": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_ORM.uexp",
+"sha256": "e9a067815a1f420dad83fc8966a60bfff63b4af3bd2191e7af6e693a116e197b"
+},
+{
+"file": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_S.uasset",
+"sha256": "86076a1fb7ae0d04985fad1c54c2dacfc53166c0904aef198a84ef4d0b181c8c"
+},
+{
+"file": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Environment/Asgard/Vehicles/GoatChariot/GoatChariot001/Textures/T_GoatChariot_Body_02_S.uexp",
+"sha256": "ed7d22fc7a36c5d5272bf5289295aed0dee6a54ce4b094e7baa688650d4de063"
+}
+]
+}
+}
+}

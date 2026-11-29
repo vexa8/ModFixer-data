@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "5615",
+"archive": "5615-14248-Invisible Man - Male Voice Mod-5615-1-1-1767114912.zip",
+"archive_sha256": "636548a44b92b18cda61bb72b59d5408bd3bb39b75b61766998e67a096a33cb4",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Invsible_Man_1_1_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Invsible Man 1.1_9999999_P.pak"
+]
+},
+"source": "Invsible Man 1.1_9999999_P",
+"category": "audio",
+"output": "Invsible_Man_1_1_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1050001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1050001.bnk",
+"blob": "daa2593794c00ac9.bsdiff",
+"sha256": "eb1181187043492c19ec423e6d4a2365dcd1e7d9d6597d48d07b93fa03dcd107",
+"size": 2525140
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1050001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1050001.bnk",
+"blob": "d4c3cb52a4df573e.bsdiff",
+"sha256": "94cf4c11f26084b1fd591539cf7ce85a3914fb8a424882d752b52c2e7eabc621",
+"size": 60940734
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

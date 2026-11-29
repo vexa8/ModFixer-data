@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4142",
+"archive": "4142-23967-RAIMI WEB and SPIDERSENSE SFX (SM2)-4142-2-1-1780788964.zip",
+"archive_sha256": "ee83d37476e98b29cfd8795fd306c840d40241c6f553bb4de97604eb259b24a7",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"SM2SpiderSenseAndWebs_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"SM2SpiderSenseAndWebs_9999999_P.pak"
+]
+},
+"source": "SM2SpiderSenseAndWebs_9999999_P",
+"category": "audio",
+"output": "SM2SpiderSenseAndWebs_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1036001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1036001.bnk",
+"blob": "d647364ae1348b69.bsdiff",
+"sha256": "dda42d92eb00a6fbf1584db8b4702ae55f21e223fa38d778292d87c444eb2624",
+"size": 10615284
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

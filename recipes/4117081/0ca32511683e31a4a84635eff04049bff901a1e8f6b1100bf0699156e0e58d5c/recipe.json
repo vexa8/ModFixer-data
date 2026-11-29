@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "10854",
+"archive": "10854-28089-Halo2Updated LunaSnow 9999999 P 10854 1 2026-07-13T04-56Z pgN7lc4yr.zip",
+"archive_sha256": "0ca32511683e31a4a84635eff04049bff901a1e8f6b1100bf0699156e0e58d5c",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Halo2Updated_LunaSnow_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Halo2Updated_LunaSnow_9999999_P.pak"
+]
+},
+"source": "Halo2Updated_LunaSnow_9999999_P",
+"category": "audio",
+"output": "Halo2Updated_LunaSnow_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1031001.bnk",
+"blob": "fae018127ebdad2e.bsdiff",
+"sha256": "707da3a869e8feb2a1fd8cbe3449d53aa1a782abc552842aa5cad77e73bd9173",
+"size": 8512799
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4153",
+"archive": "4153-18021-FULLY UPDATED AND FIXED TASM 2 MOD-4153-3-0-1772860652.rar",
+"archive_sha256": "5fce5f759e451c43dc57b86c4f6f3b2e2cf12ac58ae12f6109918ee3fad24313",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"FULLYFIXEDTASM2WEBS_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"FULLYFIXEDTASM2WEBS_9999999_P.pak"
+]
+},
+"source": "FULLYFIXEDTASM2WEBS_9999999_P",
+"category": "audio",
+"output": "FULLYFIXEDTASM2WEBS_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1036001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1036001.bnk",
+"blob": "d647364ae1348b69.bsdiff",
+"sha256": "ebdac2960e12c34713787a6f2eaaec69a5bdd91967331cf1f2f4176f3ffe7b0d",
+"size": 9490032
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

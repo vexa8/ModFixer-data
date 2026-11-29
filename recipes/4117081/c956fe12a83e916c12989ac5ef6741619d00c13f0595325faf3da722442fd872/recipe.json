@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "1677",
+"archive": "1677-3185-ShutUpSusan-1677-1-0-1739104995.rar",
+"archive_sha256": "c956fe12a83e916c12989ac5ef6741619d00c13f0595325faf3da722442fd872",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"zzShutUpSusan_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"zzShutUpSusan.pak"
+]
+},
+"source": "zzShutUpSusan",
+"category": "audio",
+"output": "zzShutUpSusan_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1050001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1050001.bnk",
+"blob": "d4c3cb52a4df573e.bsdiff",
+"sha256": "0071323314a26b5786f9dadc822c485e72098e1bff337f2f36b9c24652924766",
+"size": 1241998
+}
+]
+}
+}
+}

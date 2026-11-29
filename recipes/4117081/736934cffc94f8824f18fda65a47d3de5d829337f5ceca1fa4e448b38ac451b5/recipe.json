@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "2298",
+"archive": "2298-7001-(S2 FIXED) FULL Megumin Sfx Mod V2.1-2298-2-1-1746500709.zip",
+"archive_sha256": "736934cffc94f8824f18fda65a47d3de5d829337f5ceca1fa4e448b38ac451b5",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"SW_megumin_S2_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"SW_megumin_S2_9999999_P.pak"
+]
+},
+"source": "SW_megumin_S2_9999999_P",
+"category": "audio",
+"output": "SW_megumin_S2_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1038001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1038001.bnk",
+"blob": "3f0f1d14a600e46c.bsdiff",
+"sha256": "f90058e5b8ab440a80aa236218a931810c82f835d5eecd676a4dd9aa195dbd5f",
+"size": 29869657
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

@@ -1,0 +1,98 @@
+{
+"format": 2,
+"mod": "3625",
+"archive": "3625-8791-Vigilante Deku over Spider-Man-3625-1-1752307699.rar",
+"archive_sha256": "be624cc665fda01e5c22adba634b33f0f89173a8118f7e25d22f75fcb07830ce",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"VigilanteSpidey_Fixed_9999999_P.pak",
+"VigilanteSpidey_Fixed_9999999_P.ucas",
+"VigilanteSpidey_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"VigilanteSpidey_9999999_P.utoc",
+"VigilanteSpidey_9999999_P.ucas",
+"VigilanteSpidey_9999999_P.pak"
+]
+},
+"source": "VigilanteSpidey_9999999_P",
+"category": "mesh+texture+material",
+"output": "VigilanteSpidey_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Materials/M_Common_Skin_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Materials/M_Common_Skin_Inst.uasset",
+"blob": "2516ab6a2c3c6873.bsdiff",
+"sha256": "54bf05c28d9d2af05b6b30ab8215ee1378924afa16d30af4f41702a15eaf701b",
+"size": 2011
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Materials/M_Common_Skin_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Materials/M_Common_Skin_Inst.uexp",
+"sha256": "c9b12d2360b41a1c67c8fecd3afa62481d9f4c904c0aec62cd84bea4e5e8d0a1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uasset",
+"blob": "52dd9c0296a84f0f.bsdiff",
+"sha256": "455a21a3601faa0a323c5d62958c35f57aaede0881c617e407b1d117dd53cb51",
+"size": 20114
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uexp",
+"sha256": "1ca7c3312c4d64af85fccd3f1944cf43518087081061caa654516e98a980fa16"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uasset",
+"blob": "e2621d19837c78ed.bsdiff",
+"sha256": "6faf07749b40e86d453ee9c23ce733d7761a0bbb46e21dc6d7e44c00e368da23",
+"size": 20162
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uexp",
+"sha256": "1ca7c3312c4d64af85fccd3f1944cf43518087081061caa654516e98a980fa16"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Texture/JinxyAlpha.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Texture/JinxyAlpha.uasset",
+"sha256": "9aa434ee1f73d0593c524f3fb191ecbd066caba801bda475212ae00fd8951ba0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Texture/JinxyAlpha.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Texture/JinxyAlpha.uexp",
+"sha256": "ce5a6a41770f65a49ceff420c571a9f882f2bf3369b25794189e7fd88f07c75c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Texture/JinxyDiffuse.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Texture/JinxyDiffuse.uasset",
+"sha256": "1610e70b3494bf0bee6be37c36987958544d63e5917e4fd028130ebe4cf95f26"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Texture/JinxyDiffuse.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Texture/JinxyDiffuse.uexp",
+"sha256": "c818248341d2f3acdea9e824c725f6b3acd213f16a2749ecd39b24e8e8b17ae0"
+}
+]
+}
+}
+}

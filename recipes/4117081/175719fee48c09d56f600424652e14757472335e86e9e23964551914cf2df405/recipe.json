@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "8513",
+"archive": "8513-21645-CapWolfAwoo 9999999 P-8513-1-1778121000.zip",
+"archive_sha256": "175719fee48c09d56f600424652e14757472335e86e9e23964551914cf2df405",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"CapWolfAwoo_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"CapWolfAwoo_9999999_P.pak"
+]
+},
+"source": "CapWolfAwoo_9999999_P",
+"category": "audio",
+"output": "CapWolfAwoo_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1022504.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1022504.bnk",
+"blob": "2f062349f553d444.bsdiff",
+"sha256": "4c0cb36f0a298bdfd392c07ce8922a785ba9a9ebda5918b274fc68e75a640c54",
+"size": 2128710
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

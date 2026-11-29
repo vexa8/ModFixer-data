@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "12754",
+"archive": "12754-33885-FreakyUltron 12754 1 2026-09-09T19-08Z UeDTxN45y.rar",
+"archive_sha256": "8e955c205baa546d02d0725aba529c7bc6c2a1ef5149e8da6697778e0033e926",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"FreakyUltron_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"FreakyUltron_9999999_P.pak"
+]
+},
+"source": "FreakyUltron_9999999_P",
+"category": "audio",
+"output": "FreakyUltron_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1028001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1028001.bnk",
+"blob": "6c640b48600b3124.bsdiff",
+"sha256": "f09a285b2a32eb749611cf7671b4e3e3d2c054c5f21f6bd62a3e83541ae28dfd",
+"size": 2461937
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

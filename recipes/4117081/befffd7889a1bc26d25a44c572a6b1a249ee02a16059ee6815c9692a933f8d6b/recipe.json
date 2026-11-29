@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "3710",
+"archive": "3710-8997-CSGO Headshot sound-3710-1-1752924073.zip",
+"archive_sha256": "befffd7889a1bc26d25a44c572a6b1a249ee02a16059ee6815c9692a933f8d6b",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"CsgoHeadshot_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"CsgoHeadshot_9999999_P.pak"
+]
+},
+"source": "CsgoHeadshot_9999999_P",
+"category": "audio",
+"output": "CsgoHeadshot_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "eb7f9ba6766c2854ef8931c659d30959235b36de73e130e4ed126bf82e3a9718"
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"blob": "2ebe3bbd92d05a64.bsdiff",
+"sha256": "c6c9f94aa661abe306b4fc74d52ae0bd3b37b52385e8485dccff11d7cca9df79",
+"size": 12321084
+}
+]
+}
+}
+}

@@ -1,0 +1,124 @@
+{
+"format": 2,
+"mod": "3406",
+"archive": "3406-8292-Igris-3406-1-1749826070.rar",
+"archive_sha256": "34b19230c1beaf2dd1d3a0ddaa9254232abe08accf14779ff5f628d56115e2f8",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"IgrisMagik_Fixed_9999999_P.pak",
+"IgrisMagik_Fixed_9999999_P.ucas",
+"IgrisMagik_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"IgrisMagik_9999999_P.utoc",
+"IgrisMagik_9999999_P.ucas",
+"IgrisMagik_9999999_P.pak"
+]
+},
+"source": "IgrisMagik_9999999_P",
+"category": "texture+mesh+material",
+"output": "IgrisMagik_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Materials/Lobby/MI_1029001_10290_Tooth_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Materials/Lobby/MI_1029001_10290_Tooth_Inst.uasset",
+"blob": "d359acbe568e2ef5.bsdiff",
+"sha256": "ea4e45e7c8eaab8a2b10a14145ff216f8f38b993b248e89e5261e47563cef978",
+"size": 2293
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Materials/Lobby/MI_1029001_10290_Tooth_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Materials/Lobby/MI_1029001_10290_Tooth_Inst.uexp",
+"sha256": "399f2938e486fbe9f7607ad6c50cbaf4ccbd6d0e51aa826a20321f5b964bfc9c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Materials/MI_1029001_10290_Tooth_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Materials/MI_1029001_10290_Tooth_Inst.uasset",
+"blob": "8b22221c3282b056.bsdiff",
+"sha256": "c89237428ba989101744d7b75c3d6819449fa82bee54803812ac0786cff109dd",
+"size": 2275
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Materials/MI_1029001_10290_Tooth_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Materials/MI_1029001_10290_Tooth_Inst.uexp",
+"sha256": "0d38f9a0651ef00a772263b6a01b48baaf088fafc3949f78e3992904c293a022"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Meshes/10290/SK_10290_1029001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Meshes/10290/SK_10290_1029001.uasset",
+"blob": "8cd9fed402fad68b.bsdiff",
+"sha256": "3abd83c353f3f51057ef11a7cad71d1591c8d547049002a9c771e557e9610e47",
+"size": 9575
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Meshes/10290/SK_10290_1029001.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Meshes/10290/SK_10290_1029001.uexp",
+"sha256": "e609b9e718c89767d27c91934eaaea1505cbbf8ba45876e6c5f34cbc9bf74684"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Meshes/10290/SK_10290_1029001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Meshes/10290/SK_10290_1029001_Lobby.uasset",
+"blob": "9dc97b00636a84ed.bsdiff",
+"sha256": "3673563804fce72c5a3a9d6055e7b820a67ab8a1b21eb9a95704221520fc71ed",
+"size": 19250
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Meshes/10290/SK_10290_1029001_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Meshes/10290/SK_10290_1029001_Lobby.uexp",
+"sha256": "2dd1ea3021c15ec4da6af582b5a0b59f2162b2669905cade2eb584b2bc1cdf6f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/Jinxymap.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/Jinxymap.uasset",
+"sha256": "23ef59c12a12f4529caa5de259b94f41965fb09bdd658359527edaa8322929f9"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/Jinxymap.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/Jinxymap.uexp",
+"sha256": "22e644308aa6c22d9afeda2a3c5be614fc7559efa253d04c6b39a1966f447170"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/ORM.uasset",
+"sha256": "d6c9dfdda1974d22a94de62637461f42b1023c33e4c6c9203aaa27a3bfcfa206"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/ORM.uexp",
+"sha256": "3f3e170f16d768b960e37b97f379c7af6b85d0616615e18f8178bfdd44398ae9"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/ShadowIgrisGrandMarshal_Body0_CO_upscayl_2x_upscayl-standard-4x.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/ShadowIgrisGrandMarshal_Body0_CO_upscayl_2x_upscayl-standard-4x.uasset",
+"sha256": "dd0a5eec57472372665324349b1ab7f0ce7574653b5fc7f4e1badd365b45ba96"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/ShadowIgrisGrandMarshal_Body0_CO_upscayl_2x_upscayl-standard-4x.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029001/Texture/ShadowIgrisGrandMarshal_Body0_CO_upscayl_2x_upscayl-standard-4x.uexp",
+"sha256": "5c33c82ae6ab44c14a7b0094eacefa70c7d713ef1f4bbb3ce81b041031502ea9"
+}
+]
+}
+}
+}

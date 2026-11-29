@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "10848",
+"archive": "10848-28065-BP ULT VO FINAL GETSUGA 10848 1 2026-07-13T02-31Z AZYazhyvX.zip",
+"archive_sha256": "d83cb8596ef6ad6460289b1036ce46d6fcf8802d6e973ee14cd05262edf920a9",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"BP_VO_ULT_FINAL_GETSU_ADJUSTED_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"BP_ULT_VO_FINAL_GETSUGA\\BP_VO_ULT_FINAL_GETSU_ADJUSTED_9999999_P.pak"
+]
+},
+"source": "BP_VO_ULT_FINAL_GETSU_ADJUSTED_9999999_P",
+"category": "audio",
+"output": "BP_VO_ULT_FINAL_GETSU_ADJUSTED_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1026001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1026001.bnk",
+"blob": "42b0012e54673822.bsdiff",
+"sha256": "e740e50c305ff0b977abb8959b6fdafd99fa65f854e26a8911256c260c04fbbf",
+"size": 2374696
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

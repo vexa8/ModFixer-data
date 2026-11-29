@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "8794",
+"archive": "8794-22293-IJUSTHITTHEJACKPOT-8794-1-1779055392.zip",
+"archive_sha256": "a8de80dab2aa338bbeea829c19c4529c7cef40aaf00b2970509c3c0372ec6a43",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"JACKPOTTT_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"JACKPOTTT_9999999_P.pak"
+]
+},
+"source": "JACKPOTTT_9999999_P",
+"category": "audio",
+"output": "JACKPOTTT_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1057001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1057001.bnk",
+"blob": "f808683ccb76468e.bsdiff",
+"sha256": "6581c3ec9aa7432f0daba53dc78f4e8d137b55403460582f9097e5abcb6027fa",
+"size": 13592441
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

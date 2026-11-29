@@ -1,0 +1,73 @@
+{
+"format": 2,
+"mod": "2135",
+"archive": "2135-5053-No Horns - Magik (Punkchild)-2135-1-0-1740894464.rar",
+"archive_sha256": "58165a35d8cccafe9027ffb3f39a016f432551b9635d9a3cd5beb52992b1a3e9",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"NH_Magik_PUNKCHILD_9999999_Fixed_9999999_P.pak",
+"NH_Magik_PUNKCHILD_9999999_Fixed_9999999_P.ucas",
+"NH_Magik_PUNKCHILD_9999999_Fixed_9999999_P.utoc",
+"NH_Magik_PUNKCHILD_9999999_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"NH_Magik_PUNKCHILD_9999999.pak"
+]
+},
+"source": "NH_Magik_PUNKCHILD_9999999",
+"category": "mesh",
+"output": "NH_Magik_PUNKCHILD_9999999_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_10290_1029300.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_10290_1029300.uasset",
+"sha256": "9ae45a8516e7bf53d3928aa1fcbd3c8ff5798c6cc2f4c6d47d7394c9cb61dd2f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_10290_1029300.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_10290_1029300.uexp",
+"sha256": "5f2406bc0df2d89d69fce8f5618de65523b4f0ee8cda7e6fecef8f8aba5bb7fd"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_10290_1029300_Lobby.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_10290_1029300_Lobby.uasset",
+"sha256": "5140a7749b9ac029e3b93da32bf6eca51eb8fcdf5174dbc3da43c6b7c086f018"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_10290_1029300_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_10290_1029300_Lobby.uexp",
+"sha256": "7b6753b0574226113c8f866412307384cc48428f78eec5a0c5d9f28cd28db4c1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_Shell_Lobby.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_Shell_Lobby.uasset",
+"sha256": "aa37b7443b939941a56cfcb9dd4a464b6edd65de7ac5887270fa58813e134d45"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_Shell_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1029/1029300/Meshes/10290/SK_Shell_Lobby.uexp",
+"sha256": "e0713df2fb4b5e1d62a8922d8df7584ea5fda6113a43107ba433a772a37b62a2"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "7488533b1abceccd28c5671dfcc71e0cbd04eca4842307abb0a4368f03343752"
+}
+]
+}
+}
+}

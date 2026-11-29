@@ -1,0 +1,62 @@
+{
+"format": 2,
+"mod": "11713",
+"archive": "11713-30448-Twilight Sparkle Luna Snow Mesh 11713 1 2026-08-05T03-13Z 8nhyujSM3.zip",
+"archive_sha256": "abf8e14d3f511cf2065dad87c3151ca56eb10cdf810d4316d9e058c17ea1a606",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Twilight_Sparkle_Luna_Snow_Fixed_9999999_P.pak",
+"Twilight_Sparkle_Luna_Snow_Fixed_9999999_P.ucas",
+"Twilight_Sparkle_Luna_Snow_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Twilight Sparkle Luna Snow\\Twilight Sparkle Luna Snow_9999999_P.utoc",
+"Twilight Sparkle Luna Snow\\Twilight Sparkle Luna Snow_9999999_P.ucas",
+"Twilight Sparkle Luna Snow\\Twilight Sparkle Luna Snow_9999999_P.pak"
+]
+},
+"source": "Twilight Sparkle Luna Snow_9999999_P",
+"category": "mesh",
+"output": "Twilight_Sparkle_Luna_Snow_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1031/1031316/Meshes/SK_1031_1031316.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1031/1031316/Meshes/SK_1031_1031316.uasset",
+"blob": "ce3e4d6d09bb46ec.bsdiff",
+"sha256": "5959978584f4ac6f77d1963c8add5f777c0ee0fbc09fd3f55fc2cf61832c4417",
+"size": 13994
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1031/1031316/Meshes/SK_1031_1031316.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1031/1031316/Meshes/SK_1031_1031316.uexp",
+"sha256": "1a5bfb8e09bfcb4c8318f03f758059b77783e8a2fb947adb4f8358b625980a7f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1031/1031316/Meshes/SK_1031_1031316_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1031/1031316/Meshes/SK_1031_1031316_Lobby.uasset",
+"blob": "9c4e8ecff7e6ce13.bsdiff",
+"sha256": "f4c4de5fc415b7d675690586967cd0393099aa8717e653a96b660fa393662239",
+"size": 23338
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1031/1031316/Meshes/SK_1031_1031316_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1031/1031316/Meshes/SK_1031_1031316_Lobby.uexp",
+"blob": "eb9714a510845065.bsdiff",
+"sha256": "5697f773b508a5bb4e58c455a2bf86509d14302f06c5ae5ded8cdc6c0e4ba374",
+"size": 6689746
+}
+]
+}
+}
+}

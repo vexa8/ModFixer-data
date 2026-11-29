@@ -1,0 +1,216 @@
+{
+"format": 2,
+"mod": "402",
+"archive": "402-674-DIO Brando (Part 3) over Hela-402-1-0-1735399402.rar",
+"archive_sha256": "e2c6fa93cb3213f78b8626356814a5edb082860571983e3bc8baef7300264fb3",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Marvel_Fixed_Files_9999999_P.pak",
+"pakchunk124-Windows_Fixed_9999999_P.pak",
+"pakchunk124-Windows_Fixed_9999999_P.ucas",
+"pakchunk124-Windows_Fixed_9999999_P.utoc",
+"pakchunk24-Windows_Fixed_9999999_P.pak",
+"pakchunk24-Windows_Fixed_9999999_P.ucas",
+"pakchunk24-Windows_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DIO over Hela\\Marvel.pak"
+]
+},
+"source": "Marvel",
+"category": "audio",
+"output": "Marvel_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1024001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1024001.bnk",
+"blob": "f82a55923d48cb8d.bsdiff",
+"sha256": "aed0b670ba207d9a8d1bdc84acf11e111a1c1a59ab46927cfa5b982ebf38cffe",
+"size": 1530364
+}
+]
+},
+"v1": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DIO over Hela\\pakchunk124-Windows_P.pak"
+]
+},
+"source": "pakchunk124-Windows_P",
+"category": "texture+ui",
+"output": "pakchunk124-Windows_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/PlayerInfo/V2/img_battle_10240_avatar.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/PlayerInfo/V2/img_battle_10240_avatar.uasset",
+"blob": "a38caa53fdd3b582.bsdiff",
+"sha256": "638f35973f0783a565d75511b33bb18bd42a9a3816b7937b10efa295f1702f80",
+"size": 1118
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/PlayerInfo/V2/img_battle_10240_avatar.ubulk",
+"op": "new",
+"from": null,
+"blob": "cae6bd05ac8c1e0c.xz",
+"sha256": "e79ffc88b034d00ba8458b3fd5d530631edf69893a0bf85fe3cd4a43ebb0da78",
+"size": 67200
+},
+{
+"file": "Marvel/Content/Marvel/UI/Textures/Battle/PlayerInfo/V2/img_battle_10240_avatar.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/UI/Textures/Battle/PlayerInfo/V2/img_battle_10240_avatar.uexp",
+"blob": "0ce4eb9be6c069f0.bsdiff",
+"sha256": "af84f6398e2a2fea864d5e1c4fb22b580ded9e9b5ec505bf03edd5b1f3d91514",
+"size": 4875
+}
+]
+},
+"v2": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DIO over Hela\\pakchunk24-Windows_P.pak"
+]
+},
+"source": "pakchunk24-Windows_P",
+"category": "texture+material+mesh",
+"output": "pakchunk24-Windows_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioBody_Inst.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioBody_Inst.uasset",
+"sha256": "ae06a0e097a3df82a3b9da5f4566e22781340846e8c07f5ddae79de8f791cb7a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioBody_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioBody_Inst.uexp",
+"sha256": "b9aebc250e3b57dd0f4e21b1ffd2a3c9ed3808c8ef093972d805b0c46dcf9309"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioEyes_Inst.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioEyes_Inst.uasset",
+"sha256": "8d645ee06d63ad836669b7bfc3614e25a18a264f1faa8eaaf6cfd9d11b9f149d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioEyes_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioEyes_Inst.uexp",
+"sha256": "9ea564473c7e35c89f275d555e114a9884e583429faba6fb2a76453819cc66ff"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioHead_Inst.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioHead_Inst.uasset",
+"sha256": "ac46204b1aa7b99b3704d6cee04b2d43331976144371839f0487eebae862faf2"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioHead_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Materials/DioHead_Inst.uexp",
+"sha256": "fe4e3ff25b8cf5b3f3bbeb646a4885bbd426a04796c9ddd0c7b5bb7fc079da6c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Meshes/SK_1024_1024001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Meshes/SK_1024_1024001.uasset",
+"blob": "69c3a0db19ab63bd.bsdiff",
+"sha256": "10f128fc6f0cb94ccb788fbd3255713a2c627aa1604ba722762f2b8c289e334a",
+"size": 17707
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Meshes/SK_1024_1024001.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Meshes/SK_1024_1024001.uexp",
+"blob": "d51ad981f1aef4d2.bsdiff",
+"sha256": "f5153986e91861ab5ba509193873445e9d00dc3f9d221b63977fdb2357044360",
+"size": 478542
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Meshes/SK_1024_1024001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Meshes/SK_1024_1024001_Lobby.uasset",
+"blob": "29a45f2db2c0ff1e.bsdiff",
+"sha256": "94fa3c63d6b8aee347179bd3f613c75bdf1042cda16a1cc2709745a8264bd492",
+"size": 17765
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Meshes/SK_1024_1024001_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Meshes/SK_1024_1024001_Lobby.uexp",
+"blob": "f34d907d7d3a8d3d.bsdiff",
+"sha256": "f5153986e91861ab5ba509193873445e9d00dc3f9d221b63977fdb2357044360",
+"size": 478542
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_col.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_col.uasset",
+"sha256": "0f824dbd35fffab919d9b8937ef4ef4ecc954a43fb4ebe87403777d2ffd39992"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_col.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_col.ubulk",
+"sha256": "a4b8512edde4f013b19426adb35465d41f66ebab71d5412abc2e726e70390701"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_col.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_col.uexp",
+"sha256": "1d55220ac51b5d3a2a3fe9accf6f26fe66c9a9678076cbeada8f29eb80eab743"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_eye.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_eye.uasset",
+"sha256": "b51a75ddc12ed6e7a76dbb15c96dcce21dd65e03ed3559f4cee445aac0476c65"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_eye.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_eye.ubulk",
+"sha256": "0df9e26c7aefc2aa74093ceac8e7c0fd54674939342252429f2df41a45fca48d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_eye.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_eye.uexp",
+"sha256": "5b9605e8ca30d21c71ac7457b682dd998af7b55f8a16a9eeb1ed598cfccc6cbc"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_nrm.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_nrm.uasset",
+"sha256": "af882bce5f25b493f0bfd746baee6d2fbcfb4f0316a061326c019bac576a5c40"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_nrm.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_nrm.ubulk",
+"sha256": "bc059a3401bbc3260770f4d8094b2ae1ccf9a966be4bfb273346acc7b7ac8181"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_nrm.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1024/1024001/Textures/3dio01_nrm.uexp",
+"sha256": "fb6d8b403705c40d5ba8592ce143a1c102175de71dfbb439cf22a751e790ba86"
+}
+]
+}
+}
+}

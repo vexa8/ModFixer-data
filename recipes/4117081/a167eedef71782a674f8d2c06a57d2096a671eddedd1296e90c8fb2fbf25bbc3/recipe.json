@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "3378",
+"archive": "3378-8225-Version 1.0-3378-1-0-1749523519.zip",
+"archive_sha256": "a167eedef71782a674f8d2c06a57d2096a671eddedd1296e90c8fb2fbf25bbc3",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"vg_Namor-Squidward_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"vg_Namor-Squidward_9999999_P.pak"
+]
+},
+"source": "vg_Namor-Squidward_9999999_P",
+"category": "audio",
+"output": "vg_Namor-Squidward_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1045001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1045001.bnk",
+"blob": "909f1f25c0f4c159.bsdiff",
+"sha256": "f540d0481c41aa5cfe49cea881572afd18c947450c734bd5386e859098513d9e",
+"size": 17057022
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1045001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1045001.bnk",
+"blob": "23d41e416f846b17.bsdiff",
+"sha256": "fed78714bb5583d91ab9a81523115a42275a15213f0d0b2807ba0f57d4249f27",
+"size": 93425635
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

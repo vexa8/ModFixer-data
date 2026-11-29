@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "234",
+"archive": "234-443-Luna Snow Hardstyle Ult-234-1-0-1735068561.7z",
+"archive_sha256": "fd7bb9620f57b937411cab142dce3107221c943ad8e6cc3c34cd8925ac7661e3",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"LunaSnowHardstyle_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"LunaSnowHardstyle_P.pak"
+]
+},
+"source": "LunaSnowHardstyle_P",
+"category": "audio",
+"output": "LunaSnowHardstyle_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1031001.bnk",
+"blob": "fae018127ebdad2e.bsdiff",
+"sha256": "79f4bb4afb109c3c60f5f6155b147de8bdca9e276acf4e6bfa35c4f6de97a754",
+"size": 9445439
+}
+]
+}
+}
+}

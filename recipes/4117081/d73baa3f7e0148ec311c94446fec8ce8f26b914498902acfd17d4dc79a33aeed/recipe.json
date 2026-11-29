@@ -1,0 +1,158 @@
+{
+"format": 2,
+"mod": "1411",
+"archive": "1411-4994-Jarvis Clip That - over Iron Man ult or KO-1411-1-5-1740849216.zip",
+"archive_sha256": "d73baa3f7e0148ec311c94446fec8ce8f26b914498902acfd17d4dc79a33aeed",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"JarvisClipThat_Fixed_Files_9999999_P.pak",
+"Replaces_all_Fixed_Files_9999999_P.pak",
+"ko_q_01_Fixed_Files_9999999_P.pak",
+"ko_q_02_Fixed_Files_9999999_P.pak",
+"ko_q_03_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Nobody can hang with the pulse cannon\\ko_q_01_9999999_P.pak"
+]
+},
+"source": "ko_q_01_9999999_P",
+"category": "audio",
+"output": "ko_q_01_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"blob": "8506b6b252d25acb.bsdiff",
+"sha256": "56b4a0ed3352714332f1eb14f087f0b77c174eabb644ee927bf127f2708585c9",
+"size": 1069917
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v1": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Pulse cannon ends arguments tout suite\\ko_q_02_9999999_P.pak"
+]
+},
+"source": "ko_q_02_9999999_P",
+"category": "audio",
+"output": "ko_q_02_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"blob": "717daa5bd1697c8d.bsdiff",
+"sha256": "fca8a337c0ff6be0336a3191b06921ded97f91bbb0e812846dcab5bb91480c0a",
+"size": 1069453
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v2": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Replace all KO voice lines\\Replaces all_9999999_P.pak"
+]
+},
+"source": "Replaces all_9999999_P",
+"category": "audio",
+"output": "Replaces_all_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"blob": "d17f16ed1911b9d4.bsdiff",
+"sha256": "348663e03e1bcbcb0ad30252f41ef85f3fe986e1ef772466cde343bc843784be",
+"size": 1243021
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v3": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"That's what happens when you pick a fight with protons\\ko_q_03_9999999_P.pak"
+]
+},
+"source": "ko_q_03_9999999_P",
+"category": "audio",
+"output": "ko_q_03_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"blob": "22b420f0684dbacb.bsdiff",
+"sha256": "0a4db2db8532f6c150dd5f700a1192ca0d9c0fb0a119f733c27cc1178bda7738",
+"size": 1069597
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v4": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Ult\\JarvisClipThat_9999999_P.pak"
+]
+},
+"source": "JarvisClipThat_9999999_P",
+"category": "audio",
+"output": "JarvisClipThat_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"blob": "ada6b857e6965b7b.bsdiff",
+"sha256": "7db161aaf3d97d0723ae1299682cc4de38b78f59d6aaada6abd73508032d21ad",
+"size": 1071165
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

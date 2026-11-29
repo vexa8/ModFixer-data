@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4818",
+"archive": "4818-11975-Meta Knight Ult File-4818-1-0-1762861337.rar",
+"archive_sha256": "1670697eacabc0f7fe08b3e805ac1aab24e9da981b368cbbc176321d2b56195e",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"MetaKnightDareDevilUlt_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"MetaKnightDareDevilUlt_9999999_P.pak"
+]
+},
+"source": "MetaKnightDareDevilUlt_9999999_P",
+"category": "audio",
+"output": "MetaKnightDareDevilUlt_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1055001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1055001.bnk",
+"blob": "68ad94129e24d497.bsdiff",
+"sha256": "da43c1c65522c8a9fcfbeef7410f4ba4a2ea8c795e6ca0b17b557543fa4f437f",
+"size": 1176023
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

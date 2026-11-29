@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "6309",
+"archive": "6309-15888-Iron Fist - Kung Fu Fighting-6309-1-1769727382.zip",
+"archive_sha256": "4538ce927097b1fb46c2f78235adffc2b42adcf246ed0c8d83eaaf07a1cba597",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"IronFistKungFuFighting_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"IronFistKungFuFighting_9999999_P.pak"
+]
+},
+"source": "IronFistKungFuFighting_9999999_P",
+"category": "audio",
+"output": "IronFistKungFuFighting_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1052001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1052001.bnk",
+"blob": "11921b745eec95b6.bsdiff",
+"sha256": "401d4f4f74a4d5b5fdf6e655106d115ad8062f13120ded0137e41c5d766753c9",
+"size": 5625721
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

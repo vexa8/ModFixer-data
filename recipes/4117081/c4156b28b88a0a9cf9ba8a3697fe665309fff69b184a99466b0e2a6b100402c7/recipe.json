@@ -1,0 +1,46 @@
+{
+"format": 2,
+"mod": "8840",
+"archive": "8840-37899-TyrantrumSFXThisHasEverything 8840 1.1 2026-10-16T08-57Z X7GxwLP1I.zip",
+"archive_sha256": "c4156b28b88a0a9cf9ba8a3697fe665309fff69b184a99466b0e2a6b100402c7",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"TyrantrumSFX10_5_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"TyrantrumSFX10.5_9999999_P.pak"
+]
+},
+"source": "TyrantrumSFX10.5_9999999_P",
+"category": "audio",
+"output": "TyrantrumSFX10_5_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1062001.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1062001.bnk",
+"sha256": "e251956512e6311a35d5bbdf7541f90f8eb6d80fead5b73dbbf88903fe82e5e9"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1062001.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1062001.bnk",
+"sha256": "72e27589a2f5acb8c6f8505fdcac9e0027205126aea2dbe17cbfd9c3f9a8960e"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

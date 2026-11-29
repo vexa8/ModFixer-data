@@ -1,0 +1,84 @@
+{
+"format": 2,
+"mod": "8913",
+"archive": "8913-22922-WHITE FOX MESH MOD-8913-2-1779624864.zip",
+"archive_sha256": "1cc74d3470c6dae5a217b8dc557cfe5c2236db51520e4fb1c9231686b95c4595",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"WHITE_FOX_MESH_MOD_Fixed_9999999_P.pak",
+"WHITE_FOX_MESH_MOD_Fixed_9999999_P.ucas",
+"WHITE_FOX_MESH_MOD_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"WHITE FOX MESH MOD\\WHITE FOX MESH MOD_9999999_P.utoc",
+"WHITE FOX MESH MOD\\WHITE FOX MESH MOD_9999999_P.ucas",
+"WHITE FOX MESH MOD\\WHITE FOX MESH MOD_9999999_P.pak"
+]
+},
+"source": "WHITE FOX MESH MOD_9999999_P",
+"category": "mesh",
+"output": "WHITE_FOX_MESH_MOD_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500.uasset",
+"blob": "7fec7979ca6096b1.bsdiff",
+"sha256": "a5d17835bf300b25f4d2f3979e22960b5ca5568539aa6f88cc9d4c216d481e36",
+"size": 15584
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500.uexp",
+"sha256": "daa5a23f796f5504ea036e1028711660ee3d5dbaa14c3dbe82e640e385afcd93"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_Lobby.uasset",
+"blob": "d2feea82b53aee78.bsdiff",
+"sha256": "efae93ad89c39096d9ca745b76cf69a4dcf200dd38b642d036beeb7338dcea9a",
+"size": 20042
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_Lobby.uexp",
+"sha256": "15933e87b594360b06983f1fbf539e1782199c66c5178f7d15e9ef3dcd1a3734"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_Lobby_PhysicsAsset.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_Lobby_PhysicsAsset.uasset",
+"sha256": "d488541a69eaec8059fcaf7bb9e87f7e27aa43e21eea02f7372ebe28e6d4b4df"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_Lobby_PhysicsAsset.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_Lobby_PhysicsAsset.uexp",
+"sha256": "a2fafc617d8cc037f975e9e8f9447b379f8e65659ff192c32b5103fbc932d2a2"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_PhysicsAsset.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_PhysicsAsset.uasset",
+"sha256": "41da2007d8d4fd1c46e5864026ade81908394e05665ced919400218d3b2eabb7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_PhysicsAsset.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1060/1060500/Meshes/10600/SK_10600_1060500_PhysicsAsset.uexp",
+"sha256": "b50d425e847710de06adbf5083333f45a221cf625976d623451ce1a683ada3f8"
+}
+]
+}
+}
+}

@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "676",
+"archive": "676-23650-Peni Parker Giant Enemy Spider-676-1-1-1780475540.rar",
+"archive_sha256": "08c7f9dfe224be4eebc49b9eeee2d02dd50d2b7c19c05920e877247dd4402e4b",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"PeniGiantEnemySpider_P_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"PeniGiantEnemySpider_P_9999999_P.pak"
+]
+},
+"source": "PeniGiantEnemySpider_P_9999999_P",
+"category": "audio",
+"output": "PeniGiantEnemySpider_P_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "f0408e8142b8299543ed8a5df2fe395236a7ca7bf37096cbc6abe773bc5ff47f"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1042001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1042001.bnk",
+"blob": "c35ae971ab52a517.bsdiff",
+"sha256": "98f7f6dd10d8842a27e60154295a85342cc000f43e58b686b8ff5031ddf4bf53",
+"size": 4557063
+}
+]
+}
+}
+}

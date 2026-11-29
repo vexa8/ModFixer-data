@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "8818",
+"archive": "8818-29027-Baxter Building Beauty Push 8818 1 2026-07-21T02-49Z oET5q7A7C.zip",
+"archive_sha256": "526530bca63dba6425652f8f73bd742fdc173cee99bb90894d3244ffb1b5b1a0",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"RDHD_Invis_Push_baxter_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"RDHD_Invis_Push_baxter_9999999_P.pak"
+]
+},
+"source": "RDHD_Invis_Push_baxter_9999999_P",
+"category": "audio",
+"output": "RDHD_Invis_Push_baxter_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1050310.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1050310.bnk",
+"blob": "5b6374423de4146a.bsdiff",
+"sha256": "98db2b4befc234d3a76453bfd81e4ba41a939ef7b6e9e7638e36bddf2c74644e",
+"size": 4304886
+}
+]
+}
+}
+}

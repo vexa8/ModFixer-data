@@ -1,0 +1,64 @@
+{
+"format": 2,
+"mod": "9968",
+"archive": "9968-33088-Remove Fishnet from Dagger Coastal Couple 9968 1.2 2026-09-04T00-04Z pgN7lcOBa.zip",
+"archive_sha256": "fd9de853e0eb365e5c6d02701574120973abe837d5312039b724ec8c492df93b",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"removefishnet_coastalcouple_Fixed_9999999_P.pak",
+"removefishnet_coastalcouple_Fixed_9999999_P.ucas",
+"removefishnet_coastalcouple_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"removefishnet_coastalcouple_9999999_P.utoc",
+"removefishnet_coastalcouple_9999999_P.ucas",
+"removefishnet_coastalcouple_9999999_P.pak"
+]
+},
+"source": "removefishnet_coastalcouple_9999999_P",
+"category": "other",
+"output": "removefishnet_coastalcouple_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025305/Meshes/10250/SK_10250_1025305.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025305/Meshes/10250/SK_10250_1025305.uasset",
+"blob": "506465fe9754af1a.bsdiff",
+"sha256": "7a3ae0bb5b02b7611c83241db0f2c9525059c575dafc7f04e5fc7426d3c32885",
+"size": 22803
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025305/Meshes/10250/SK_10250_1025305.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025305/Meshes/10250/SK_10250_1025305.uexp",
+"blob": "ba62ce989874d3bb.bsdiff",
+"sha256": "a23e8053abd602a3fee5f91e3bd339cb6fbc00aee10fd6885a12e4ed17ac71b0",
+"size": 6367262
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025305/Meshes/10250/SK_10250_1025305_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025305/Meshes/10250/SK_10250_1025305_Lobby.uasset",
+"blob": "02718c53291af763.bsdiff",
+"sha256": "77b538a7c54ed9f0cb4dc6a640fe960fc9610491795afe4caa65adcffbfa8787",
+"size": 32571
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025305/Meshes/10250/SK_10250_1025305_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025305/Meshes/10250/SK_10250_1025305_Lobby.uexp",
+"blob": "8da12727f627612f.bsdiff",
+"sha256": "6ccd334e80073376f6a7fdc6fb343f12630524d751821afd7f75ddb85222b79a",
+"size": 15448909
+}
+]
+}
+}
+}

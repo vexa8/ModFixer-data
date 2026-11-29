@@ -1,0 +1,74 @@
+{
+"format": 2,
+"mod": "85",
+"archive": "85-144-Mantis Skin-85-1-0-1734584146.zip",
+"archive_sha256": "d7d05d284b9f4271467aadbe5c0e956799b89e15a30fdaa671f6a6a5c6a894f0",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"zMantisSkin_Fixed_9999999_P.pak",
+"zMantisSkin_Fixed_9999999_P.ucas",
+"zMantisSkin_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Mantis Skin Final\\zMantisSkin_P.pak"
+]
+},
+"source": "zMantisSkin_P",
+"category": "texture",
+"output": "zMantisSkin_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Body_D.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Body_D.uasset",
+"blob": "e96e1d0200ae0b8b.bsdiff",
+"sha256": "e576679aba65c1476d4bf3a5a84a7e19258701278c71cb5e455a56395d9f0141",
+"size": 1194
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Body_D.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Body_D.ubulk",
+"sha256": "f5dc31c6b6b36460fa2cb32023177c9c70e5cdbc70e4d325dbe402c9a8e220e6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Body_D.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Body_D.uexp",
+"blob": "a534b30ec839b7d4.bsdiff",
+"sha256": "5224bc0e6e61c3ac644332aafa1b3e607bdee7f90a185dbc7897dbf5a85d0a4d",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Equip_D.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Equip_D.uasset",
+"blob": "c5f927830496f641.bsdiff",
+"sha256": "920829f510768ebc422b4bb41cfa027ff9e578d17542490ab7cafd365bb28650",
+"size": 1197
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Equip_D.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Equip_D.ubulk",
+"sha256": "d2b5bb405e658782172272a34bb217319feb7ea373a23da49acbba788ca4eaf7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Equip_D.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1020/1020001/Texture/T_1020001_Equip_D.uexp",
+"blob": "02c2c1ac992c9d60.bsdiff",
+"sha256": "bad750511eeb8b7fa28e01bcfaa952fcfb2d55f338e1e19c364bbc4aae5b364c",
+"size": 3061
+}
+]
+}
+}
+}

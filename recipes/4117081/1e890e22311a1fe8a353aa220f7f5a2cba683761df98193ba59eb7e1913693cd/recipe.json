@@ -1,0 +1,86 @@
+{
+"format": 2,
+"mod": "4650",
+"archive": "4650-24737-Punisher Summer Hairy 4650 1.2 2026-06-16T20-28Z Djds0O8qM.zip",
+"archive_sha256": "1e890e22311a1fe8a353aa220f7f5a2cba683761df98193ba59eb7e1913693cd",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Punisher_Summer_Hairy_Fixed_9999999_P.pak",
+"Punisher_Summer_Hairy_Fixed_9999999_P.ucas",
+"Punisher_Summer_Hairy_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Punisher Summer Hairy_9999999_P.utoc",
+"Punisher Summer Hairy_9999999_P.ucas",
+"Punisher Summer Hairy_9999999_P.pak"
+]
+},
+"source": "Punisher Summer Hairy_9999999_P",
+"category": "mesh",
+"output": "Punisher_Summer_Hairy_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014502/Meshes/SK_1014_1014502.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014502/Meshes/SK_1014_1014502.uasset",
+"blob": "f57e9c8ecb27767a.bsdiff",
+"sha256": "8e3656eebfd82427a6fae376addc3b1c30da789e41b981ed3ec944326b25c8c5",
+"size": 15801
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014502/Meshes/SK_1014_1014502.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014502/Meshes/SK_1014_1014502.uexp",
+"sha256": "c41ca8042942fc5438caf1036e89867dd1f270ace86b48bf65128afbaaf5b662"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014502/Meshes/SK_1014_1014502_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014502/Meshes/SK_1014_1014502_Lobby.uasset",
+"blob": "d3770cbc032cb2d8.bsdiff",
+"sha256": "1d5a82fa5ff1d0d23d6d6b50fff92ea270da24532b6ac772d10e9e317bbf8a13",
+"size": 22844
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014502/Meshes/SK_1014_1014502_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1014/1014502/Meshes/SK_1014_1014502_Lobby.uexp",
+"blob": "c8fc341c9a9a597d.bsdiff",
+"sha256": "c4b7f14c23eb7dc3e049be6675a41d47955731781df3e2e63aa3a8d682f024fb",
+"size": 5440731
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014502/Weapons/Cup/Meshes/SM_WP_1014502_Cup.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014502/Weapons/Cup/Meshes/SM_WP_1014502_Cup.uasset",
+"sha256": "82da230616f4347e3ddbd98d3f9161e796a12b55c263705881c62dee160eb432"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014502/Weapons/Cup/Meshes/SM_WP_1014502_Cup.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014502/Weapons/Cup/Meshes/SM_WP_1014502_Cup.uexp",
+"sha256": "d33c31b1fc7c1d3d822e94d0e24ac740f3083347e2ca7d263c2fe4b229274149"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014502/Weapons/Cup/Meshes/SM_WP_1014502_Cup_Skeleton.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014502/Weapons/Cup/Meshes/SM_WP_1014502_Cup_Skeleton.uasset",
+"sha256": "de8e2cf887104cbc9cbcf1c1017864d38d887f05f032abfcfea42e455a3435f4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1014/1014502/Weapons/Cup/Meshes/SM_WP_1014502_Cup_Skeleton.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1014/1014502/Weapons/Cup/Meshes/SM_WP_1014502_Cup_Skeleton.uexp",
+"sha256": "a9f0ff20716fd62c0eb2eb9346dddc46b918f94a07e6c259f02bb21697dfe49c"
+}
+]
+}
+}
+}

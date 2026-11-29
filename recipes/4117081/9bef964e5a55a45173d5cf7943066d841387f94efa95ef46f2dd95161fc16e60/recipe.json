@@ -1,0 +1,60 @@
+{
+"format": 2,
+"mod": "12292",
+"archive": "12292-32251-Mod Compatible MVP Winter Soldier Summer 12292 1 2026-08-21T12-45Z oET5q7sM7.7z",
+"archive_sha256": "9bef964e5a55a45173d5cf7943066d841387f94efa95ef46f2dd95161fc16e60",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Mod_compatible_MVP_-_Winter_soldier_Summer_Fixed_9999999_P.pak",
+"Mod_compatible_MVP_-_Winter_soldier_Summer_Fixed_9999999_P.ucas",
+"Mod_compatible_MVP_-_Winter_soldier_Summer_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Mod compatible MVP - Winter soldier Summer_9999999_P.utoc",
+"Mod compatible MVP - Winter soldier Summer_9999999_P.ucas",
+"Mod compatible MVP - Winter soldier Summer_9999999_P.pak"
+]
+},
+"source": "Mod compatible MVP - Winter soldier Summer_9999999_P",
+"category": "material",
+"output": "Mod_compatible_MVP_-_Winter_soldier_Summer_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/VFX/Materials/MVP/1041/MI_MVP_1041303_PP.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/VFX/Materials/MVP/1041/MI_MVP_1041303_PP.uasset",
+"blob": "e98e0931dc993e31.bsdiff",
+"sha256": "af26adcd167cad22fd52731257935fe77e7689bf80f2edd2cc74a003d16feae8",
+"size": 1218
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Materials/MVP/1041/MI_MVP_1041303_PP.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/VFX/Materials/MVP/1041/MI_MVP_1041303_PP.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Materials/MVP/1041/MI_MVP_1041305_PP.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/VFX/Materials/MVP/1041/MI_MVP_1041305_PP.uasset",
+"blob": "569b5ce0b04e5d30.bsdiff",
+"sha256": "22acf6f0b7f7c4509fe17eee44f0a73ff96b1c62b7ed281b54d9193a0dafe466",
+"size": 1218
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Materials/MVP/1041/MI_MVP_1041305_PP.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/VFX/Materials/MVP/1041/MI_MVP_1041305_PP.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+}
+]
+}
+}
+}

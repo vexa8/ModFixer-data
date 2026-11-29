@@ -1,0 +1,66 @@
+{
+"format": 2,
+"mod": "7871",
+"archive": "7871-20304-The Star Spangled Man-7871-1-1776281888.zip",
+"archive_sha256": "4652db21844f58d95831c5636c6a343118da2a5a2993d37b08b21436c1eb80bf",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Star_Spangled_Man_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Star_Spangled_Man_9999999_P.pak"
+]
+},
+"source": "Star_Spangled_Man_9999999_P",
+"category": "audio",
+"output": "Star_Spangled_Man_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1022001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1022001.bnk",
+"blob": "cc7794ca55491f23.bsdiff",
+"sha256": "82c94c9b3ae1a9d24f3a09272a17f10e268bec48ce4a9457f333eb4dfd874a59",
+"size": 91422588
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1022504.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1022504.bnk",
+"blob": "074efc46511b9394.bsdiff",
+"sha256": "1556adcbc16bcffea84a584aa15e8e0a44786e30ab9df92cc6516214de024eba",
+"size": 116801674
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1022801.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1022801.bnk",
+"blob": "97e8bc9906327bf0.bsdiff",
+"sha256": "7da0713e453fc71db1c7e2f41cd6036cd277fc5fbc5febd5c0cead49017d1ce2",
+"size": 114322717
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1022001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1022001.bnk",
+"blob": "052a2891bffa746b.bsdiff",
+"sha256": "e31e6dc4cb5666748ecc81cf344e2d9b1b71594b507018433a3e95501a434619",
+"size": 31572446
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

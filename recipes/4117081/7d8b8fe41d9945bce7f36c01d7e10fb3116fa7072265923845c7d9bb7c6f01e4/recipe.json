@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4128",
+"archive": "4128-10019-Praise The Lord Ult Replacer-4128-1-0-1756204534.zip",
+"archive_sha256": "7d8b8fe41d9945bce7f36c01d7e10fb3116fa7072265923845c7d9bb7c6f01e4",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"PraiseTheLord_AdamWarlock_Ult_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"PraiseTheLord_AdamWarlock_Ult_9999999_P.pak"
+]
+},
+"source": "PraiseTheLord_AdamWarlock_Ult_9999999_P",
+"category": "audio",
+"output": "PraiseTheLord_AdamWarlock_Ult_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1046001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1046001.bnk",
+"blob": "4df6db14684dcc02.bsdiff",
+"sha256": "5e836bee135a31470f00b4316a95b02a043b704aedf82076d5526b84c8b1528f",
+"size": 7039954
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

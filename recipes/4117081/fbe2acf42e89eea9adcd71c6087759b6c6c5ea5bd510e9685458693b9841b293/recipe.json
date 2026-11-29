@@ -1,0 +1,40 @@
+{
+"format": 2,
+"mod": "7537",
+"archive": "7537-19467-The Devil You Know Project - Subtitles-7537-1-0-1774937154.zip",
+"archive_sha256": "fbe2acf42e89eea9adcd71c6087759b6c6c5ea5bd510e9685458693b9841b293",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"TDYKP_Subtitles_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"TDYKP_Subtitles_9999999_P.pak"
+]
+},
+"source": "TDYKP_Subtitles_9999999_P",
+"category": "other",
+"output": "TDYKP_Subtitles_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Localization/Game/en/Game.locres",
+"op": "same",
+"from": "Marvel/Content/Localization/Game/en/Game.locres",
+"sha256": "d035bf7a3253a9794450f904d8c80592cd42aea4f5c224cdeafd927d472dbea7"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

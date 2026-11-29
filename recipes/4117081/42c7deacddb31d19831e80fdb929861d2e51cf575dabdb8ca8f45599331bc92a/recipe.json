@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "3793",
+"archive": "3793-9221-Just Advance With music-3793-FourthVideo-1753550699.zip",
+"archive_sha256": "42c7deacddb31d19831e80fdb929861d2e51cf575dabdb8ca8f45599331bc92a",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"advanceshort_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"advanceshort_9999999_P.pak"
+]
+},
+"source": "advanceshort_9999999_P",
+"category": "audio",
+"output": "advanceshort_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1022001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1022001.bnk",
+"blob": "88bda181ed2a06b0.bsdiff",
+"sha256": "837c158230a897b7c669615be3ba374bccd040191ff7224433c50480aae2ab03",
+"size": 2210078
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

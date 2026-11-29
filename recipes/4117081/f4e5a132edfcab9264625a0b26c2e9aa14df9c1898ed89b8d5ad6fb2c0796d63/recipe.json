@@ -1,0 +1,74 @@
+{
+"format": 2,
+"mod": "1056",
+"archive": "1056-1764-Royal Strange-1056-1-0-1736381972.zip",
+"archive_sha256": "f4e5a132edfcab9264625a0b26c2e9aa14df9c1898ed89b8d5ad6fb2c0796d63",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"RoyalStrange_Fixed_9999999_P.pak",
+"RoyalStrange_Fixed_9999999_P.ucas",
+"RoyalStrange_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"RoyalStrange_P.pak"
+]
+},
+"source": "RoyalStrange_P",
+"category": "texture",
+"output": "RoyalStrange_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_01_D.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_01_D.uasset",
+"blob": "7b521d264ea64a74.bsdiff",
+"sha256": "f2ad86933bc9a27931d8c657a0255156b19191c9eedd20224afedfa57abfad3a",
+"size": 1284
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_01_D.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_01_D.ubulk",
+"sha256": "ea68e0f05461b2f3bf90ea90f76741269fbcbd1f699ad877d1d7bdd56804ecc4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_01_D.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_01_D.uexp",
+"blob": "96eac4d4eb3ce705.bsdiff",
+"sha256": "5ecdb37a5eb8561e28414d94d75897c2966e5421d45319d90ba7862f04ac3ff1",
+"size": 3061
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_03_D.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_03_D.uasset",
+"blob": "39fffe7c1f448598.bsdiff",
+"sha256": "97b466ae66e685a57a72560934a13e73e1ea335208ee8c1398cb6185721e9dce",
+"size": 1284
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_03_D.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_03_D.ubulk",
+"sha256": "100e23c6d6b8eb3cc8188502d8aad599f81042c8ac80b0ba8ecd51b525a48e6e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_03_D.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1018/1018001/Texture/T_1018001_Equip_03_D.uexp",
+"blob": "880427eb68cdbd2c.bsdiff",
+"sha256": "e20885312c8e0701a95a7ab0a582eaf39da61e2ce4cd98b6aa7c59d74bf50641",
+"size": 3061
+}
+]
+}
+}
+}

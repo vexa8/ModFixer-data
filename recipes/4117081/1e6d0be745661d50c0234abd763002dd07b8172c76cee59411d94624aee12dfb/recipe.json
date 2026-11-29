@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "6320",
+"archive": "6320-15980-Rogue - Walk by Pantera-6320-1-0-1-1769845624.zip",
+"archive_sha256": "1e6d0be745661d50c0234abd763002dd07b8172c76cee59411d94624aee12dfb",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"RogueWalk_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"RogueWalk_9999999_P.pak"
+]
+},
+"source": "RogueWalk_9999999_P",
+"category": "audio",
+"output": "RogueWalk_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1065001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1065001.bnk",
+"blob": "1cbf29e1e02b1e88.bsdiff",
+"sha256": "b4d9a033b49b2e11a35a942cf3461687cd762820572acffae8628585b2d3be8a",
+"size": 2724769
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

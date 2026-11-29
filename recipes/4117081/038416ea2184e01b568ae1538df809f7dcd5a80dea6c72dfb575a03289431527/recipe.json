@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4820",
+"archive": "4820-11982-VeryCuteLegoBreakingSound-4820-1-1762882319.zip",
+"archive_sha256": "038416ea2184e01b568ae1538df809f7dcd5a80dea6c72dfb575a03289431527",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"LegoDeathCutely_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"CuteLegoDeath\\LegoDeathCutely_9999999_P.pak"
+]
+},
+"source": "LegoDeathCutely_9999999_P",
+"category": "audio",
+"output": "LegoDeathCutely_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/bnk_ui_battle.bnk",
+"blob": "542540a0fc26f59d.bsdiff",
+"sha256": "a1cb090a8394ee423a3fd15d7c7526df3fd81c914cc21073a83520298b78bf60",
+"size": 13465442
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

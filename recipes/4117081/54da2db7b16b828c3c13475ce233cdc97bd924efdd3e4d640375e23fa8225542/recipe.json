@@ -1,0 +1,156 @@
+{
+"format": 2,
+"mod": "3642",
+"archive": "3642-8827-Avdol-3642-0-8-1752371955.zip",
+"archive_sha256": "54da2db7b16b828c3c13475ce233cdc97bd924efdd3e4d640375e23fa8225542",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"z_Avdol_Fixed_9999999_P.pak",
+"z_Avdol_Fixed_9999999_P.ucas",
+"z_Avdol_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"z_Avdol_9999999_P.utoc",
+"z_Avdol_9999999_P.ucas",
+"z_Avdol_9999999_P.pak"
+]
+},
+"source": "z_Avdol_9999999_P",
+"category": "mesh+texture+material",
+"output": "z_Avdol_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Materials/MI_Avdol.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Materials/MI_Avdol.uasset",
+"blob": "d75812b0911c7c9e.bsdiff",
+"sha256": "9d3383204a4da48cd8cb526cfae4ce840938f2f4a4e94d4f8719b18ea2572ae6",
+"size": 1996
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Materials/MI_Avdol.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Materials/MI_Avdol.uexp",
+"sha256": "46362fd4074b2a0d0a11ff9ebd5c530aef596bf5c362eb704626f9310ae78ed4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Meshes/SK_1054_1054001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Meshes/SK_1054_1054001.uasset",
+"blob": "b5e5b1a341856de2.bsdiff",
+"sha256": "5ce18cf7d06104aa1ccca53fd01a15b00223a93a5702f3163d0a46c7155fd22b",
+"size": 11854
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Meshes/SK_1054_1054001.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Meshes/SK_1054_1054001.uexp",
+"blob": "f8640243d7b7a93c.bsdiff",
+"sha256": "c6a1b17ef7fe709f2a6824965f2cb796f4047ce9b2b2e045e354913d8fd4aef2",
+"size": 692938
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Meshes/SK_1054_1054001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Meshes/SK_1054_1054001_Lobby.uasset",
+"blob": "31d15ccba902ff86.bsdiff",
+"sha256": "7508de36474886f279e70be0ee60be9174cc47e5e8254b8faebda2e0f5af69d7",
+"size": 11912
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Meshes/SK_1054_1054001_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Meshes/SK_1054_1054001_Lobby.uexp",
+"blob": "e106b5a3e235f3fc.bsdiff",
+"sha256": "6617fada4845cf18fe98a86a6c11d3ace36e012136160dab8a707ff41042eabc",
+"size": 692938
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Textures/ntxr000_-_Copy.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Textures/ntxr000_-_Copy.uasset",
+"sha256": "e4da9acb646a6fd18455fee9fea405590c0d754019df4f7d0d46b17e5faa98cf"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Textures/ntxr000_-_Copy.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Textures/ntxr000_-_Copy.uexp",
+"sha256": "7efa93eb8ab7ddedf89b3ef531ef60695249b64990309dc1c185be3a0febbd33"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Textures/t_3abd01_body01_n_0.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Textures/t_3abd01_body01_n_0.uasset",
+"sha256": "4ff33587d277bcce5e8cefe01bdd8cbe6427b91693c8782ac95b7368b97d3f7d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Textures/t_3abd01_body01_n_0.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Textures/t_3abd01_body01_n_0.uexp",
+"sha256": "3b40105b3cc203f2e191e206a9c8668e062485f4ae8607c0ab0ba56439b8171e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Materials/MI_MGR.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Materials/MI_MGR.uasset",
+"blob": "793fe56bbdcada64.bsdiff",
+"sha256": "0d92d355c36cc56facdeaef6b08bf4e746ce137ed8b60fac8e370d20bd36bc55",
+"size": 2005
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Materials/MI_MGR.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Materials/MI_MGR.uexp",
+"sha256": "d57b6685f722f67d673017ae8acaa0aec409e2f7e318b071d5d740b785cbe184"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Meshes/SK_WP_1054001_PhoenixVFX.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Meshes/SK_WP_1054001_PhoenixVFX.uasset",
+"blob": "94a2851123ff5241.bsdiff",
+"sha256": "66fe6042ecb7a18e3e31f780453b607e5df5aa24d967cd77a4a21447c120901d",
+"size": 9755
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Meshes/SK_WP_1054001_PhoenixVFX.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Meshes/SK_WP_1054001_PhoenixVFX.uexp",
+"sha256": "4b3b2eba664acb0101cc77d0c2e0e80d6bd0698b7ca4afd6145485032494221e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Meshes/SK_WP_1054001_PhoenixVFX_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Meshes/SK_WP_1054001_PhoenixVFX_Lobby.uasset",
+"blob": "54bf6a68b23f3720.bsdiff",
+"sha256": "c905a9773f0f47a469d2755ce940ba2e8dbe244100af063ed1aecc6a300884c0",
+"size": 9806
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Meshes/SK_WP_1054001_PhoenixVFX_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Meshes/SK_WP_1054001_PhoenixVFX_Lobby.uexp",
+"sha256": "47ca67f467bcf212e1a79a0b308d43a4609024953dc6a668c0e114b43315b673"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Textures/ntxr000__1_.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Textures/ntxr000__1_.uasset",
+"sha256": "b82a0c1545ff4e2ede0f033de4326d6c7645c80d85d0c93995b2b26b13957d64"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Textures/ntxr000__1_.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1054/1054001/Weapons/PhoenixVFX/Textures/ntxr000__1_.uexp",
+"sha256": "cd674e87cf0cfdfe7b390be091a52e643287f1144d59d9a89f159651afa9a62e"
+}
+]
+}
+}
+}

@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "1543",
+"archive": "1543-5194-Mustard Ult Voice Line S1.4 update-1543-1-5-1741108247.zip",
+"archive_sha256": "cea90c4bd0c9b8d3f3d1a6432f065ed95ccc3eb509b99351576f16dac84cd964",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"CustomCaptainAmericaUlt_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"CustomCaptainAmericaUlt_9999999_P.pak"
+]
+},
+"source": "CustomCaptainAmericaUlt_9999999_P",
+"category": "audio",
+"output": "CustomCaptainAmericaUlt_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1022001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1022001.bnk",
+"blob": "052a2891bffa746b.bsdiff",
+"sha256": "25044d2e36e9550edbe6e50c75398c6bab16b8096ff0632f5bac797de4b591fd",
+"size": 3069086
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "6472",
+"archive": "6472-16279-BuckyIGotThis-6472-1-1770247702.zip",
+"archive_sha256": "1d8e3cb8a2ab4ac5c593ec219c71734df7c43b20ec46a3bd21f288008f59bbf0",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"BuckyIGotThisV2_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"BuckyIGotThisV2_9999999_P.pak"
+]
+},
+"source": "BuckyIGotThisV2_9999999_P",
+"category": "audio",
+"output": "BuckyIGotThisV2_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1041001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1041001.bnk",
+"blob": "3568450a4e6e06ae.bsdiff",
+"sha256": "8fcea23ff958d1a983b42a2a7af10329c8ff3ca731f5c40a90d4d4fc90a3bca0",
+"size": 9638616
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1041001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1041001.bnk",
+"blob": "1fc5f8ce4446bf93.bsdiff",
+"sha256": "95c269391dded0aa47480c8bb69dc5454e5ebee17dc1980bf7f3f02446f49443",
+"size": 2349876
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

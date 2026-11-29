@@ -1,0 +1,46 @@
+{
+"format": 2,
+"mod": "4507",
+"archive": "4507-11127-Main File-4507-1-0-1759841705.zip",
+"archive_sha256": "30b778abe40c65cd7c529f77b3194fbb19e207653dc5f9191f8bfa8f6a7c2714",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Jeff_Mag_Ult_Fixed_9999999_P.pak",
+"Jeff_Mag_Ult_Fixed_9999999_P.ucas",
+"Jeff_Mag_Ult_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Jeff Mag Ult_9999999_P.utoc",
+"Jeff Mag Ult_9999999_P.ucas",
+"Jeff Mag Ult_9999999_P.pak"
+]
+},
+"source": "Jeff Mag Ult_9999999_P",
+"category": "mesh",
+"output": "Jeff_Mag_Ult_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1037/1037001/Weapons/SkyfallMeteorites/Meshes/SK_WP_1037001_SkyfallMeteorites.uasset",
+"op": "patch",
+"from": "Marvel/Characters/1037/1037001/Weapons/SkyfallMeteorites/Meshes/SK_WP_1037001_SkyfallMeteorites.uasset",
+"blob": "3243c8f3cdcbe796.bsdiff",
+"sha256": "41e45277b39f3f6cf73c6f1fbabc4659886698d21d815548b8562fee17824026",
+"size": 7083
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1037/1037001/Weapons/SkyfallMeteorites/Meshes/SK_WP_1037001_SkyfallMeteorites.uexp",
+"op": "same",
+"from": "Marvel/Characters/1037/1037001/Weapons/SkyfallMeteorites/Meshes/SK_WP_1037001_SkyfallMeteorites.uexp",
+"sha256": "f6e0e6576084ce3e45945d3286a807ebdd7da89017fcf9dbde49e1b562497519"
+}
+]
+}
+}
+}

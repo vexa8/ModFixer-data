@@ -1,0 +1,69 @@
+{
+"format": 2,
+"mod": "51",
+"archive": "51-3474-spidey no mask compatibility-51-1-0-0-6-1739362440.zip",
+"archive_sha256": "aca918070e01d4e77fe536578f216be828537904be8194ab4269b6ae526af103",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"zSpidermanNoMaskCompatibility_Fixed_9999999_P.pak",
+"zSpidermanNoMaskCompatibility_Fixed_9999999_P.ucas",
+"zSpidermanNoMaskCompatibility_Fixed_9999999_P.utoc",
+"zSpidermanNoMaskCompatibility_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"zSpidermanNoMaskCompatibility_9999999_P.pak"
+]
+},
+"source": "zSpidermanNoMaskCompatibility_9999999_P",
+"category": "mesh",
+"output": "zSpidermanNoMaskCompatibility_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uasset",
+"blob": "52dd9c0296a84f0f.bsdiff",
+"sha256": "625131dde0773205114f6c37d3fa677dddbcd133fb9c66a0be34763b7d7f2084",
+"size": 9103
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uexp",
+"blob": "b5d9895c44938ed4.bsdiff",
+"sha256": "ea0ee5d77bfdf7a3d00aeb48fd99f1c9ad19082a297787107339dc49737db977",
+"size": 5026844
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uasset",
+"blob": "e2621d19837c78ed.bsdiff",
+"sha256": "5f5ab9c783fdf0d53c2631a68f25856dbc7ab22548000f6ad0bd87dadd1debf1",
+"size": 24849
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uexp",
+"blob": "2dfbe7001abbedac.bsdiff",
+"sha256": "7c42a8352c684a4abdb14b581fada0ee3b5e35c2a1d1ccffb99e12b0eec092bc",
+"size": 7176006
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "8d7e62445e6a94d9773943d5ae7fb9b18f7a6bc71ed26b3627659ac039e9c1c8"
+}
+]
+}
+}
+}

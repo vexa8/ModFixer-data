@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "2453",
+"archive": "2453-9508-Duke Nukem Voice Pack (Alternate ULT Music)-2453-8-7-2025-1754619622.zip",
+"archive_sha256": "8d91bd35c168431ec8f3b0113867e6d1a64da7285b1f68132997ae036d3b006b",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Duke_Nukem_as_Punisher_s_Voice__ALTERNATE_ULT_MUSIC__Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Duke Nukem as Punisher's Voice (ALTERNATE ULT MUSIC)_9999999_P.pak"
+]
+},
+"source": "Duke Nukem as Punisher's Voice (ALTERNATE ULT MUSIC)_9999999_P",
+"category": "audio",
+"output": "Duke_Nukem_as_Punisher_s_Voice__ALTERNATE_ULT_MUSIC__Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1014001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1014001.bnk",
+"blob": "5ea39d39f289cae0.bsdiff",
+"sha256": "94d35fbcd9fe165c1d5400e6ea69482c1aa12f54c199073652a1824ecc95d23e",
+"size": 274122
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1014001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1014001.bnk",
+"blob": "c8f297344f29ebaf.bsdiff",
+"sha256": "8b1104376ee0c57e4abb9114be43d0f76db2e024821e9dde414fdeb2c6865098",
+"size": 134215600
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

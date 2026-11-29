@@ -1,0 +1,48 @@
+{
+"format": 2,
+"mod": "2710",
+"archive": "2710-8968-YuriSymbioteVoice-2710-2-6-1752863947.7z",
+"archive_sha256": "d75e93c86cd037b77314f8fea6fcd8ef2ebedee118dde0ea332f375fc5acf7c3",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"zSymbioteDialogue_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"zSymbioteDialogue_9999999_P.pak"
+]
+},
+"source": "zSymbioteDialogue_9999999_P",
+"category": "audio",
+"output": "zSymbioteDialogue_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "b5d9cbf63255fbb73b6e7028c564720e8c87296fd235db84165d70c76c7e5ed1"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1036001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1036001.bnk",
+"blob": "e9ae28167fac74ec.bsdiff",
+"sha256": "fd6cefbfafca46181db2866f8d131dda59390f9e9e7ebeed5034f133b0215a60",
+"size": 31310479
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

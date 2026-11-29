@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "8426",
+"archive": "8426-21502-SMASHAndGRAB9999999P-8426-1-1777833883.zip",
+"archive_sha256": "bd263a3612ea23d4354cead2309efd550ee87fa6fa2960b571dd267251118c71",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"SMASH__And_GRAB__Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"SMASH! And GRAB!_9999999_P.pak"
+]
+},
+"source": "SMASH! And GRAB!_9999999_P",
+"category": "audio",
+"output": "SMASH__And_GRAB__Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"blob": "2ebe3bbd92d05a64.bsdiff",
+"sha256": "18e65bc87247079d857dd2bbb0693b15c5a6df3ed648f2afbca595e23aace869",
+"size": 77828706
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

@@ -1,0 +1,52 @@
+{
+"format": 2,
+"mod": "13260",
+"archive": "13260-36033-Female Voice for Iron Fist 13260 1 2026-09-25T07-28Z oET5q78n7.zip",
+"archive_sha256": "1c97bee1023120fd9b6056c1a7ccc7196728b4848d65b3dd0d0c6f3d07e180a6",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"femalevoice_IronFist_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"femalevoice_IronFist_9999999_P.pak"
+]
+},
+"source": "femalevoice_IronFist_9999999_P",
+"category": "audio",
+"output": "femalevoice_IronFist_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "build-log.txt",
+"op": "same",
+"from": "build-log.txt",
+"sha256": "9fcae21f1d817164e0a6c897cc4b953b5dba350e052d3b9e7b41b0e5799c9a86"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1052001.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1052001.bnk",
+"sha256": "ed718afe671c20791b46307536213455ad8d5fac8170a92a1a278ca58b37909f"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1052001.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1052001.bnk",
+"sha256": "d737ceb386f5491fb42fea937ec1b41e190fdff0c6fe8125b4d698384673af38"
+},
+{
+"file": "silent-bank-legend.csv",
+"op": "same",
+"from": "silent-bank-legend.csv",
+"sha256": "c04a66eac6a1a271811f353447ad6f4b66dc9b9a3329bcd1852ae50f56dab337"
+}
+]
+}
+}
+}

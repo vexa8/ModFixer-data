@@ -1,0 +1,48 @@
+{
+"format": 2,
+"mod": "3746",
+"archive": "3746-9121-tacobellheadshot.7z-3746-1-0-1753205498.7z",
+"archive_sha256": "aa0590024200a1462d00a7b80d6ab7c1c64a07b4a8e1aaf3ab82fa1f1ffdd8de",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"tacobellheadshot_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"tacobellheadshot_9999999_P.pak"
+]
+},
+"source": "tacobellheadshot_9999999_P",
+"category": "audio",
+"output": "tacobellheadshot_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"blob": "2ebe3bbd92d05a64.bsdiff",
+"sha256": "0a0020cf5e3f8596aef34bfa6b60c05201a8f85d0dae4749b6710c8eb396707b",
+"size": 12470780
+},
+{
+"file": "Marvel/patched_files",
+"op": "same",
+"from": "Marvel/patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

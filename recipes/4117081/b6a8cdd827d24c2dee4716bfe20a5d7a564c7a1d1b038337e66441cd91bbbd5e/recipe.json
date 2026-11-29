@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "1225",
+"archive": "1225-4842-ZNamorSymphony_99999999_P.zip-1225-1-5-1740713747.zip",
+"archive_sha256": "b6a8cdd827d24c2dee4716bfe20a5d7a564c7a1d1b038337e66441cd91bbbd5e",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"ZNamorSymphony_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"ZNamorSymphony_99999999_P.pak"
+]
+},
+"source": "ZNamorSymphony_99999999_P",
+"category": "audio",
+"output": "ZNamorSymphony_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/bnk_sfx_1045001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/bnk_sfx_1045001.bnk",
+"blob": "e4b5f9c59b776e0e.bsdiff",
+"sha256": "8b4d374bee9f43e25777843fecf33140479d04076399ccede5a8b3cba7f41fe3",
+"size": 9921582
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

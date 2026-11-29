@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "2088",
+"archive": "2088-4913-Dr. Strange Jojo Ult-2088-1-5-1740776311.zip",
+"archive_sha256": "90c9f8040ec49cd0333befe24963a83adcfd8c41c3bfb298bc9601c0f20fa075",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Strange_Jojo_Ult_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Strange Jojo Ult\\Strange Jojo Ult_9999999_P.pak"
+]
+},
+"source": "Strange Jojo Ult_9999999_P",
+"category": "audio",
+"output": "Strange_Jojo_Ult_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1018001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1018001.bnk",
+"blob": "401ec1ecb469fa07.bsdiff",
+"sha256": "3037ec282685715bbff2f0377aba20c4b0209bdb5c31e95dddffee2383f67e00",
+"size": 3143275
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

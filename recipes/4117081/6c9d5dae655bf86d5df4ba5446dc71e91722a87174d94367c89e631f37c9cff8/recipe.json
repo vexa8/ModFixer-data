@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "7695",
+"archive": "7695-20516-Postal Dude Punisher Voicepack v1.1-7695-1-1-1776486348.zip",
+"archive_sha256": "6c9d5dae655bf86d5df4ba5446dc71e91722a87174d94367c89e631f37c9cff8",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"Punisher_PostalDudeVoicepack_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Punisher_PostalDudeVoicepack_9999999_P.pak"
+]
+},
+"source": "Punisher_PostalDudeVoicepack_9999999_P",
+"category": "audio",
+"output": "Punisher_PostalDudeVoicepack_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1014001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1014001.bnk",
+"blob": "c8f297344f29ebaf.bsdiff",
+"sha256": "2fc2a582655d313f2bc13eb950095825e5027bb71d195698d6f02e25aaaa3ea3",
+"size": 88952640
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

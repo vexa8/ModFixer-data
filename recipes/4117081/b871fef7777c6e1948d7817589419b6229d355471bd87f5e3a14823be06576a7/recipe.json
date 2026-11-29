@@ -1,0 +1,86 @@
+{
+"format": 2,
+"mod": "5887",
+"archive": "5887-15033-Nut Rocker (Alt Hair) - No Tail_No Fishnet-5887-1-00-1768638562.zip",
+"archive_sha256": "b871fef7777c6e1948d7817589419b6229d355471bd87f5e3a14823be06576a7",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"SG_NutRocker_BH_TinselHair_noFishnetNoTail_Fixed_9999999_P.pak",
+"SG_NutRocker_BH_TinselHair_noFishnetNoTail_Fixed_9999999_P.ucas",
+"SG_NutRocker_BH_TinselHair_noFishnetNoTail_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Nut Rocker Alt Hair - No Fishnet No Tail\\SG_NutRocker_BH_TinselHair_noFishnetNoTail_9999999_P.utoc",
+"Nut Rocker Alt Hair - No Fishnet No Tail\\SG_NutRocker_BH_TinselHair_noFishnetNoTail_9999999_P.ucas",
+"Nut Rocker Alt Hair - No Fishnet No Tail\\SG_NutRocker_BH_TinselHair_noFishnetNoTail_9999999_P.pak"
+]
+},
+"source": "SG_NutRocker_BH_TinselHair_noFishnetNoTail_9999999_P",
+"category": "mesh+texture+anim",
+"output": "SG_NutRocker_BH_TinselHair_noFishnetNoTail_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1032/1032300/Meshes/SK_1032_1032300.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1032/1032300/Meshes/SK_1032_1032300.uasset",
+"blob": "f2bb63de43170655.bsdiff",
+"sha256": "6fa4a004166c637b57c772b5382c9befc46834995c6df60602369d013becdfc6",
+"size": 21120
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1032/1032300/Meshes/SK_1032_1032300.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1032/1032300/Meshes/SK_1032_1032300.uexp",
+"sha256": "6e244125745f6c281958eff6364d109a703278541254aa31f4d53028cd90cd5a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1032/1032300/Meshes/SK_1032_1032300_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1032/1032300/Meshes/SK_1032_1032300_Lobby.uasset",
+"blob": "d065a534a87888ad.bsdiff",
+"sha256": "b50445af10b20e22896529a4b545bcff65075d57a6c7de7668af40b6499b83b5",
+"size": 31020
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1032/1032300/Meshes/SK_1032_1032300_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1032/1032300/Meshes/SK_1032_1032300_Lobby.uexp",
+"sha256": "b2376b4dde9751d678863c483c8d7a70aefa5e1aa90cfd4c1d4e3ad4a88967b1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1032/1032300/Post_1032300_Lobby_Physics_Custom.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1032/1032300/Post_1032300_Lobby_Physics_Custom.uasset",
+"blob": "4491909a7d2a2527.bsdiff",
+"sha256": "feb6914d193ecaa38e1782152eb9907ec289f2627fa83b039eb30523c088f24d",
+"size": 11868
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1032/1032300/Post_1032300_Lobby_Physics_Custom.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1032/1032300/Post_1032300_Lobby_Physics_Custom.uexp",
+"sha256": "c8517f466a5a0f26bfa99f3dfd04cd609e81d978af3b460038918fb104e189b6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1032/1032304/Textures/T_1032304_Hair_01_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1032/1032304/Textures/T_1032304_Hair_01_D.uasset",
+"sha256": "c91cd4245bb69cc417e7d02d69acca977d9cb6f9910a6d96686aebc183045da6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1032/1032304/Textures/T_1032304_Hair_01_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1032/1032304/Textures/T_1032304_Hair_01_D.uexp",
+"sha256": "c77baf4531c77f941d87419eae7c12972b37730a2bd56eb5d45d94d0ea13d6f9"
+}
+]
+}
+}
+}

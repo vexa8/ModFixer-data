@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4242",
+"archive": "4242-10356-GersonThorUlt-4242-1-0-1757241422.rar",
+"archive_sha256": "df633e8be1bf2bf00b48bc784220885583e7b3985d6e0b511434f1a374c1d054",
+"game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+"outputs": [
+"GersonDeltaruneThorUlt_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"GersonDeltaruneThorUlt_9999999_P.pak"
+]
+},
+"source": "GersonDeltaruneThorUlt_9999999_P",
+"category": "audio",
+"output": "GersonDeltaruneThorUlt_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1039001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1039001.bnk",
+"blob": "84c1e8aa62d5767a.bsdiff",
+"sha256": "0602bf77cad8db6469080945cd7ecaa4e723345a7087ee30a8dedd4a0987b9cf",
+"size": 1489812
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}
