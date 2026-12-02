@@ -1,11 +1,11 @@
 {
- "latest": "1.0.6",
- "min_required": "1.0.6",
+ "latest": "1.0.7",
+ "min_required": "1.0.7",
  "download_url": "https://github.com/vexa8/ModFixer/releases/latest",
- "notes_ar": "النسخة 1.0.6 (إلزامية): إصلاح رسالة 'no game files' في الأجهزة اللي ما فيها 7-Zip، المودات المقسّمة (.pak/.utoc/.ucas)، رسائل أوضح، وبرنامج تثبيت جديد ModFixer_Setup.exe.",
- "notes_en": "v1.0.6 (required): fixes new mods failing with 'no game files' on PCs without 7-Zip; mods in parts (.pak/.utoc/.ucas); clear messages; new one-file installer ModFixer_Setup.exe.",
- "zip_url": "https://github.com/vexa8/ModFixer/releases/download/v1.0.6/ModFixer.zip",
- "zip_sha256": "4adb238d06d5f31fcc743f5609546d3aff298e53191f4448f344903610e11375",
- "setup_url": "https://github.com/vexa8/ModFixer/releases/download/v1.0.6/ModFixer_Setup.exe",
- "setup_sha256": "be261a2992073862b321430a5bf36c98832fa74d19b20bade7a82218baab44c6"
+ "notes_ar": "النسخة 1.0.7 (إلزامية): إصلاح المودات الجديدة في الأجهزة اللي ما فيها .NET 8، المودات المعروفة تتصلّح بثواني حتى لو سحبت ملف الـ pak بس، فحص بعد كل تصليح (~mods والـ bypass والمودات المتعارضة) مع زر افتح مجلد ~mods، وتقرير مجهول بعد التصليح تقدر توقفه.",
+ "notes_en": "v1.0.7 (required): fixes new mods failing on PCs without .NET 8; known mods fixed in seconds even from a bare .pak; health check after each fix (~mods, bypass, conflicting mods) with an Open ~mods folder button; anonymous fixed reports you can switch off.",
+ "zip_url": "https://github.com/vexa8/ModFixer/releases/download/v1.0.7/ModFixer.zip",
+ "zip_sha256": "de2fd12cc57a6504e1800427c887a5a75ae6876dcb8566b8981621673e2f9266",
+ "setup_url": "https://github.com/vexa8/ModFixer/releases/download/v1.0.7/ModFixer_Setup.exe",
+ "setup_sha256": "05d2569cb77a76cb693447afeb0385610fd2ce82f50ac9ed7ad976c00a6f1753"
 }
