@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "5773",
+"archive": "5773-14445-Main File-5773-1-0-1767535149.zip",
+"archive_sha256": "7fa91afbb8016b658f1c10fee62d4eca758996c581286e45c04dff5d5d158b80",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"zEmmaFrostCantDoItNoMo_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"zEmmaFrostCantDoItNoMo_9999999_P.pak"
+]
+},
+"source": "zEmmaFrostCantDoItNoMo_9999999_P",
+"category": "audio",
+"output": "zEmmaFrostCantDoItNoMo_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1053001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1053001.bnk",
+"blob": "766fade57ed49bd7.bsdiff",
+"sha256": "715f31a925982c56581896942d60fe1f84ec26cc44a4e8dfc70de7bd2ef73e21",
+"size": 3285494
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

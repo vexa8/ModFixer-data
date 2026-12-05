@@ -1,0 +1,61 @@
+{
+ "format": 2,
+ "mod": "4442",
+ "archive": "4442-10968-Light Green Recolor-4442-1-1759014469.rar",
+ "archive_sha256": "70ce452fc20d07819005c5b42b1be503690c9dd1a7a1ec0a7e9913939af876cf",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "GreenRecolor_Fixed_9999999_P.pak",
+  "GreenRecolor_Fixed_9999999_P.ucas",
+  "GreenRecolor_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Lush Luminance- Light Green\\GreenRecolor_9999999_P.utoc",
+     "Lush Luminance- Light Green\\GreenRecolor_9999999_P.ucas",
+     "Lush Luminance- Light Green\\GreenRecolor_9999999_P.pak"
+    ]
+   },
+   "source": "GreenRecolor_9999999_P",
+   "category": "texture",
+   "output": "GreenRecolor_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Equip_01_ColorID.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Equip_01_ColorID.uasset",
+     "sha256": "1b88bebe35a914eafabe91d1dbb4417d8f104f7454afcc931a3f44de78da3650"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Equip_01_ColorID.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Equip_01_ColorID.uexp",
+     "sha256": "c6dc161693ae0ed8ce205b5ce5dd23493005f6607d185a4af6b971f1822b4551"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Equip_01_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Equip_01_D.uasset",
+     "sha256": "8733c2cd952a58a046d68de05fc93cf603ddafd0a03ad4d9251e87abf5823ba9"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Equip_01_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050506/Texture/T_1050506_Equip_01_D.uexp",
+     "sha256": "7444be542241be04f02f99a1a2807ca3635f5a8e667325754ada2ebc5fbb6507"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "1168",
+"archive": "1168-3737-REMEMBER over Iron Fist Ultimate (Long Version)-1168-1-1-1739660371.zip",
+"archive_sha256": "2d5efea016d1cd4b18c983c9fa24eabc04df949827e53bf195edc5a696916daf",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"zREMEMBERLONG_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"zREMEMBERLONG_9999999_P.pak"
+]
+},
+"source": "zREMEMBERLONG_9999999_P",
+"category": "audio",
+"output": "zREMEMBERLONG_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1052001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1052001.bnk",
+"blob": "11921b745eec95b6.bsdiff",
+"sha256": "27dd116b9f0a6d221340413a1b1bed12743c143cc4233d29bbb2456ff8b94d3b",
+"size": 11508987
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

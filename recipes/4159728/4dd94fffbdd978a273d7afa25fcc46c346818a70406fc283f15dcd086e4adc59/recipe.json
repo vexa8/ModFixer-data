@@ -1,0 +1,51 @@
+{
+ "format": 2,
+ "mod": "3731",
+ "archive": "3731-9068-Physics-3731-1-0-1753075968.zip",
+ "archive_sha256": "4dd94fffbdd978a273d7afa25fcc46c346818a70406fc283f15dcd086e4adc59",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "JiggleJean_Fixed_9999999_P.pak",
+  "JiggleJean_Fixed_9999999_P.ucas",
+  "JiggleJean_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "JiggleJean_9999999_P.utoc",
+     "JiggleJean_9999999_P.ucas",
+     "JiggleJean_9999999_P.pak"
+    ]
+   },
+   "source": "JiggleJean_9999999_P",
+   "category": "anim",
+   "output": "JiggleJean_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1054/1054001/Post_1054001_Physics.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1054/1054001/Post_1054001_Physics.uasset",
+     "blob": "7ca14b767db5cc65.bsdiff",
+     "sha256": "2411c8033d8b0a6b8fca2c0bc3403e3d3821331b9e552e5b415f0215e545b7fa",
+     "size": 11716
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1054/1054001/Post_1054001_Physics.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1054/1054001/Post_1054001_Physics.uexp",
+     "sha256": "b1e605406157d8f354071cca39348849c9e735b9ffe6781496f31bf72b7ee4fe"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

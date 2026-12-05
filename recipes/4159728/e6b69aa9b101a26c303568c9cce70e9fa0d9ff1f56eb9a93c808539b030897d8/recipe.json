@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "7986",
+"archive": "7986-20629-InvisFirstStepsUlt 9999999 P-7986-1-1776625233.rar",
+"archive_sha256": "e6b69aa9b101a26c303568c9cce70e9fa0d9ff1f56eb9a93c808539b030897d8",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"InvisFirstStepsUlt_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"InvisFirstStepsUlt_9999999_P.pak"
+]
+},
+"source": "InvisFirstStepsUlt_9999999_P",
+"category": "audio",
+"output": "InvisFirstStepsUlt_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/wwiseaudio/English(US)/bnk_vo_1050001.bnk",
+"op": "patch",
+"from": "Marvel/Content/wwiseaudio/English(US)/bnk_vo_1050001.bnk",
+"blob": "ce4889a4b526959d.bsdiff",
+"sha256": "aa12107a774d56e9fe8be638abe1a2385d909451c4f26bac9322100c7156533d",
+"size": 4239278
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

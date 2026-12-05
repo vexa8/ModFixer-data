@@ -1,0 +1,169 @@
+{
+ "format": 2,
+ "mod": "3122",
+ "archive": "3122-7505-Black Panther Silver Necklace-3122-1-0-1747520202.rar",
+ "archive_sha256": "9b380d02761d7f59f4f2b326767925e34d3c5d09bf50ad15bdc13461d7c9073e",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "BlackSilverNecklacePanther_Fixed_9999999_P.pak",
+  "BlackSilverNecklacePanther_Fixed_9999999_P.ucas",
+  "BlackSilverNecklacePanther_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "BlackSilverNecklacePanther_999999_P.utoc",
+     "BlackSilverNecklacePanther_999999_P.ucas",
+     "BlackSilverNecklacePanther_999999_P.pak"
+    ]
+   },
+   "source": "BlackSilverNecklacePanther_999999_P",
+   "category": "texture",
+   "output": "BlackSilverNecklacePanther_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_D.uasset",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_D.uasset",
+     "blob": "062270035739b883.bsdiff",
+     "sha256": "6409e8e1f52ba7bc15856febc31bde6efae509cb9935c740647c48ec05893ef1",
+     "size": 1283
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_D.ubulk",
+     "op": "same",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_D.ubulk",
+     "sha256": "55c81117799c202a1665517f8f8c31d06f60c5b09fd0b097540e9809eddc54e5"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_D.uexp",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_D.uexp",
+     "blob": "ad73b139a06d232a.bsdiff",
+     "sha256": "5634571c886fe0cd716f92248b47b698fd2e1474398586f74e14862906eea1b2",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_S.uasset",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_S.uasset",
+     "blob": "7b1d80b029ade464.bsdiff",
+     "sha256": "866689e9c21f8eb870c2685855975fd376101fb7ad977242d89ebd645b6ea954",
+     "size": 1239
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_S.ubulk",
+     "op": "same",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_S.ubulk",
+     "sha256": "c0c556cf2e2c52056167c6fb8ef89183dc51efcb8008108581e445b069b57dbc"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_S.uexp",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Body_01_S.uexp",
+     "blob": "646fbd9bd84aeb96.bsdiff",
+     "sha256": "28be0bf61eb375684d0323586185a250697753c2da036b4b14eb68c3fbd2c506",
+     "size": 3045
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_D.uasset",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_D.uasset",
+     "blob": "a778564a80bdab10.bsdiff",
+     "sha256": "d5b71167c4bd3739bb36743399fb267e3ab6ae115c31702967ea62432b0eb75f",
+     "size": 1277
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_D.ubulk",
+     "op": "same",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_D.ubulk",
+     "sha256": "ce09313f19e48afc5e4ae6534cbf76b201e393838d7a2589f32a9a9d0a2bc09b"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_D.uexp",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_D.uexp",
+     "blob": "5c549dfe53e2e44d.bsdiff",
+     "sha256": "17cbfe01f47374e8ce38d6117275223679f93f2cd851a43a98f0941f0a8f7f30",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_S.uasset",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_S.uasset",
+     "blob": "3e9417655e905f93.bsdiff",
+     "sha256": "b8c5e6fabbd4f8047502a87823d401215c5aefcd492adfdac148117a36e40248",
+     "size": 1233
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_S.ubulk",
+     "op": "same",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_S.ubulk",
+     "sha256": "1fcb5b7d2d2e6b83e6c947a2a77adfc4403ff925d07cc219d67324d2b088beee"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_S.uexp",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Equip_S.uexp",
+     "blob": "a46f151351b1ca64.bsdiff",
+     "sha256": "9c5632d060abe0dd6a26cbfd1ae2cd2b53b5b623e57cd1eefd78dc9ca2861e57",
+     "size": 3048
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_D.uasset",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_D.uasset",
+     "blob": "c8de5b3ef783a49a.bsdiff",
+     "sha256": "fd18e423ae6eec3aac621b938ff78d3898275d083678bb1209986d47fdcf1bcd",
+     "size": 1274
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_D.ubulk",
+     "op": "same",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_D.ubulk",
+     "sha256": "f56812b75b2cd30cd7c4c9511c683082e8de99f82fb613d5394eda7d5bd92293"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_D.uexp",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_D.uexp",
+     "blob": "1114a1cc964d38eb.bsdiff",
+     "sha256": "c59f1673d7254d6d6a88e82c0084f7328b015216b42c7f660645a26b9901eec9",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_S.uasset",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_S.uasset",
+     "blob": "6157dd0ec2165595.bsdiff",
+     "sha256": "64904f288255a1d384af4deafec7ac07c9effbe9db25f86e507eb74c4f7da870",
+     "size": 1230
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_S.ubulk",
+     "op": "same",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_S.ubulk",
+     "sha256": "54effac4b4e245c4147fed331c6bf15af948703a33b8b8170e30f9dd8ab77c53"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_S.uexp",
+     "op": "patch",
+     "from": "BlackPantherSilver/Content/Marvel/Characters/1026/1026001/Textures/T_1026001_Head_S.uexp",
+     "blob": "7313b2f9f2b313b3.bsdiff",
+     "sha256": "88bf300d818b7fb481c45611db5ca175d5a874930c240dde0962017fcf811911",
+     "size": 3045
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

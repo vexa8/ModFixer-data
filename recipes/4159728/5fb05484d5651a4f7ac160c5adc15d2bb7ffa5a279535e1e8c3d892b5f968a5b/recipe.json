@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "6265",
+"archive": "6265-15793-Dispatch Sonar - Hulk - Audio Mod-6265-1-0-1769538143.zip",
+"archive_sha256": "5fb05484d5651a4f7ac160c5adc15d2bb7ffa5a279535e1e8c3d892b5f968a5b",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"A_SonarAudio_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"A_SonarAudio_9999999_P.pak"
+]
+},
+"source": "A_SonarAudio_9999999_P",
+"category": "audio",
+"output": "A_SonarAudio_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1011001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1011001.bnk",
+"blob": "bcb07a3b983483fe.bsdiff",
+"sha256": "8782ec43224efe0f69a5e9c3a1366148148c062eb203bb9f43cdebac4993a29e",
+"size": 85858163
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

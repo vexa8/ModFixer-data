@@ -1,0 +1,115 @@
+{
+ "format": 2,
+ "mod": "6532",
+ "archive": "6532-16443-Pigtails - Luna Snow Cool Summer-6532-1-0-1770503816.zip",
+ "archive_sha256": "445ec1decea0f254620a3593ee3f345054fdd1e67a7863aa45caaec933d5b4bf",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "Luna_SummerPigtail_Fixed_9999999_P.pak",
+  "Luna_SummerPigtail_Fixed_9999999_P.ucas",
+  "Luna_SummerPigtail_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Luna_SummerPigtail_9999999_P.utoc",
+     "Luna_SummerPigtail_9999999_P.ucas",
+     "Luna_SummerPigtail_9999999_P.pak"
+    ]
+   },
+   "source": "Luna_SummerPigtail_9999999_P",
+   "category": "mesh+anim",
+   "output": "Luna_SummerPigtail_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Meshes/SK_1031_1031303.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Meshes/SK_1031_1031303.uasset",
+     "blob": "fda970e3690e5576.bsdiff",
+     "sha256": "18ae41dd05e4fa141c4074ae7bd6d591c7119753f4b08a93095011951ca39b90",
+     "size": 16191
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Meshes/SK_1031_1031303.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Meshes/SK_1031_1031303.uexp",
+     "sha256": "46d5688601c677e6c5fcc54d11ec4df64bd429e9add3f5a0a7f05b0a5409c35b"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Meshes/SK_1031_1031303_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Meshes/SK_1031_1031303_Lobby.uasset",
+     "blob": "eef37f27d0f4d834.bsdiff",
+     "sha256": "ade3ab03c340b9fb30dec38fe6e0effc2e4aeb6535131cc6ac7ebc0ef6a93b86",
+     "size": 28276
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Meshes/SK_1031_1031303_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Meshes/SK_1031_1031303_Lobby.uexp",
+     "blob": "580db3c02e9688c1.bsdiff",
+     "sha256": "ea575baf2cb939055d83a7767bbd94a037c6074040a8714ee79dfe01808e1eca",
+     "size": 7242910
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/AnimBP.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/AnimBP.uasset",
+     "sha256": "a310466f09f2a026652ea4f81c1adc055ade1fc721f6c75aab4ca4f397895224"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/AnimBP.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/AnimBP.uexp",
+     "sha256": "1e5213325f9e3b6f93e731ad27e971ed68f81f53e2b07f7b4965b82f48828765"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/AnimBP_Lobby.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/AnimBP_Lobby.uasset",
+     "sha256": "40a4c633adf7ec7629d537de84e73288c6f451300c700a547631603af616c4b1"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/AnimBP_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/AnimBP_Lobby.uexp",
+     "sha256": "df46e099bf607800eb3a2a3f5c4255ae636c597e1da4e6acd0c4112711b5282b"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/SK_1031_1031303_Lobby_Skeleton_Pigtails.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/SK_1031_1031303_Lobby_Skeleton_Pigtails.uasset",
+     "sha256": "29c188bdcf3e4dccb05ebe240503dc246d61802b677afe6b1f86efbda416468b"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/SK_1031_1031303_Lobby_Skeleton_Pigtails.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/SK_1031_1031303_Lobby_Skeleton_Pigtails.uexp",
+     "sha256": "952c1a574994ae77e46c432974577f1f467f631c7c485362b82fc33d3d101fc5"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/SK_1031_1031303_Skeleton_Pigtails.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/SK_1031_1031303_Skeleton_Pigtails.uasset",
+     "sha256": "552ee5a400dd306853eea33746dd234d5ae95ce21dd0373a8d4b781e13d5f988"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/SK_1031_1031303_Skeleton_Pigtails.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031303/Skeleton_Pigtail/SK_1031_1031303_Skeleton_Pigtails.uexp",
+     "sha256": "eb93b0c34cc42f2c21e66795106a1949573be2b6db617ecd1723940ca4908fd8"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

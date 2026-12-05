@@ -1,0 +1,149 @@
+{
+ "format": 2,
+ "mod": "5320",
+ "archive": "5320-13510-Male Mantis - G.O.T.G.-5320-1-0-0-1766001297.zip",
+ "archive_sha256": "76db490398aa3740d6c2ac2a87c96a953e66c78d74b347754778a0a1badf41b9",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "MaleMantis_Movie-Windows_Fixed_9999999_P.pak",
+  "MaleMantis_Movie-Windows_Fixed_9999999_P.ucas",
+  "MaleMantis_Movie-Windows_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "MaleMantis_Movie\\MaleMantis_Movie-Windows_9999999_P.utoc",
+     "MaleMantis_Movie\\MaleMantis_Movie-Windows_9999999_P.ucas",
+     "MaleMantis_Movie\\MaleMantis_Movie-Windows_9999999_P.pak"
+    ]
+   },
+   "source": "MaleMantis_Movie-Windows_9999999_P",
+   "category": "material+mesh+texture",
+   "output": "MaleMantis_Movie-Windows_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Body.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Body.uasset",
+     "blob": "55cd3dfdc6876586.bsdiff",
+     "sha256": "060d59092ba803c18b709d5a8ed0946c520151c0e8c6f9453db1b96e3ce4f79f",
+     "size": 1796
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Body.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Body.uexp",
+     "sha256": "3646706ed2c671f1b927eb1e9c5c56a9c29cb25a82dcfab8d853e4342486bd44"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Head.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Head.uasset",
+     "blob": "cda44bd1036088e5.bsdiff",
+     "sha256": "5fdf6dd762d5ef2c22075dc5c65df4459387734e6c8da9d4dadbb6ac8a452c47",
+     "size": 1783
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Head.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Head.uexp",
+     "sha256": "43e80b411be3ace943656558ef9f7963fe416b8bcbc636ea15daf5415701985f"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/Body_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/Body_Lobby.uasset",
+     "blob": "6e75b76b3a012292.bsdiff",
+     "sha256": "ecde554c5dfacaf71c819763ff7df7ccd6276db32a0c8ab444594d0306a4a85f",
+     "size": 2031
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/Body_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/Body_Lobby.uexp",
+     "sha256": "31902128d05e127ec44eda5b1a8582fd25c908a10d8b89309cb6a01281dca410"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/Head_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/Head_Lobby.uasset",
+     "blob": "73ab13c664488e30.bsdiff",
+     "sha256": "77aa8a287416e1ba9addd6bb2ed5497573ec3751ab5101a8fdee42779b9a90a8",
+     "size": 2056
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/Head_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Materials/Lobby/Head_Lobby.uexp",
+     "sha256": "c2722d96758b953255c5597609393a37fd1193f62b90175fe6231b4e706cfbf1"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Meshes/SK_1020_1020800.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Meshes/SK_1020_1020800.uasset",
+     "blob": "e5c86fc8ef005e81.bsdiff",
+     "sha256": "327402cae4466605581ff5edc84b188188be778e3d57500ffd849697f1769ccb",
+     "size": 14255
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Meshes/SK_1020_1020800.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Meshes/SK_1020_1020800.uexp",
+     "blob": "c5744d60956f8c48.bsdiff",
+     "sha256": "7ac7c7b196b927371032bb92077cef405c3a6e1e3e601c7631b93377a43d5d72",
+     "size": 8719835
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Meshes/SK_1020_1020800_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Meshes/SK_1020_1020800_Lobby.uasset",
+     "blob": "1228fae347912d3b.bsdiff",
+     "sha256": "ff787234af714bc8d41fe79e8758a5034d9ab7e282f931898c8b3a4ebf25e0ab",
+     "size": 24590
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Meshes/SK_1020_1020800_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Meshes/SK_1020_1020800_Lobby.uexp",
+     "blob": "d943cfeaf1daf5fa.bsdiff",
+     "sha256": "111f5e56b13cb0a11365792dbe182a66d4d332dd72deb615f395f49909dcba8f",
+     "size": 8703639
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Textures/MaleMantisBody.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Textures/MaleMantisBody.uasset",
+     "sha256": "f8c66d198dfbf6a9cd23e8f31151e6abe5b71295c4c5de2361ea6d16da36c420"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Textures/MaleMantisBody.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Textures/MaleMantisBody.uexp",
+     "sha256": "90335a4aa179b34f8637fa5af203865513774da84ceff9ee71ae9d581a4eea12"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Textures/MaleMantisHead.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Textures/MaleMantisHead.uasset",
+     "sha256": "b361d0e26b8e4d7fd7baf30ca16ee659a055f6a62dc0eae4c3c5b293dffb10eb"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1020/1020800/Textures/MaleMantisHead.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1020/1020800/Textures/MaleMantisHead.uexp",
+     "sha256": "83e5d510ec707e3bdc28f997c00b74a15861e0f927773be61104a83ab730831d"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

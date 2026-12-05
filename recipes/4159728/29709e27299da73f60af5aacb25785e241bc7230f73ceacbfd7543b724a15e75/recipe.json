@@ -1,0 +1,105 @@
+{
+ "format": 2,
+ "mod": "4768",
+ "archive": "4768-11811-French Venom-4768-1-1762435718.rar",
+ "archive_sha256": "29709e27299da73f60af5aacb25785e241bc7230f73ceacbfd7543b724a15e75",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "FrenchVenom_Fixed_9999999_P.pak",
+  "FrenchVenom_Fixed_9999999_P.ucas",
+  "FrenchVenom_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "FrenchVenom_9999999_P.utoc",
+     "FrenchVenom_9999999_P.ucas",
+     "FrenchVenom_9999999_P.pak"
+    ]
+   },
+   "source": "FrenchVenom_9999999_P",
+   "category": "mesh+texture+material",
+   "output": "FrenchVenom_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1035/1035001/Materials/M_Common_Skin_Inst.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1035/1035001/Materials/M_Common_Skin_Inst.uasset",
+     "blob": "3ae3508033a304bf.bsdiff",
+     "sha256": "5219b9710db29b79b0d7778e544923dffea22e15293844314f3dd892345c1c88",
+     "size": 2003
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1035/1035001/Materials/M_Common_Skin_Inst.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1035/1035001/Materials/M_Common_Skin_Inst.uexp",
+     "sha256": "353421a8fa1ab23da92e5ce760194e1e29cb6c55e973a263203198964f7bf660"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1035/1035001/Meshes/SK_1035_1035001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1035/1035001/Meshes/SK_1035_1035001.uasset",
+     "blob": "56a0fc4c59d3efaa.bsdiff",
+     "sha256": "bc739a446d9a997d8bbaf7ebcf4658e18773ac0f542f2e9dea81f3f72b2a8ef6",
+     "size": 15328
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1035/1035001/Meshes/SK_1035_1035001.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1035/1035001/Meshes/SK_1035_1035001.uexp",
+     "blob": "b7454abf5f4893af.bsdiff",
+     "sha256": "a714f2fed5b9b6e2b0f1c2cb70ab1847456aafa4062b4e5ebc6f95002e588fb5",
+     "size": 7675101
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1035/1035001/Meshes/SK_1035_1035001_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1035/1035001/Meshes/SK_1035_1035001_Lobby.uasset",
+     "blob": "7e247de08e7dae15.bsdiff",
+     "sha256": "596cdce2d3776486c7ff8f4c106642317ad3aa1c0b6022bd3f2c487cc9d84d9b",
+     "size": 10399
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1035/1035001/Meshes/SK_1035_1035001_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1035/1035001/Meshes/SK_1035_1035001_Lobby.uexp",
+     "sha256": "5144411699fa04cfdea7b8a8e6e81c088ede3f79e206914cbc33afb625fdf5b8"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1035/1035001/Textures/ALPHA.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1035/1035001/Textures/ALPHA.uasset",
+     "sha256": "6d63b485b8782121e09b66ebca9dc76bb004b03573782b1dd91c4511ed31a1ae"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1035/1035001/Textures/ALPHA.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1035/1035001/Textures/ALPHA.uexp",
+     "sha256": "4921b4d4fa2046368a316f3fe901c5305c9b100a75df59f0c57ec6d9480da71f"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1035/1035001/Textures/JinxyDiffuse.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1035/1035001/Textures/JinxyDiffuse.uasset",
+     "sha256": "34ccd254c0309b98dad41b29155404ff949062f1c8cc08c9238d607cc8cdd56c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1035/1035001/Textures/JinxyDiffuse.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1035/1035001/Textures/JinxyDiffuse.uexp",
+     "sha256": "ff77f66c33a5563c53c32309eb57c4a4d04919e8912628bfc6f3d7b7b2a8b43e"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

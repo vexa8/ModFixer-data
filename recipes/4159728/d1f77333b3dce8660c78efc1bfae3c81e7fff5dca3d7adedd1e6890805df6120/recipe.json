@@ -1,0 +1,49 @@
+{
+ "format": 2,
+ "mod": "5361",
+ "archive": "5361-13586-Winter Buckaroo MVP Fix-5361-1-0-1766105702.zip",
+ "archive_sha256": "d1f77333b3dce8660c78efc1bfae3c81e7fff5dca3d7adedd1e6890805df6120",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "ChristmasBuckyMVP_Fixed_9999999_P.pak",
+  "ChristmasBuckyMVP_Fixed_9999999_P.ucas",
+  "ChristmasBuckyMVP_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "ChristmasBuckyMVP\\ChristmasBuckyMVP_9999999_P.utoc",
+     "ChristmasBuckyMVP\\ChristmasBuckyMVP_9999999_P.ucas",
+     "ChristmasBuckyMVP\\ChristmasBuckyMVP_9999999_P.pak"
+    ]
+   },
+   "source": "ChristmasBuckyMVP_9999999_P",
+   "category": "texture",
+   "output": "ChristmasBuckyMVP_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1041/T_MVP_1041502.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1041/T_MVP_1041502.uasset",
+     "sha256": "7914b35cc67c7b544fbf389ebed5934d5507af7284cd8e2e78c89626f6e00fad"
+    },
+    {
+     "file": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1041/T_MVP_1041502.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1041/T_MVP_1041502.uexp",
+     "sha256": "f24139a47ab8bbe7fa31702811aca5c60244a2be45f210f2b9975061a997a8e8"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

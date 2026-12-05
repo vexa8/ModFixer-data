@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "5518",
+"archive": "5518-13936-JollyDaredevil-5518-2-0-1766532791.rar",
+"archive_sha256": "3bc338e0bfdb668b1c1e71e46e4e3016ba9826adf60312416583d13a4c1764f1",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"JollyDaredevil_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"JollyDaredevil_9999999_P.pak"
+]
+},
+"source": "JollyDaredevil_9999999_P",
+"category": "audio",
+"output": "JollyDaredevil_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "286c15c1e116affa202f806a11e8ae042f4373e2751bcc076ac72c19ea92edba"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1055001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1055001.bnk",
+"blob": "658d5e9f610f030a.bsdiff",
+"sha256": "68bd0babb1b005fbf5a8f7b487626d45afec6df047c50280de7a1ed1bbff10a1",
+"size": 5010967
+}
+]
+}
+}
+}

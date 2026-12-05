@@ -1,0 +1,51 @@
+{
+ "format": 2,
+ "mod": "9391",
+ "archive": "9391-23946-File A-9391-1-1780775583.zip",
+ "archive_sha256": "d7c2417ec90de396c7d007cb7fe8b1c7be6d0af17b7722c6fec97f8c26579491",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "AnimatedTitlesA_Fixed_9999999_P.pak",
+  "AnimatedTitlesA_Fixed_9999999_P.ucas",
+  "AnimatedTitlesA_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "AnimatedTitlesA_9999999_P.utoc",
+     "AnimatedTitlesA_9999999_P.ucas",
+     "AnimatedTitlesA_9999999_P.pak"
+    ]
+   },
+   "source": "AnimatedTitlesA_9999999_P",
+   "category": "other",
+   "output": "AnimatedTitlesA_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Data/DataAsset/Career/MarvelHeroTitleData.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Data/DataAsset/Career/MarvelHeroTitleData.uasset",
+     "blob": "e92c1862ad43e821.bsdiff",
+     "sha256": "b72876fd83708f0fe7bfde2584930b19fe91a1eaf705285f2e7c25d68c57a583",
+     "size": 1129
+    },
+    {
+     "file": "Marvel/Content/Marvel/Data/DataAsset/Career/MarvelHeroTitleData.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Data/DataAsset/Career/MarvelHeroTitleData.uexp",
+     "sha256": "a809990f8eccbc39b25e684a8c50312d7eb29eb29eb54a1aeb3b39881fd1a993"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

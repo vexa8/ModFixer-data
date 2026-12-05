@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "762",
+"archive": "762-7705-WAIT - Dr Strange ULT-762-3-5-1748099655.rar",
+"archive_sha256": "f470cc792a7b25cec2baea0694a8c128a6290be63f7665493f858a9daf991134",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"DrStrangeWAIT_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DrStrangeWAIT_9999999_P.pak"
+]
+},
+"source": "DrStrangeWAIT_9999999_P",
+"category": "audio",
+"output": "DrStrangeWAIT_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1018001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1018001.bnk",
+"blob": "e162479611721c04.bsdiff",
+"sha256": "1c77973ac3949252dd3a166cefa15c3fc59323625a6a903a148adcb3f90adb51",
+"size": 1945563
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

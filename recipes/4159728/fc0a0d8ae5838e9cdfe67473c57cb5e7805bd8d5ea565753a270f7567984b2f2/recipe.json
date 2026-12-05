@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "3883",
+"archive": "3883-9427-GoToSleepEmmaFrost File-3883-1-0-1754310242.rar",
+"archive_sha256": "fc0a0d8ae5838e9cdfe67473c57cb5e7805bd8d5ea565753a270f7567984b2f2",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"GoToSleepFrost_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"GoToSleepFrost_9999999_P.pak"
+]
+},
+"source": "GoToSleepFrost_9999999_P",
+"category": "audio",
+"output": "GoToSleepFrost_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1053001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1053001.bnk",
+"blob": "766fade57ed49bd7.bsdiff",
+"sha256": "5d4bc8468afcd8be1a85811476dc4c9c88e2a92077de72fab001c87cb4ceb2d5",
+"size": 3390918
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "1042",
+"archive": "1042-1753-Moon Knight Ult Random BS go-1042-1-0-1736370608.zip",
+"archive_sha256": "a65fef61c3519ac5bc31cabb37968c6fd450765b7f1f1008f639c728952ff628",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"NewMoonKnightUltLIne_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"NewMoonKnightUltLIne.pak"
+]
+},
+"source": "NewMoonKnightUltLIne",
+"category": "audio",
+"output": "NewMoonKnightUltLIne_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1030001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1030001.bnk",
+"blob": "4e120c328b70e172.bsdiff",
+"sha256": "ec628d66eaccf66c97d0858bb052d700ed095267eb158b05cfda4aedca3e19da",
+"size": 5712322
+}
+]
+}
+}
+}

@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "115",
+"archive": "115-207-Tetoris x Luna Snow Ultimate-115-1-0-1734722285.zip",
+"archive_sha256": "b8dd39ec0757333b675047576313eacaaee5757447de95c584704a2729733352",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Tetris_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Tetris_P.pak"
+]
+},
+"source": "Tetris_P",
+"category": "audio",
+"output": "Tetris_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1031001.bnk",
+"blob": "fae018127ebdad2e.bsdiff",
+"sha256": "6836d14493349999961421940672f17893158c2dc32f6520bce521168b7717ca",
+"size": 9310847
+}
+]
+}
+}
+}

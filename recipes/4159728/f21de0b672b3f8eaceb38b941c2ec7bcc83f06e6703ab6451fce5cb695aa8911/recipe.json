@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "766",
+"archive": "766-10174-Version 3.3-766-3-3-1756676824.zip",
+"archive_sha256": "f21de0b672b3f8eaceb38b941c2ec7bcc83f06e6703ab6451fce5cb695aa8911",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"vg_Luna-Caramell-English_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"vg_Luna-Caramell-English_9999999_P.pak"
+]
+},
+"source": "vg_Luna-Caramell-English_9999999_P",
+"category": "audio",
+"output": "vg_Luna-Caramell-English_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1031001.bnk",
+"blob": "fae018127ebdad2e.bsdiff",
+"sha256": "947b5374a340948889f6ad328ad02d281280c021c7f716c7cb6619bc4267dab8",
+"size": 15537903
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1031001.bnk",
+"blob": "9c1212798680eafc.bsdiff",
+"sha256": "07b16c5252de15b79e89023570020d7a04677fea8e8f2e574798a18d1eb3bb17",
+"size": 2969930
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

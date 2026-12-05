@@ -1,0 +1,117 @@
+{
+ "format": 2,
+ "mod": "7383",
+ "archive": "7383-18950-Possessed Toji over Daredevil-7383-1-1774247002.rar",
+ "archive_sha256": "3228f3b2192ee6ca303f93ec2dc3208cb51401819bea0fa51db0bc4b797a6d4e",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "DareToji_Fixed_9999999_P.pak",
+  "DareToji_Fixed_9999999_P.ucas",
+  "DareToji_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "DareToji_9999999_P.utoc",
+     "DareToji_9999999_P.ucas",
+     "DareToji_9999999_P.pak"
+    ]
+   },
+   "source": "DareToji_9999999_P",
+   "category": "texture+mesh+material",
+   "output": "DareToji_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyDareToji.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyDareToji.uasset",
+     "blob": "7a05a4f1ba9b1ccd.bsdiff",
+     "sha256": "1f281f7ba326a794fe8291bfea986d497334630b8836313a51573d15d631a9e0",
+     "size": 2196
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyDareToji.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyDareToji.uexp",
+     "sha256": "ca2779cb156df54c4df07d007c41fc221f628ed61a5064e51728b4ed3d1f0107"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyDiffuse.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyDiffuse.uasset",
+     "sha256": "b0b949d170292ad34134b0b5a16e1e109b971e77d9d70a6fece27130e808fc12"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyDiffuse.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyDiffuse.uexp",
+     "sha256": "18208eea8983169fb074bdb9a17e8958846599b0617fcefd983e8203b9b22cca"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyNormals.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyNormals.uasset",
+     "sha256": "9e9fe93df5bf5cb9c556e5238a07a5bc5a3709f72e1fc007867a68cb73ede5ee"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyNormals.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyNormals.uexp",
+     "sha256": "9f3e4e9914c14cb648c92c3eb6288a06f87879502391016ec341f18a9e7810ff"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyORM.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyORM.uasset",
+     "sha256": "f6f17e6fc0fd10305fde930806273d29a87b5558603e6057e79bfa284c38ee2f"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyORM.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/JinxyDareToji/JinxyORM.uexp",
+     "sha256": "4a7b315707584a7332ea87074859ab3501a03723257a34ca052e20b48f617412"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/Meshes/SK_1055_1055001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/Meshes/SK_1055_1055001.uasset",
+     "blob": "d9cdad2962c5dcee.bsdiff",
+     "sha256": "ab9c6ce6c3e3e74703065e02165847a83bf5f9ac48f1bd5c72ab4bee34da0832",
+     "size": 12008
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/Meshes/SK_1055_1055001.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/Meshes/SK_1055_1055001.uexp",
+     "sha256": "76db9552eeb790e28724df7456ebf60c6e4c8905ae1e6ea1f66ee6a925466e55"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/Meshes/SK_1055_1055001_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/Meshes/SK_1055_1055001_Lobby.uasset",
+     "blob": "bbdb78db3e556c09.bsdiff",
+     "sha256": "7835894099936797b51594e64d277709c6b20504baee6ffdbb76a01ad22ea2c7",
+     "size": 12213
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1055/1055001/Meshes/SK_1055_1055001_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1055/1055001/Meshes/SK_1055_1055001_Lobby.uexp",
+     "blob": "dacad2a6e0d318a3.bsdiff",
+     "sha256": "6e6a4b62921f4845447f2c4845679c64ec89a5c2382cf580a11da985af797bf8",
+     "size": 965507
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

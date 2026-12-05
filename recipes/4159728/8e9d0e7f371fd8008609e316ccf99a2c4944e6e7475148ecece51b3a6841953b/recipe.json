@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "566",
+"archive": "566-910-league kill voices turkish-566-1-0-1735677026.rar",
+"archive_sha256": "8e9d0e7f371fd8008609e316ccf99a2c4944e6e7475148ecece51b3a6841953b",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"league_kill_voices_tr_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"league_kill_voices_tr.pak"
+]
+},
+"source": "league_kill_voices_tr",
+"category": "audio",
+"output": "league_kill_voices_tr_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "3804807f0ca14b78c17193692cd0b1eb6f2f40bae0cd5992f14dc3931dee8987",
+"size": 5352528
+}
+]
+}
+}
+}

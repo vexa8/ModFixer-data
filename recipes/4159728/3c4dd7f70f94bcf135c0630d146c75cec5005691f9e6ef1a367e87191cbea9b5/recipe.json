@@ -1,0 +1,64 @@
+{
+"format": 2,
+"mod": "171",
+"archive": "171-17028-MutedGalacta(ALL)-171-5-1771293607.zip",
+"archive_sha256": "3c4dd7f70f94bcf135c0630d146c75cec5005691f9e6ef1a367e87191cbea9b5",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Shutupgalacta_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Shutupgalacta_9999999_P.pak"
+]
+},
+"source": "Shutupgalacta_9999999_P",
+"category": "audio",
+"output": "Shutupgalacta_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "5e17ac92293e9796dfc14afee38490433fe18e74f54f45ff7a788f189f5f7e8f"
+},
+{
+"file": "Marvel/Content/WwiseAudio/Chinese(CN)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/Chinese(CN)/bnk_vo_system.bnk",
+"blob": "73c2fe8673e6debe.bsdiff",
+"sha256": "e395130c89512f49b42ca239ff17a7d5a251e31c12dba032074a89cd83e8d2f1",
+"size": 22010875
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "b51e05cd02676a7db410f793f1c8b71c76e7cd6006e2f7cdefcfcb7080b02153",
+"size": 22098507
+},
+{
+"file": "Marvel/Content/WwiseAudio/Japanese(JP)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/Japanese(JP)/bnk_vo_system.bnk",
+"blob": "b5ebb41f67c30862.bsdiff",
+"sha256": "6808a0e081bbddd4055318521fa38b7d259c273cc061eb44827b8ff2743ced8b",
+"size": 21918955
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

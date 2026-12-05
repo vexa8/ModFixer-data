@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "7057",
+"archive": "7057-17992-Deadpool_ByeByeBye-7057-1-0-1772792184.rar",
+"archive_sha256": "7c13d9ba1254fac61a5809b4e1bd0cef3a30f9ed5c563cf0697d34cef99539b0",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Deadpool_ByeByeBye_mod_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Deadpool_ByeByeBye_mod_9999999_P.pak"
+]
+},
+"source": "Deadpool_ByeByeBye_mod_9999999_P",
+"category": "audio",
+"output": "Deadpool_ByeByeBye_mod_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1057001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1057001.bnk",
+"blob": "f808683ccb76468e.bsdiff",
+"sha256": "ddd53fa733028f311bf492aa4dce5e13d58b3f89a91c7e8c7e04beeafd069378",
+"size": 24285321
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

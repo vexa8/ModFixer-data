@@ -1,0 +1,569 @@
+{
+ "format": 2,
+ "mod": "10647",
+ "archive": "10647-27229-Symbiotic Assassin - Black Widow (Default Skin) 10647 1.0 2026-07-09T23-12Z oET5q7AFA.zip",
+ "archive_sha256": "b1f27d7b5effd8bca0a8f871a57ee8f312800ff74fefcfb4a3e97e2e5fa41604",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "SymbioticAssassin-BlackWidow_Fixed_9999999_P.pak",
+  "SymbioticAssassin-BlackWidow_Fixed_9999999_P.ucas",
+  "SymbioticAssassin-BlackWidow_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "SymbioticAssassin-BlackWidow_9999999_P.utoc",
+     "SymbioticAssassin-BlackWidow_9999999_P.ucas",
+     "SymbioticAssassin-BlackWidow_9999999_P.pak"
+    ]
+   },
+   "source": "SymbioticAssassin-BlackWidow_9999999_P",
+   "category": "other",
+   "output": "SymbioticAssassin-BlackWidow_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/1033001/Meshes/SK_1033_1033001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/1033001/Meshes/SK_1033_1033001.uasset",
+     "blob": "bc3329a9dfe564f6.bsdiff",
+     "sha256": "67a219db1fcb625521fa96759cc874728284ccaf748ed52c68512fbbfa5a0092",
+     "size": 24571
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/1033001/Meshes/SK_1033_1033001.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/1033001/Meshes/SK_1033_1033001.uexp",
+     "blob": "db50e0bcb7250f28.bsdiff",
+     "sha256": "595bb2642d261ced7419754035bcd2eceef3f94792f86ccd962c2ff8084bf903",
+     "size": 5579106
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/1033001/Meshes/SK_1033_1033001_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/1033001/Meshes/SK_1033_1033001_Lobby.uasset",
+     "blob": "c887e779f6ef4531.bsdiff",
+     "sha256": "43d1c23b4db539905300f9963614450e009a38138569fe8e0b08c594ea66d521",
+     "size": 37470
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/1033001/Meshes/SK_1033_1033001_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/1033001/Meshes/SK_1033_1033001_Lobby.uexp",
+     "blob": "25d1b4b00a49a514.bsdiff",
+     "sha256": "98d221890e8a62b60ddec85b5b185921a6696c437b1c267aed402405a63b8b9a",
+     "size": 6282588
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Body.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Body.uasset",
+     "blob": "75b10f61e77275aa.bsdiff",
+     "sha256": "776d46579b0ec3a7c47cef59dd25e67b6c4f00ffbd9e59ca347fed868509d734",
+     "size": 2329
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Body.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Body.uexp",
+     "sha256": "e872152e4e014cfe5a5573d4b0e913c0564b59443e879e0beb76be4da0e1efae"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_01.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_01.uasset",
+     "blob": "703faf8971b8134d.bsdiff",
+     "sha256": "e6fb14e19a8f22a38b59083c3c4778e6c25f27c91563e8f3a930330160fb461c",
+     "size": 2889
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_01.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_01.uexp",
+     "sha256": "88bf90fdabfdb6e798a76a8c6ef280b3c082e52e003dd517a2df6ed0af5df1af"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_02.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_02.uasset",
+     "blob": "ef5642bbb1fc400f.bsdiff",
+     "sha256": "051828cf3f5e781e3b0eab9dfba63d1db796e639618361a42403f7608d203d71",
+     "size": 2134
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_02.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_02.uexp",
+     "sha256": "c0e9e8f69f458c23b7046eccd8eda7e92ecb0e273fcc86f3ed534c8632bb7d9e"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_03.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_03.uasset",
+     "blob": "611e05c87d5cda32.bsdiff",
+     "sha256": "6d756dba306c77e36aa8cfaf5ce47ccff877088a2086732981ba2a45a2926b74",
+     "size": 1932
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_03.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Equip_03.uexp",
+     "sha256": "0ffcdc35b82598a365f68c95da3924bfc40cc3276168dfdfa499400b8d181556"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Eyes_01.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Eyes_01.uasset",
+     "blob": "2ec64fec87da4d9f.bsdiff",
+     "sha256": "da841d1e666ce1ac237fcbeac4f363ae3d168aba29e3617642d57d0cedf5d365",
+     "size": 2123
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Eyes_01.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Eyes_01.uexp",
+     "sha256": "8be02368cf91ec3a5023e887b7a4c1dcc1622082dbb579f49e0b981beff284e0"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_01.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_01.uasset",
+     "blob": "1017057df3db935f.bsdiff",
+     "sha256": "a9aca980804d73555d92dec89ff9293f9c144bfa902ff835fc016be9cb027bde",
+     "size": 1919
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_01.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_01.uexp",
+     "sha256": "8669fd78bf39a69509c00365097300301b92ecfe2127ad6865678510cd9a9f29"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_02.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_02.uasset",
+     "blob": "023951a766d0ec91.bsdiff",
+     "sha256": "b7507837fdcaf33406919eb321f936891d0d72bb40a66bbd75d1367c1dcbf4d0",
+     "size": 1919
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_02.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_02.uexp",
+     "sha256": "864c91a96989e0a933cc3d34b2a54009686dc3de6db4fed0e63f6321a2e51756"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_03.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_03.uasset",
+     "blob": "1c704d315ac82afa.bsdiff",
+     "sha256": "24467cba3fb5fd1817ab0e4e602d62fa734e332b552517b1a11cd97ed1c422bd",
+     "size": 1919
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_03.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Hair_03.uexp",
+     "sha256": "83d82cb4b216e333d58f6f7ee0be8b6ee2518ce5e0d83a5be309582cd23b7a05"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Head.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Head.uasset",
+     "blob": "73076316da0fd91c.bsdiff",
+     "sha256": "d76736466d8457adb24e624606fcbe2bbb66ec557b2de97d90331bb08429c554",
+     "size": 1904
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Head.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/Lobby/MI_SymbioteWidow_Head.uexp",
+     "sha256": "81c63fec73b4129c2e0c75f9b9e6c74bfe3a59464419190d3c333f58aed4645f"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Body_C.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Body_C.uasset",
+     "blob": "32c3be9e950b8ee3.bsdiff",
+     "sha256": "544f36612403e247b746e7a6b689d020902ff20e7a27d929ec0a2ee50292c1f8",
+     "size": 2086
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Body_C.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Body_C.uexp",
+     "sha256": "e761eb8690bc5972d7b76ce1334ffb4215de1d176b8552eacd5bfffc2ebb6fcd"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_01_C.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_01_C.uasset",
+     "blob": "86ce6f33ac41c9c6.bsdiff",
+     "sha256": "52e25207acca3c54d96d75646362ea4f5ca69e3af7d773b152bf1a6739fbb6e9",
+     "size": 2692
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_01_C.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_01_C.uexp",
+     "sha256": "d8e8325eb886e7452756f407a242c9372020816a40eb2aae2182ebd350529e63"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_02_C.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_02_C.uasset",
+     "blob": "eeaa7df24e242548.bsdiff",
+     "sha256": "7157eb182ecf3527ce4b31dba5148e4d911ead82f4d4154bba046c9384ad608c",
+     "size": 2122
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_02_C.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_02_C.uexp",
+     "sha256": "53321f4830cdb52dc5a2e8a84d563f96c39a23e628e4d8a8a8f2fd68f65ab450"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_03_C.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_03_C.uasset",
+     "blob": "67331cee87ec1e5b.bsdiff",
+     "sha256": "81d82ae7bf476d3bd8c156c171f54fd28306cb60faefb620309ea18b9863ea6c",
+     "size": 1920
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_03_C.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Equip_03_C.uexp",
+     "sha256": "26ce3b40b3d7059b5c8f9feaeb8072a7960fcae27e9d12219e23b992b61f1283"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Eyes_01_C.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Eyes_01_C.uasset",
+     "blob": "a93807f1df025bd2.bsdiff",
+     "sha256": "2f2d5c7713fc5fa76185bdf46b5880d2a45ceab06b3decb1184989002e13f714",
+     "size": 2111
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Eyes_01_C.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Eyes_01_C.uexp",
+     "sha256": "9531cf5d075fa02b1e16e185b8e97630dfc537648a1014abce9ba5c1824a8320"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_01_C.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_01_C.uasset",
+     "blob": "f2583ca73fc327cf.bsdiff",
+     "sha256": "a7acb9734658f38933b9247fbb16d39fb024d3f1d6e6abcf9e18253a50265ff4",
+     "size": 1907
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_01_C.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_01_C.uexp",
+     "sha256": "bb5f80473e2913a465506d6dd2a21a1a477aebb7d2192abde8692f1e9f88551c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_02_C.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_02_C.uasset",
+     "blob": "a2eed6bb2439ecfd.bsdiff",
+     "sha256": "dfae2542de18dbb82d2159c1ea0f1932884bae05390c92d4e4b1bba4049b0cd4",
+     "size": 1907
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_02_C.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_02_C.uexp",
+     "sha256": "347ee15a56478333a5c0d624069103502ae55735b57a00e4486c44fee45af365"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_03_C.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_03_C.uasset",
+     "blob": "59f25e3ba9803a3b.bsdiff",
+     "sha256": "5d98eea129d058e3660de2444815279c4454be0f3b77894df2ce197e6a80cdcd",
+     "size": 1907
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_03_C.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Hair_03_C.uexp",
+     "sha256": "c47a2d3f936b98d8dde3f103a8b0349802eb8f6d71caf96427cc8532eacc75a3"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Head_C.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Head_C.uasset",
+     "blob": "b1e9ba85e444a6c2.bsdiff",
+     "sha256": "44571578aa10dce09fe43547216e9ec22c83556470129b3d3dd6b75b902179a7",
+     "size": 1892
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Head_C.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_Head_C.uexp",
+     "sha256": "6410b82e23f329b79918a1719aea773a0bac259a5501010bd2cbdbbeda242a60"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_VenomEyesFX.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_VenomEyesFX.uasset",
+     "blob": "95e91ee8bff5d369.bsdiff",
+     "sha256": "02ce5c974bf25a3c6c3980e4589df65aea7295fe990aaba3500b4e7891460fd1",
+     "size": 1616
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_VenomEyesFX.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Materials/MI_SymbioteWidow_VenomEyesFX.uexp",
+     "sha256": "babca25784ac04f4c22b49998e4510e095267882e0f8dc92327feb6207ecef7c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_D.uasset",
+     "sha256": "71f2a8a46e518f4a814c906822e5a43f7596b222e5d66fc79980353762cbd473"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_D.ubulk",
+     "sha256": "f3faa18a1814fc7f4d678fbc9a7d7c06ded7d700578081f0c0a81fca01613676"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_D.uexp",
+     "sha256": "b403dcba645bd96540764531b91c7c1eefc451bc7071bd02523e39181541994d"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_S.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_S.uasset",
+     "sha256": "a638df074a5452b2f4af90b49c229fc18b41b0a3928b3e2077eac3a76f0c9d25"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_S.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_S.ubulk",
+     "sha256": "2d1e24d74c35b13a0731d6cf34029516999530e0e6ad8999e4de01e00bde78c2"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_S.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Body_S.uexp",
+     "sha256": "b2b63ea11e1ecb97b863b2571298ca002d8e10b980c089d13bd4744ffe21ab50"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_D.uasset",
+     "sha256": "b48a489484d671e25e6ad0f02216bcfefd1475053d34f7d0331a03cde1cd01bb"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_D.ubulk",
+     "sha256": "cf95f88d70a1d965d3167489c2cfd1a7365dafea212dcd6d57bbe89045e9121c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_D.uexp",
+     "sha256": "3b24693ab28897da3a9411265f8fe1d23d0e7bbfa0ac6d9e42602d69a625c568"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_M.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_M.uasset",
+     "sha256": "abfa6f03064b5a5a77935b598428d8d189e9757f6a530601991c43a8caf6206c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_M.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_M.ubulk",
+     "sha256": "cf1fa6aebfe68c44e4bee173e4134f1513bcc0d90c9754308175982e8248fc93"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_M.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_M.uexp",
+     "sha256": "b6d69d3d44839efc2e95976b0385d7932142f3c4449b3a9159cba091e60c2f19"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_S.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_S.uasset",
+     "sha256": "0d491d6cf2857765d9e63e7cc736dbf4d37fc22e287a5501d66b9c99c8b9f11f"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_S.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_S.ubulk",
+     "sha256": "1d08837d9c046ddf702f71f4d1eab4820821fc3778a1e9110065434e0a717be6"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_S.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_01_S.uexp",
+     "sha256": "f086e36ddb5989f9f8db5d6ba3de29c515b46441b40823f917d1686100c208f0"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_D.uasset",
+     "sha256": "1347a69bce1a3574d829b247c4df480555e59eda0782bccacfd52ebbaac17bed"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_D.ubulk",
+     "sha256": "009822993988f48dd5d94ff8668fb4bc823f1d8b881bf45c866b95b878855b22"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_D.uexp",
+     "sha256": "8e79c85c2e9ed6805a2c28981dc054d788aeff9a5e175ea1f1d75aa44fbd89f0"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_S.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_S.uasset",
+     "sha256": "185c477d04241bf774bb1f70c03454dabc82679a4ab2daf241a2b61187557bd0"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_S.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_S.ubulk",
+     "sha256": "530ccf27f7fab5de09f8aa64fb7a1101a4cb62875d06f08b520b8c93821e5f50"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_S.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1015503_Equip_02_S.uexp",
+     "sha256": "a420c2e7c25ef97b6206f03a59ae1d6d687a0e38b2921d31bc60c2e901f9642d"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033001_Eyes_01_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033001_Eyes_01_D.uasset",
+     "sha256": "d6c769106b26d533f9b929f4cce74bf3a8bed01bcbb1aa54f8d717e222d6c44c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033001_Eyes_01_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033001_Eyes_01_D.ubulk",
+     "sha256": "ddebc3b9cb3837fda43b4c85b13173ea72f04eb0767f84b05875161993b8b14a"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033001_Eyes_01_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033001_Eyes_01_D.uexp",
+     "sha256": "264d60ea51600ca23ebf109df459017f0a7939623bfa18108191d6cf5c1ae5c9"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Hair_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Hair_D.uasset",
+     "sha256": "61d27be8210d5e62ef2271fe4a60eaacabd917b6cdcd9bdcf8bfe809f3b81c24"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Hair_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Hair_D.ubulk",
+     "sha256": "6915301d1d200aa7e62bab310cf60fa3d7102b27d1c6fbc6a1a4d7cfda86475f"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Hair_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Hair_D.uexp",
+     "sha256": "461a8759c7b142a3d7a12d53287fac5a0183b25d78805569a263b0d30ad82de1"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Head_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Head_D.uasset",
+     "sha256": "c675c1dc89aeb5f6bf3a048fc3741e3aed1b0a59f9ef9fd8f047b020bb320cd6"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Head_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Head_D.ubulk",
+     "sha256": "b9d56cd60c06c42aa8cf15bf6faf7c3f6f26eef052167304b815481b2c4053de"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Head_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033800_Head_D.uexp",
+     "sha256": "5807a286bd18ac11fd1a37c068f33894d6763414d583d5d1cc9faf333d7a83a1"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033_VenomEyes_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033_VenomEyes_D.uasset",
+     "sha256": "24ecdc413bcddb6690c55ed088aad59b781c28b74eb3db515fb87d1037568e1e"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033_VenomEyes_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033_VenomEyes_D.ubulk",
+     "sha256": "14ca401483dbce17172d4acb14f12db70dc9429acea3926072c7d5c528425071"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033_VenomEyes_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1033_VenomEyes_D.uexp",
+     "sha256": "8153371cd3c393d78d76fc79c4194d2cfd229f02d230b6a6cfc2c0395e2d0482"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1036502_Equip_01_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1036502_Equip_01_D.uasset",
+     "sha256": "13aa8af5412a03572cf8fbc7fb274b18852e268a9e7adf827ea1842cf0167eea"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1036502_Equip_01_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1036502_Equip_01_D.ubulk",
+     "sha256": "0c810331901488162caa284f5b84b2beb17223ef5690561dbc6766797334bccf"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1036502_Equip_01_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_1036502_Equip_01_D.uexp",
+     "sha256": "4c04d4464c759ca6418395c0cc4cc7541c81caa6eedcc2139e3b02b4a82acce3"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_EyeSclera_02_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_EyeSclera_02_D.uasset",
+     "sha256": "82cfeabfb503967d7742be112222121f67cecc55911958b8a37118c3744d79de"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_EyeSclera_02_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_EyeSclera_02_D.ubulk",
+     "sha256": "2cbbeef1249170a43854962fa5b19fba628470c70beb9ce23e15a0f05cb891f2"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_EyeSclera_02_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1033/SymbioteWidow/Textures/T_EyeSclera_02_D.uexp",
+     "sha256": "53ca34fadec1a78d0a22ca1e9a9d95afe5b03f4e1bb8af8189234c84eac96959"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

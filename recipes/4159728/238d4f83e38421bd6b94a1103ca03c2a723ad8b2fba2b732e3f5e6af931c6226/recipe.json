@@ -1,0 +1,44 @@
+{
+"format": 2,
+"mod": "12249",
+"archive": "12249-36984-Deadpool - Nearly All Voice Lines Muted 12249 1.1 2026-10-06T05-29Z cFa6dyXl8.zip",
+"archive_sha256": "238d4f83e38421bd6b94a1103ca03c2a723ad8b2fba2b732e3f5e6af931c6226",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Deadpool-SilenceNearlyAllAudio_v1_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Deadpool-SilenceNearlyAllAudio_v1_9999999_P.pak"
+]
+},
+"source": "Deadpool-SilenceNearlyAllAudio_v1_9999999_P",
+"category": "audio",
+"output": "Deadpool-SilenceNearlyAllAudio_v1_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1057001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1057001.bnk",
+"blob": "2e24d60fdf3b855d.bsdiff",
+"sha256": "f580961383752ebd884b2218cefdb3ef3a4b14a907df539502a09a90dabfb869",
+"size": 471723
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "a6a89f613334feaf242eafc1acc137afa43116489db250a2c2047ea854d082f5",
+"size": 3037456
+}
+]
+}
+}
+}

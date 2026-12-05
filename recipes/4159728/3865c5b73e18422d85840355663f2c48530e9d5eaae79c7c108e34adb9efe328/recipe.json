@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "540",
+"archive": "540-7713-DEMONIC PURE CHAOS - Scarlet Witch ULT-540-3-5-1748100187.rar",
+"archive_sha256": "3865c5b73e18422d85840355663f2c48530e9d5eaae79c7c108e34adb9efe328",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"DemonicPureChaos_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DemonicPureChaos_9999999_P.pak"
+]
+},
+"source": "DemonicPureChaos_9999999_P",
+"category": "audio",
+"output": "DemonicPureChaos_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1038001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1038001.bnk",
+"blob": "3f0f1d14a600e46c.bsdiff",
+"sha256": "4624d932382c5ee6383f1b81e31b84cdf67832472429184dc2fcafc3c70c6037",
+"size": 2005225
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

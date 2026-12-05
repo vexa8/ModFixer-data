@@ -1,0 +1,163 @@
+{
+ "format": 2,
+ "mod": "9",
+ "archive": "9-254-Galaxy Groot-9-2-1734802141.rar",
+ "archive_sha256": "dd5a27920224a949fa747ca2954fd1794cc235d41dbcc1b61827f18ba53caeca",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "zGalaxyGroot_Fixed_9999999_P.pak",
+  "zGalaxyGroot_Fixed_9999999_P.ucas",
+  "zGalaxyGroot_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "legacy_pak",
+    "Files": [
+     "zGalaxyGroot_P.pak"
+    ]
+   },
+   "source": "zGalaxyGroot_P",
+   "category": "mesh",
+   "output": "zGalaxyGroot_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Meshes/SK_1027_1027001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Meshes/SK_1027_1027001.uasset",
+     "blob": "3da6b0f0425f8929.bsdiff",
+     "sha256": "232485a6d305719485fe7ef330d0e6be7de5c0c97dfde51f15df9f56c8255f43",
+     "size": 8479
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Meshes/SK_1027_1027001.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Meshes/SK_1027_1027001.uexp",
+     "blob": "ae9c38e61d4d0feb.bsdiff",
+     "sha256": "f3335ebb7e2256285e0d972b382c33676e7bf0496c7ad70b8c567caf127c038c",
+     "size": 1897776
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Meshes/SK_1027_1027001_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Meshes/SK_1027_1027001_Lobby.uasset",
+     "blob": "1c7ad5e814b2f724.bsdiff",
+     "sha256": "5564bd7d1c003ec4ced065ce99e7add23de6bbed2cb1062d928e7ad2bd87c9b6",
+     "size": 19104
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Meshes/SK_1027_1027001_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Meshes/SK_1027_1027001_Lobby.uexp",
+     "blob": "c8c55da61ca0597c.bsdiff",
+     "sha256": "f1b90b8fb589c2e1836a84cc986dcdcf5c43bcab3f9d445475756d8967a9ab33",
+     "size": 4666798
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_IronWoodenWall/Meshes/SK_WP_1027001_Broken_IronwoodWall.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_IronWoodenWall/Meshes/SK_WP_1027001_Broken_IronwoodWall.uasset",
+     "blob": "e5e731d13bdf1453.bsdiff",
+     "sha256": "c96973598224434d440211734378774a54357289f5ab56b43479f9141d0d4311",
+     "size": 1902
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_IronWoodenWall/Meshes/SK_WP_1027001_Broken_IronwoodWall.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_IronWoodenWall/Meshes/SK_WP_1027001_Broken_IronwoodWall.uexp",
+     "blob": "894117691f769d9d.bsdiff",
+     "sha256": "526a2d892eee9cf141cbb14d0c5b3bc1a15d7ad04467064d40b2d74d905badf4",
+     "size": 240494
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_IronWoodenWall/Meshes/SK_WP_1027001_IronWoodenWall.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_IronWoodenWall/Meshes/SK_WP_1027001_IronWoodenWall.uasset",
+     "blob": "a99027373262c7ac.bsdiff",
+     "sha256": "a33a836b2468abbb1916f06fab50159d6bbc6d682ea241d2880fda34f8252156",
+     "size": 1887
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_IronWoodenWall/Meshes/SK_WP_1027001_IronWoodenWall.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_IronWoodenWall/Meshes/SK_WP_1027001_IronWoodenWall.uexp",
+     "blob": "dfd9493c52ad9390.bsdiff",
+     "sha256": "ef91a0d8fc5a88fb613da689d795de2d11b135e81b9175f83e5dd01c52c2bd8c",
+     "size": 736964
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_StranglingThorn02/Meshes/SK_EQPT_1027000_StranglingThorn02.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_StranglingThorn02/Meshes/SK_EQPT_1027000_StranglingThorn02.uasset",
+     "blob": "fb47eccefb54c6a3.bsdiff",
+     "sha256": "d47df7ee9ba4cfa4b57e15fe9851fc5a4cf594fa2f671bd9c612b247817b4df5",
+     "size": 2201
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_StranglingThorn02/Meshes/SK_EQPT_1027000_StranglingThorn02.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/EQPT_1027000_StranglingThorn02/Meshes/SK_EQPT_1027000_StranglingThorn02.uexp",
+     "blob": "263fba625cd72a98.bsdiff",
+     "sha256": "1d33cf4f154621c9f80dac2ca3dd7b2309237c10aab53814f2256335074f47bb",
+     "size": 212114
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/SK_1027001_Lobby_GiantArm/Meshes/SK_1027001_Lobby_GiantArm.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/SK_1027001_Lobby_GiantArm/Meshes/SK_1027001_Lobby_GiantArm.uasset",
+     "blob": "47e15c658d16b383.bsdiff",
+     "sha256": "bf0c2b6f92e202579f4280ad121e05e32d27cda746e08fec3eb70bdceb0e4fda",
+     "size": 2062
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/SK_1027001_Lobby_GiantArm/Meshes/SK_1027001_Lobby_GiantArm.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/SK_1027001_Lobby_GiantArm/Meshes/SK_1027001_Lobby_GiantArm.uexp",
+     "blob": "fe1fbfe0a18fae82.bsdiff",
+     "sha256": "d65dc942eb3c09a143660b1915c08d4a66f5cfc7b6da1f1362e7366114ed849f",
+     "size": 349416
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/WP_1027000_GiantArm_L/Meshes/SK_WP_1027000_GiantArm_L.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/WP_1027000_GiantArm_L/Meshes/SK_WP_1027000_GiantArm_L.uasset",
+     "blob": "63ef2207989a95f0.bsdiff",
+     "sha256": "f884d9a943c36c7c9fd58eaca3cf90cf94baa1884c4fec7fd32e4719d19956b9",
+     "size": 2039
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/WP_1027000_GiantArm_L/Meshes/SK_WP_1027000_GiantArm_L.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/WP_1027000_GiantArm_L/Meshes/SK_WP_1027000_GiantArm_L.uexp",
+     "blob": "4906c6b7849913eb.bsdiff",
+     "sha256": "6d9990fc64ab6da80960a3f16f6430b741d88187496a8b769a94e988338f5add",
+     "size": 385310
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/WP_1027000_GiantArm_R/Meshes/SK_WP_1027000_GiantArm_R.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/WP_1027000_GiantArm_R/Meshes/SK_WP_1027000_GiantArm_R.uasset",
+     "blob": "bbb195f80d3b423e.bsdiff",
+     "sha256": "90258615e490906f6e42e080fb5591926569407e0807b209e79685fa13ff4da4",
+     "size": 2039
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/WP_1027000_GiantArm_R/Meshes/SK_WP_1027000_GiantArm_R.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1027/1027001/Weapons/WP_1027000_GiantArm_R/Meshes/SK_WP_1027000_GiantArm_R.uexp",
+     "blob": "2a1f1fdaff1f3e79.bsdiff",
+     "sha256": "806d3e6ab591e5038035f93905f6bdc0aadbee7deff396fd0e111836f27495bc",
+     "size": 408368
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

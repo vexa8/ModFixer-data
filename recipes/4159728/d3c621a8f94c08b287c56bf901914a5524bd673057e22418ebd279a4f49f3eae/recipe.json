@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "7335",
+"archive": "7335-18790-Main File-7335-1-0-1774119620.zip",
+"archive_sha256": "d3c621a8f94c08b287c56bf901914a5524bd673057e22418ebd279a4f49f3eae",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"zPhoenixWrightMrXsounds_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"zPhoenixWrightMrXsounds_9999999_P.pak"
+]
+},
+"source": "zPhoenixWrightMrXsounds_9999999_P",
+"category": "audio",
+"output": "zPhoenixWrightMrXsounds_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/bnk_sfx_1058302.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/bnk_sfx_1058302.bnk",
+"blob": "932f36c7bbb91d05.bsdiff",
+"sha256": "bf81eaaf1116c708821166e3ca157f583d4423466099491ca7381b9be58a94df",
+"size": 15094655
+},
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1058001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1058001.bnk",
+"blob": "8f990a005195998f.bsdiff",
+"sha256": "2478bb34cb53dc74e00c6d516dc4f7de7b18c71ae328ec8ff7a2468fe6c9aa50",
+"size": 1285227
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

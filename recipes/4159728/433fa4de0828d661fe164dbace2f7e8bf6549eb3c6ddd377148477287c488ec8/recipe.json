@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "1753",
+"archive": "1753-7760-Make sure you grab the signature bypass and instal-1753-3-5-1748103923.rar",
+"archive_sha256": "433fa4de0828d661fe164dbace2f7e8bf6549eb3c6ddd377148477287c488ec8",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Powerful_Storm_Goddess_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Powerful_Storm_Goddess_9999999_P.pak"
+]
+},
+"source": "Powerful_Storm_Goddess_9999999_P",
+"category": "audio",
+"output": "Powerful_Storm_Goddess_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1015001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1015001.bnk",
+"blob": "c8ea3a1f53f8a776.bsdiff",
+"sha256": "24c559492bb8a1089d5209d9fc63bcea12bb6fcd8796889ffd62c9ddfdac8eff",
+"size": 1915378
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

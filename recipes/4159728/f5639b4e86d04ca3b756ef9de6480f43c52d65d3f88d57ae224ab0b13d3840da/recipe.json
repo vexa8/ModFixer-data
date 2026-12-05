@@ -1,0 +1,65 @@
+{
+ "format": 2,
+ "mod": "4478",
+ "archive": "4478-17373-Diamond form fix-4478-1-0-1771767759.rar",
+ "archive_sha256": "f5639b4e86d04ca3b756ef9de6480f43c52d65d3f88d57ae224ab0b13d3840da",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "AAA_CG_StreetQueen_Emma2099_DiamondFix_Fixed_9999999_P.pak",
+  "AAA_CG_StreetQueen_Emma2099_DiamondFix_Fixed_9999999_P.ucas",
+  "AAA_CG_StreetQueen_Emma2099_DiamondFix_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "AAA_CG_StreetQueen_Emma2099_DiamondFix_9999999_P.utoc",
+     "AAA_CG_StreetQueen_Emma2099_DiamondFix_9999999_P.ucas",
+     "AAA_CG_StreetQueen_Emma2099_DiamondFix_9999999_P.pak"
+    ]
+   },
+   "source": "AAA_CG_StreetQueen_Emma2099_DiamondFix_9999999_P",
+   "category": "mesh",
+   "output": "AAA_CG_StreetQueen_Emma2099_DiamondFix_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1053/1053300/Meshes/SK_1053_1053300.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1053/1053300/Meshes/SK_1053_1053300.uasset",
+     "blob": "2db0b545a80895bc.bsdiff",
+     "sha256": "6e3fe8c4fe1f2b91dfe92d87382583f228456a946ec930b19363f632b1466ed0",
+     "size": 18532
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1053/1053300/Meshes/SK_1053_1053300.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1053/1053300/Meshes/SK_1053_1053300.uexp",
+     "sha256": "19b65e905d39b5c5a13a545998bbf52eaad4618aa7ffb4bc98aa0cbd10e7a086"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1053/1053300/Meshes/SK_1053_1053300_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1053/1053300/Meshes/SK_1053_1053300_Lobby.uasset",
+     "blob": "be9a36fe0208b71f.bsdiff",
+     "sha256": "a12ffa287f269e72f179d8df2d503c366aff5401ed46b0095590cb1257a8dc89",
+     "size": 17537
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1053/1053300/Meshes/SK_1053_1053300_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1053/1053300/Meshes/SK_1053_1053300_Lobby.uexp",
+     "sha256": "372083492f8f4d8f1790555e25eafc8b35376e72aa52ab1831dc282cb2d90e62"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

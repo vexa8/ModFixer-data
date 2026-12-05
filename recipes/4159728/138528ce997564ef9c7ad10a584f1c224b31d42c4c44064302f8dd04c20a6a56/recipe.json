@@ -1,0 +1,121 @@
+{
+ "format": 2,
+ "mod": "356",
+ "archive": "356-609-Psylocke to Rukia-356-1-0-1735311736.rar",
+ "archive_sha256": "138528ce997564ef9c7ad10a584f1c224b31d42c4c44064302f8dd04c20a6a56",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "zRukiaPsylocke_Fixed_9999999_P.pak",
+  "zRukiaPsylocke_Fixed_9999999_P.ucas",
+  "zRukiaPsylocke_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "legacy_pak",
+    "Files": [
+     "zRukiaPsylocke.pak"
+    ]
+   },
+   "source": "zRukiaPsylocke",
+   "category": "mesh+texture+material",
+   "output": "zRukiaPsylocke_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Materials/MainTexture.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Materials/MainTexture.uasset",
+     "sha256": "ac1e17cc48b2449b37bb1770aad0ca6135a48bbef1ac811c3e836722689ee556"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Materials/MainTexture.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Materials/MainTexture.uexp",
+     "sha256": "d57b6685f722f67d673017ae8acaa0aec409e2f7e318b071d5d740b785cbe184"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Materials/Sword.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Materials/Sword.uasset",
+     "sha256": "2b800aab3aae7d89aa3856aed954f205431ebf409b27468ea037cff4bdddd1ae"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Materials/Sword.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Materials/Sword.uexp",
+     "sha256": "d57b6685f722f67d673017ae8acaa0aec409e2f7e318b071d5d740b785cbe184"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Meshes/SK_1048_1048001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Meshes/SK_1048_1048001.uasset",
+     "blob": "ac05f195ad4cd90f.bsdiff",
+     "sha256": "f4b2177d77ac9cdc5ea1220901147c5ae5852e6b1c755d90d0a8149fe8d95316",
+     "size": 14218
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Meshes/SK_1048_1048001.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Meshes/SK_1048_1048001.uexp",
+     "blob": "3f80be4902385526.bsdiff",
+     "sha256": "1115609adb1470b7426561688eb03de6eca70e8c22fff2566f94bbf43237d203",
+     "size": 404241
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Meshes/SK_1048_1048001_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Meshes/SK_1048_1048001_Lobby.uasset",
+     "blob": "805309071cb74ebd.bsdiff",
+     "sha256": "59c70a2e7365fad9012666e3d52d945e5baf811c8ef22ad5abba221ab1ae68e5",
+     "size": 14276
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Meshes/SK_1048_1048001_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Meshes/SK_1048_1048001_Lobby.uexp",
+     "blob": "b160cd1476bd360f.bsdiff",
+     "sha256": "3dc9997280d3fbf4c1336a531851903ac9a56804a7c54fdf49f55abcda287c74",
+     "size": 404241
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Textures/Atlas_00001.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Textures/Atlas_00001.uasset",
+     "sha256": "f7dbdf4f051b85c2d6ed4094b57ea4bd4fbdc9dcbdfb69f9339b7c1d94161ec1"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Textures/Atlas_00001.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Textures/Atlas_00001.uexp",
+     "sha256": "f41e22295a84fb40fe4a872831275429566968d3b8bc3e1a60713594f40b5e28"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Textures/T_1048001_Weapon_01_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Textures/T_1048001_Weapon_01_D.uasset",
+     "sha256": "43f6ed29844a201b088c59956712ecf1e469291afcab59eb4556ec63b3ad8f4c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Textures/T_1048001_Weapon_01_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Textures/T_1048001_Weapon_01_D.ubulk",
+     "sha256": "8be729e1b8068c844226605d34d7ae953f30c92167cb471c74a84dbf68eb4527"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048001/Textures/T_1048001_Weapon_01_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048001/Textures/T_1048001_Weapon_01_D.uexp",
+     "sha256": "ef292aa55ea52cda4834d0c094ec5fe253a7b1ce9bf4582d2159d95b77f08394"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

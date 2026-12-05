@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "7113",
+"archive": "7113-24810-Optimus Prime Announcer 7113 8 2026-06-18T00-23Z 8nhyujrzw.7z",
+"archive_sha256": "8c40a98c67964ddc9a802a301a65f1583221257bf54a4dac9db4bab59683b896",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"announcerOptimus_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"announcerOptimus_9999999_P.pak"
+]
+},
+"source": "announcerOptimus_9999999_P",
+"category": "audio",
+"output": "announcerOptimus_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "bdd50dbf39922c50576827e5d191f56fc58b311178e3c142eb9b57a2f908d100",
+"size": 22885135
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

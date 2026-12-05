@@ -1,0 +1,69 @@
+{
+ "format": 2,
+ "mod": "7776",
+ "archive": "7776-20031-Luna Snow - The Dancer - Mini Restyle-7776-7-0-1775824514.rar",
+ "archive_sha256": "3a5319ef1084e0dade661cd4249a49a7cfa7f603e651128c7555c126bdbd1b1c",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "A_LunaSnow_PSY_MiniRestyle_Fixed_9999999_P.pak",
+  "A_LunaSnow_PSY_MiniRestyle_Fixed_9999999_P.ucas",
+  "A_LunaSnow_PSY_MiniRestyle_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "A_LunaSnow_PSY_MiniRestyle_9999999_P.utoc",
+     "A_LunaSnow_PSY_MiniRestyle_9999999_P.ucas",
+     "A_LunaSnow_PSY_MiniRestyle_9999999_P.pak"
+    ]
+   },
+   "source": "A_LunaSnow_PSY_MiniRestyle_9999999_P",
+   "category": "mesh",
+   "output": "A_LunaSnow_PSY_MiniRestyle_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031312/Meshes/SK_1031_1031312.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031312/Meshes/SK_1031_1031312.uasset",
+     "blob": "87f8a979532c6c0d.bsdiff",
+     "sha256": "2ab6f947ba09d2d7f7289294fef394cfdfff30bace105655bee1cfa759802e99",
+     "size": 33418
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031312/Meshes/SK_1031_1031312.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031312/Meshes/SK_1031_1031312.uexp",
+     "blob": "c03f26f02b4ccacb.bsdiff",
+     "sha256": "0dcd8327bd76ab9b6adaad0cb3f47011010d2b993fff3dd7beef137fc9db56f7",
+     "size": 5630968
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031312/Meshes/SK_1031_1031312_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031312/Meshes/SK_1031_1031312_Lobby.uasset",
+     "blob": "0035334f7bd63786.bsdiff",
+     "sha256": "6830b52817804a8f3d3b06ca367893e5c7822f842299c3e9a475810d84d25a11",
+     "size": 45242
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031312/Meshes/SK_1031_1031312_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031312/Meshes/SK_1031_1031312_Lobby.uexp",
+     "blob": "bb4d2997e78063db.bsdiff",
+     "sha256": "5fb21782294c9ad0c99dcef51010eb1bbac714cfc7937d09faad99c9e6c8c056",
+     "size": 6054449
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

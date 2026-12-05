@@ -1,0 +1,129 @@
+{
+"format": 2,
+"mod": "4899",
+"archive": "4899-12287-4 audios-4899-2-1-1763434305.zip",
+"archive_sha256": "5a9842cfdc5740a9ba11fc00b4d7ab0832a488522a25579c9e6d3754ac8beeca",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Hulk2003V2_Fixed_Files_9999999_P.pak",
+"NMurderDronesV2_Fixed_Files_9999999_P.pak",
+"RebeccaLatam_Fixed_Files_9999999_P.pak",
+"YelenaLatamV2_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Hulk2003V2_9999999_P.pak"
+]
+},
+"source": "Hulk2003V2_9999999_P",
+"category": "audio",
+"output": "Hulk2003V2_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1011001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1011001.bnk",
+"blob": "bcb07a3b983483fe.bsdiff",
+"sha256": "092b372ae08a7070da00f8d0e3706714a647593dd4035923118b98e398ecd17a",
+"size": 72941803
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v1": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"NMurderDronesV2_9999999_P.pak"
+]
+},
+"source": "NMurderDronesV2_9999999_P",
+"category": "audio",
+"output": "NMurderDronesV2_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1028001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1028001.bnk",
+"blob": "a695a7c372010e6c.bsdiff",
+"sha256": "ee282c4d41785700d6a9dd2b617c44b9bf70391903bd0b39d3bc91bf5b416070",
+"size": 69821998
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v2": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"RebeccaLatam_9999999_P.pak"
+]
+},
+"source": "RebeccaLatam_9999999_P",
+"category": "audio",
+"output": "RebeccaLatam_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1041001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1041001.bnk",
+"blob": "2405a31bccbda83c.bsdiff",
+"sha256": "dd8bdb98fed70a30fee585af48e2dca9b8b8e225db4ae52a50dffee133a3c221",
+"size": 66403620
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v3": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"YelenaLatamV2_9999999_P.pak"
+]
+},
+"source": "YelenaLatamV2_9999999_P",
+"category": "audio",
+"output": "YelenaLatamV2_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1033001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1033001.bnk",
+"blob": "32988a1919cceaa0.bsdiff",
+"sha256": "4600162559552699b6555e62b0db2fff41ab1df5611e3ac7804f318fbc58a24f",
+"size": 89690060
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

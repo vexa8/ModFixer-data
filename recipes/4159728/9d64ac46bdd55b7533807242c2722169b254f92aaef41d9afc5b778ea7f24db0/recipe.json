@@ -1,0 +1,48 @@
+{
+"format": 2,
+"mod": "397",
+"archive": "397-18181-Bucky_AnotherOne-397-1-1773275299.rar",
+"archive_sha256": "9d64ac46bdd55b7533807242c2722169b254f92aaef41d9afc5b778ea7f24db0",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Bucky_AnotherOne_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Bucky_AnotherOne_9999999_P.pak"
+]
+},
+"source": "Bucky_AnotherOne_9999999_P",
+"category": "audio",
+"output": "Bucky_AnotherOne_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "46ded2a1a39ebae7a98a90329b5fe1621f4f040f343f995f83b1b46e903002ad"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1041001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1041001.bnk",
+"blob": "1fc5f8ce4446bf93.bsdiff",
+"sha256": "d3dc0c0303acd9e29989d79be73950e6de6c635c59eba32d144657ee85425951",
+"size": 1200288
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

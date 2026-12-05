@@ -1,0 +1,72 @@
+{
+"format": 2,
+"mod": "2840",
+"archive": "2840-7087-Version 1.1-2840-1-1-1746662254.zip",
+"archive_sha256": "08d5f125156b0c657c1b552c91bce9ee9e73792ebe7cbdd32ae3ad93fc83ba95",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"vg_SquirrelGirl-CandaceFlynn_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"vg_SquirrelGirl-CandaceFlynn_9999999_P.pak"
+]
+},
+"source": "vg_SquirrelGirl-CandaceFlynn_9999999_P",
+"category": "audio",
+"output": "vg_SquirrelGirl-CandaceFlynn_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "60efe916394aa0f8c498d6a5a4de54086eb4fd358056c01ec4f026be5993e6e8"
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1032001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1032001.bnk",
+"blob": "021f109479058964.bsdiff",
+"sha256": "763d976ee5e0a603334e5a36e818b4279f842a90f02986007068243973efbb7b",
+"size": 2139606
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1032500.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1032500.bnk",
+"blob": "9aa505a08164bd40.bsdiff",
+"sha256": "606149f2244ef6a49929a38c3c5850976e52740f56ed832ba3ff0d6167405e4d",
+"size": 1547221
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1032001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1032001.bnk",
+"blob": "1bba500db198fc01.bsdiff",
+"sha256": "534a22bac77c59554bf7a75a67a3741b03842ee357e50fdc1053754b98f636f8",
+"size": 19154500
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1032001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1032001.bnk",
+"blob": "4adf53422ddd902d.bsdiff",
+"sha256": "9b8a1604e27561d1531dd8584eea2c36330d4952e096e09a5fc282c372fa7455",
+"size": 65746092
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

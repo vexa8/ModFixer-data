@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "748",
+"archive": "748-4843-ZMetalPipeFallingSfx_99999999_P.zip-748-1-5-1740713828.zip",
+"archive_sha256": "06d9f4496b1dd777551ad74aa0efcc698330d8b10a9c9400c4a3417f0bfe51fe",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"ZMetalPipeFallingSfx_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"ZMetalPipeFallingSfx_99999999_P.pak"
+]
+},
+"source": "ZMetalPipeFallingSfx_99999999_P",
+"category": "audio",
+"output": "ZMetalPipeFallingSfx_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/bnk_ui_battle.bnk",
+"blob": "542540a0fc26f59d.bsdiff",
+"sha256": "52eb7b406ebd92d529e6975d3ef38ca0fc434baadaf539e104e9849b436db056",
+"size": 13604738
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

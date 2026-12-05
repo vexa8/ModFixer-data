@@ -1,0 +1,58 @@
+{
+"format": 2,
+"mod": "3234",
+"archive": "3234-7838-Begone_Galacta-3234-1-0-1748322885.zip",
+"archive_sha256": "68b405c9e94ffc923512d561e84eca180b878163a8ce9e47a926277d4e031acd",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Begone_Galacta_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Begone_Galacta_9999999_P.pak"
+]
+},
+"source": "Begone_Galacta_9999999_P",
+"category": "audio",
+"output": "Begone_Galacta_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "de49e18e39fe772f9ab28f759791e9c198ba0c05d831fc690428cf5cb6bcea05"
+},
+{
+"file": "Marvel/Content/WwiseAudio/Chinese(CN)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/Chinese(CN)/bnk_vo_system.bnk",
+"blob": "73c2fe8673e6debe.bsdiff",
+"sha256": "cc155dbd5a3078faca902903718d0f10648c1bcee6b0b4b9f203597ce7b6ecd1",
+"size": 3124278
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "0e90e0309cb8fa2563adc1a36f7a58e60d87bfcdabd2a1eae63e54db7ab0f4ac",
+"size": 2819487
+},
+{
+"file": "Marvel/Content/WwiseAudio/Japanese(JP)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/Japanese(JP)/bnk_vo_system.bnk",
+"blob": "b5ebb41f67c30862.bsdiff",
+"sha256": "dca2b14277515ece0aa1b0b7ccf69e4b362ea0632605ca0ac0f1d95eafb9f5e5",
+"size": 3115387
+}
+]
+}
+}
+}

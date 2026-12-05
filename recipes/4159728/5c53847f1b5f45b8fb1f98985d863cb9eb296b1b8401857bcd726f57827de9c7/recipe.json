@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4906",
+"archive": "4906-12275-POWERFUL ULTIMATE - Angela-4906-1-0-1763419549.rar",
+"archive_sha256": "5c53847f1b5f45b8fb1f98985d863cb9eb296b1b8401857bcd726f57827de9c7",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"POWERFUL_Angela_ULTIMATE_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"POWERFUL_Angela_ULTIMATE_9999999_P.pak"
+]
+},
+"source": "POWERFUL_Angela_ULTIMATE_9999999_P",
+"category": "audio",
+"output": "POWERFUL_Angela_ULTIMATE_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1056001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1056001.bnk",
+"blob": "3628ca2bc8f1d134.bsdiff",
+"sha256": "b77b33cd0cbee540e0ae77e7deb83eebda0ec0fc07c1819a9c86471ac8980206",
+"size": 1743970
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

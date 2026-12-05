@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "8878",
+"archive": "8878-22446-MantisEmoteAudioMod-8878-1-1779245893.zip",
+"archive_sha256": "68be3cd2d2e4f7c48fa056bba3a4d289e6d44c8f8ea7197b68d039a16a5d7108",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"MantisEmote_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"MantisEmote_9999999_P.pak"
+]
+},
+"source": "MantisEmote_9999999_P",
+"category": "audio",
+"output": "MantisEmote_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1020501.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1020501.bnk",
+"blob": "d636c9356b05f0f0.bsdiff",
+"sha256": "fcfaa2ee34f1b9c34cfa2890eed95be92cf0bad5ef0ed8f49d438c463762ef63",
+"size": 1663382
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

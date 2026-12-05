@@ -1,0 +1,58 @@
+{
+"format": 2,
+"mod": "5366",
+"archive": "5366-27089-Peni_Voicelines 5366 1.2 2026-07-08T22-37Z 5XuOPYaqH.zip",
+"archive_sha256": "d9e4429aa3dedb057807d90207b1a48b48a11a85ac388688999e2473122f6904",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Peni_Voice_Over_Peter_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Peni_Voice_Over_Peter_9999999_P.pak"
+]
+},
+"source": "Peni_Voice_Over_Peter_9999999_P",
+"category": "audio",
+"output": "Peni_Voice_Over_Peter_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1036001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1036001.bnk",
+"blob": "304d93058251e1c8.bsdiff",
+"sha256": "669986f1a9cb0b21c69c7721e914e34e81bdd6e6b0e075810b1ce190029d9acf",
+"size": 70104
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1036800.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1036800.bnk",
+"blob": "067046f947016908.bsdiff",
+"sha256": "b8852e6058223958a599e347d9db3fab31e77a9ee76ee34a6cc795303be63ef8",
+"size": 15052
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1036001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1036001.bnk",
+"blob": "e9ae28167fac74ec.bsdiff",
+"sha256": "4f3c951d46a30a8297dbf39388eec3eaa69f0ecbe900fd57a38ec3617f900e91",
+"size": 15645735
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

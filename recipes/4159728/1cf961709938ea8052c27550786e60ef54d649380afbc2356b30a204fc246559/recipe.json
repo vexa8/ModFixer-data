@@ -1,0 +1,67 @@
+{
+ "format": 2,
+ "mod": "8816",
+ "archive": "8816-22326-Bloody Butler - Mesh Only-8816-1-1779080642.zip",
+ "archive_sha256": "1cf961709938ea8052c27550786e60ef54d649380afbc2356b30a204fc246559",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "H_BloodyButler_MeshOnly_Fixed_9999999_P.pak",
+  "H_BloodyButler_MeshOnly_Fixed_9999999_P.ucas",
+  "H_BloodyButler_MeshOnly_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "H_BloodyButler_MeshOnly_9999999_P.utoc",
+     "H_BloodyButler_MeshOnly_9999999_P.ucas",
+     "H_BloodyButler_MeshOnly_9999999_P.pak"
+    ]
+   },
+   "source": "H_BloodyButler_MeshOnly_9999999_P",
+   "category": "mesh",
+   "output": "H_BloodyButler_MeshOnly_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1059/1059500/Meshes/SK_1059_1059500.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1059/1059500/Meshes/SK_1059_1059500.uasset",
+     "blob": "3a962ea6c3a57c93.bsdiff",
+     "sha256": "1be35a0ec193f1703486a131c3413d714aa7e0d811420e1072ddcd3b4cad5fde",
+     "size": 18240
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1059/1059500/Meshes/SK_1059_1059500.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1059/1059500/Meshes/SK_1059_1059500.uexp",
+     "sha256": "953a0b09ffeac69fd43626c2a6890ab6947912243b76f69b0daadb0b0b87b6ab"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1059/1059500/Meshes/SK_1059_1059500_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1059/1059500/Meshes/SK_1059_1059500_Lobby.uasset",
+     "blob": "5e08b39380f14029.bsdiff",
+     "sha256": "a6b19e80c24468bd62cdee7c981f0b5525267a1310d42ec16c53ebbc803a92ae",
+     "size": 23545
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1059/1059500/Meshes/SK_1059_1059500_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1059/1059500/Meshes/SK_1059_1059500_Lobby.uexp",
+     "blob": "442ac6af949fe51d.bsdiff",
+     "sha256": "43ae7f7b0a5164293ec4532bf24a991c3902ddf5364e33af090bc532fa935810",
+     "size": 6179356
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

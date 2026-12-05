@@ -1,0 +1,56 @@
+{
+"format": 2,
+"mod": "4384",
+"archive": "4384-10783-Hawk Tuah Jeff SFX-4384-1-0-1758445862.zip",
+"archive_sha256": "85fbe28e1e70cad135e494cda29c3d35b7ce00ff2d3a2a72ec39390ec6bda146",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"JawkJuah_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"JawkJuah_9999999_P.pak"
+]
+},
+"source": "JawkJuah_9999999_P",
+"category": "audio",
+"output": "JawkJuah_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "07de5792ccae425c37aac1c46ae3b99639ed2602927e343720b42286f420308a"
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1047001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1047001.bnk",
+"blob": "c05753283ddbd60c.bsdiff",
+"sha256": "af9ddf74fc58db71d3c35098acca1ce55a9395c16117b56ffd9d0b0ccc5c9212",
+"size": 9426289
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1047501.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1047501.bnk",
+"blob": "316932bcdc1b63ce.bsdiff",
+"sha256": "761006bc3aa0499bd9ca3ed1bc3bf1d4f045f754c13ea921520c20340468b830",
+"size": 3712749
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

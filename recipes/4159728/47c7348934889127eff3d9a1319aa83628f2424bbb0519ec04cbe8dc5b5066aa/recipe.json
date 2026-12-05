@@ -1,0 +1,60 @@
+{
+"format": 2,
+"mod": "12291",
+"archive": "12291-32250-Mod Compatible MVP Cyclops And Pheonix Gala 12291 1 2026-08-21T12-39Z 8nhyujSzB.7z",
+"archive_sha256": "47c7348934889127eff3d9a1319aa83628f2424bbb0519ec04cbe8dc5b5066aa",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Mod_compatible_MVP_-_Cyclops_and_pheonix_gala_Fixed_9999999_P.pak",
+"Mod_compatible_MVP_-_Cyclops_and_pheonix_gala_Fixed_9999999_P.ucas",
+"Mod_compatible_MVP_-_Cyclops_and_pheonix_gala_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Mod compatible MVP - Cyclops and pheonix gala_9999999_P.utoc",
+"Mod compatible MVP - Cyclops and pheonix gala_9999999_P.ucas",
+"Mod compatible MVP - Cyclops and pheonix gala_9999999_P.pak"
+]
+},
+"source": "Mod compatible MVP - Cyclops and pheonix gala_9999999_P",
+"category": "material",
+"output": "Mod_compatible_MVP_-_Cyclops_and_pheonix_gala_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/VFX/Materials/MVP/1054/MI_MVP_1054504_PP.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/VFX/Materials/MVP/1054/MI_MVP_1054504_PP.uasset",
+"blob": "70efd912fc82b0f9.bsdiff",
+"sha256": "3595b277b523c1ed68970b9cc6a034b5089426ba827807e9643967841b63ac9e",
+"size": 1218
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Materials/MVP/1054/MI_MVP_1054504_PP.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/VFX/Materials/MVP/1054/MI_MVP_1054504_PP.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Materials/MVP/1063/MI_MVP_1063300_PP.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/VFX/Materials/MVP/1063/MI_MVP_1063300_PP.uasset",
+"blob": "7c9080c401186df9.bsdiff",
+"sha256": "dc375df62b7cb69d6d8ff4bbb70c4be155f933f39157a64e599a32effbfcbecf",
+"size": 1218
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Materials/MVP/1063/MI_MVP_1063300_PP.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/VFX/Materials/MVP/1063/MI_MVP_1063300_PP.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+}
+]
+}
+}
+}

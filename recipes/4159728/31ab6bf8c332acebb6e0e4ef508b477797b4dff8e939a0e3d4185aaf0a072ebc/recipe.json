@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "12929",
+"archive": "12929-34991-Harley Quinn Voice for Jubilee 12929 1 2026-09-15T08-51Z hkSbtvqVy.zip",
+"archive_sha256": "31ab6bf8c332acebb6e0e4ef508b477797b4dff8e939a0e3d4185aaf0a072ebc",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"harleyquinn_voicejubilee_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"harleyquinn_voicejubilee_99999999_P.pak"
+]
+},
+"source": "harleyquinn_voicejubilee_99999999_P",
+"category": "audio",
+"output": "harleyquinn_voicejubilee_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1064001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1064001.bnk",
+"blob": "4efcaaa0626d7279.bsdiff",
+"sha256": "203eca1dd45a13ab1a5565164dd99f379186c9be1e90ada942b9bf7cace7b5b4",
+"size": 25698024
+}
+]
+}
+}
+}

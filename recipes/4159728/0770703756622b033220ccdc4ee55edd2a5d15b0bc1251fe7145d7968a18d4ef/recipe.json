@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "6796",
+"archive": "6796-17128-Adam Warlock MCU Movie song-6796-1-0-1771468006.zip",
+"archive_sha256": "0770703756622b033220ccdc4ee55edd2a5d15b0bc1251fe7145d7968a18d4ef",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"AdamWarlockMCUsong_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"AdamWarlockMCUsong_9999999_P.pak"
+]
+},
+"source": "AdamWarlockMCUsong_9999999_P",
+"category": "audio",
+"output": "AdamWarlockMCUsong_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1046001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1046001.bnk",
+"blob": "a04809139be79404.bsdiff",
+"sha256": "56e3dc558acc89329730e81551350afe58fd5e485a01b569bf302b369b2b0a62",
+"size": 12480911
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

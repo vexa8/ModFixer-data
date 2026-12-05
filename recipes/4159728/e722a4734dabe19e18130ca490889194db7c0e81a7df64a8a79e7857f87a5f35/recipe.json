@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "2550",
+"archive": "2550-5968-Wolverine Jumpscare-2550-1-0-0-1742528005.zip",
+"archive_sha256": "e722a4734dabe19e18130ca490889194db7c0e81a7df64a8a79e7857f87a5f35",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Wolverine_Jumpscare_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Wolverine Jumpscare_9999999_P.pak"
+]
+},
+"source": "Wolverine Jumpscare_9999999_P",
+"category": "audio",
+"output": "Wolverine_Jumpscare_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1049001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1049001.bnk",
+"blob": "007a107c6a0fbeb8.bsdiff",
+"sha256": "11639dd4b8311444d2e9c3612eaca7c4cc5bae471537a13f5f81ce7c1cfe64c2",
+"size": 3229658
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

@@ -1,0 +1,103 @@
+{
+"format": 2,
+"mod": "8988",
+"archive": "8988-22743-MVP Daredevil (Both)-8988-1-1779483436.zip",
+"archive_sha256": "917e4d3df71a372f21ab1ef5616d3e76e83dd64ad7a0f64a4d54b84f16a98e93",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"DD_MVP_Nending_v1_akada_Fixed_Files_9999999_P.pak",
+"DD_MVP_Nopening_v1_akada_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DD_MVP_Nending_v1_akada_9999999_P.pak"
+]
+},
+"source": "DD_MVP_Nending_v1_akada_9999999_P",
+"category": "audio",
+"output": "DD_MVP_Nending_v1_akada_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/A MOMAZOS KRIS.png",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/A MOMAZOS KRIS.png",
+"sha256": "236eaa41ca5c298f0014c2a1ee10e38645a9928e3b2fb0ad242aa400ec6a316a"
+},
+{
+"file": "Marvel/Content/WwiseAudio/A poor watermark.txt",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/A poor watermark.txt",
+"sha256": "e853fa1f070936f885f06de8e973ca3541002980d5bcaa22aea24637d721e79f"
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1055502.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1055502.bnk",
+"sha256": "c398b6c75c8e88df7ea7587210de0d9bdbe633bab48dc276012a61e3fa442a49"
+},
+{
+"file": "Marvel/Content/WwiseAudio/Media/75/751936515.wem",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/Media/75/751936515.wem",
+"sha256": "4b5d853b4fb113e3592d69ca844e16a6791dc8dbd7fa4cc79e9337d2c035a099"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+},
+"v1": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DD_MVP_Nopening_v1_akada_9999999_P.pak"
+]
+},
+"source": "DD_MVP_Nopening_v1_akada_9999999_P",
+"category": "audio",
+"output": "DD_MVP_Nopening_v1_akada_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/A MOMAZOS KRIS.png",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/A MOMAZOS KRIS.png",
+"sha256": "236eaa41ca5c298f0014c2a1ee10e38645a9928e3b2fb0ad242aa400ec6a316a"
+},
+{
+"file": "Marvel/Content/WwiseAudio/A poor watermark.txt",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/A poor watermark.txt",
+"sha256": "e853fa1f070936f885f06de8e973ca3541002980d5bcaa22aea24637d721e79f"
+},
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1055502.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1055502.bnk",
+"sha256": "f3e21bfb44ba37b8718a37e06b1ad1b2252e99dd1d6a49160f762a6342aaea3c"
+},
+{
+"file": "Marvel/Content/WwiseAudio/Media/75/751936515.wem",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/Media/75/751936515.wem",
+"sha256": "c3da90887d1b5e834da3c9273c61877ea259146859258dfd72877cb5973ffe9a"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

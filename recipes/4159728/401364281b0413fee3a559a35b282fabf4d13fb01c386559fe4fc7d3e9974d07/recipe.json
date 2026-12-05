@@ -1,0 +1,93 @@
+{
+ "format": 2,
+ "mod": "71",
+ "archive": "71-7458-S2 Update - Spidergirl-71-1-6-1747441826.zip",
+ "archive_sha256": "401364281b0413fee3a559a35b282fabf4d13fb01c386559fe4fc7d3e9974d07",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "S2_J_Spidergirl_Fixed_9999999_P.pak",
+  "S2_J_Spidergirl_Fixed_9999999_P.ucas",
+  "S2_J_Spidergirl_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "S2_J_Spidergirl_9999999_P.utoc",
+     "S2_J_Spidergirl_9999999_P.ucas",
+     "S2_J_Spidergirl_9999999_P.pak"
+    ]
+   },
+   "source": "S2_J_Spidergirl_9999999_P",
+   "category": "mesh+anim",
+   "output": "S2_J_Spidergirl_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/GamePhys.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/GamePhys.uasset",
+     "blob": "58644a9458e95079.bsdiff",
+     "sha256": "bfc6a47434bc92d3ab8ac9781e9e7fb2ca727d700fb12e3249e9c5190f5b0b8b",
+     "size": 11787
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/GamePhys.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/GamePhys.uexp",
+     "sha256": "f0dfa821282837f20b5787e3de4d66f1fd11c0c6a92c1d8b5cef89c174aa4bdf"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/LobbyPhys.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/LobbyPhys.uasset",
+     "blob": "b8901cc434be74d7.bsdiff",
+     "sha256": "a502f936d0d7f49cce63f208afdb35992502dca5cbcbf1073de9dd70c337b333",
+     "size": 11804
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/LobbyPhys.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/LobbyPhys.uexp",
+     "sha256": "dfa20013335e7ddca6a382f53ae621197eda6fbc97e9075f280971aef9be7bb9"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uasset",
+     "blob": "52dd9c0296a84f0f.bsdiff",
+     "sha256": "a47c9ba832a270a17285be6884aad8b46867bc62182905db30a5358ebbbe7c64",
+     "size": 21020
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001.uexp",
+     "sha256": "b232192bdf45968a0a6dd7bf1a4689c6362459c8e3bfafd568d5fb3703184dd0"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uasset",
+     "blob": "e2621d19837c78ed.bsdiff",
+     "sha256": "e58b7373a1f3e7600f5f2e12883fbcb91bc52f41166fd2f4aa8ec691c505b321",
+     "size": 21262
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036001/Meshes/SK_1036_1036001_Lobby.uexp",
+     "sha256": "8f7d4effaa39aa14974af82edc7ef99d6d6db196783d68cc853a268ebabd52c1"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

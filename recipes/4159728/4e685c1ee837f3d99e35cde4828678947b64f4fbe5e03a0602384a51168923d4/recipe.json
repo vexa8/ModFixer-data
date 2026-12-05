@@ -1,0 +1,48 @@
+{
+"format": 2,
+"mod": "3805",
+"archive": "3805-9237-UMvC3 Ranking Announcer-3805-1-0-1753575689.zip",
+"archive_sha256": "4e685c1ee837f3d99e35cde4828678947b64f4fbe5e03a0602384a51168923d4",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"UMvC3_Ranking_Announcer_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"UMvC3_Ranking_Announcer\\UMvC3_Ranking_Announcer_9999999_P.pak"
+]
+},
+"source": "UMvC3_Ranking_Announcer_9999999_P",
+"category": "audio",
+"output": "UMvC3_Ranking_Announcer_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "d5da7619b9fa4490236d85d197d4224b81903f2f6e26be97eab216b12ddd5bae"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "ea283b477d151f3a1051417f2ea0ecc893930e79fde0e79e8affe5a64b0ef18b",
+"size": 3795200
+},
+{
+"file": "UMvC3_Ranking_Announcer_9999999_P.pak",
+"op": "same",
+"from": "UMvC3_Ranking_Announcer_9999999_P.pak",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

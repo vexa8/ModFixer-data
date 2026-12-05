@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4548",
+"archive": "4548-11220-MrFBenderAudio.1.0.zip-4548-1-0-1760243450.zip",
+"archive_sha256": "3b12d1394025a4de1ab99317897d11e2636a5208d49a42b5df325ca6f59c88e3",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"MrFBenderAudio_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"MrFBenderAudio_9999999_P.pak"
+]
+},
+"source": "MrFBenderAudio_9999999_P",
+"category": "audio",
+"output": "MrFBenderAudio_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1040001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1040001.bnk",
+"blob": "b72ab5b159429fca.bsdiff",
+"sha256": "cbc682a3512c74ef1628a44182d9fe5758e49f914470a38e3fc0384de5542403",
+"size": 16313397
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

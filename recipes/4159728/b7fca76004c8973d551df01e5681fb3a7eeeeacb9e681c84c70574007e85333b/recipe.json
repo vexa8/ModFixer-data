@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4296",
+"archive": "4296-10519-Angela's Malenia voice-4296-1-1-1757848155.zip",
+"archive_sha256": "b7fca76004c8973d551df01e5681fb3a7eeeeacb9e681c84c70574007e85333b",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Malenia_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Malenia_9999999_P.pak"
+]
+},
+"source": "Malenia_9999999_P",
+"category": "audio",
+"output": "Malenia_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1056001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1056001.bnk",
+"blob": "3628ca2bc8f1d134.bsdiff",
+"sha256": "395d09aa0a77a8eb85dc8aa095c257f0ebe2edff62a0fe1eae3eebe734862066",
+"size": 21421682
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

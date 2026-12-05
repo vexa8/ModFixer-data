@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "279",
+"archive": "279-505-MASSIVEGalactaVO-279-1-0-1735165254.7z",
+"archive_sha256": "402085d2b87ebb40547b30d1c12f6cbff23c03bddf73796652564b0d204d319d",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"MassiveGalactaVo_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"MassiveGalactaVo.pak"
+]
+},
+"source": "MassiveGalactaVo",
+"category": "audio",
+"output": "MassiveGalactaVo_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "90ccf3e1246623c7d2d8041cdb02703a0ec569389025a99684ecb997c57b161a",
+"size": 7700304
+}
+]
+}
+}
+}

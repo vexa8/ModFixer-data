@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "12817",
+"archive": "12817-34188-DancePool2000 9999999 P 12817 1 2026-09-11T20-18Z iB7AW4ehH.zip",
+"archive_sha256": "ac1c3aec59a29473be80a473c05ee6ab95250e239eba3a16fd61728501d05138",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"DancePool2000_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DancePool2000_9999999_P.pak"
+]
+},
+"source": "DancePool2000_9999999_P",
+"category": "audio",
+"output": "DancePool2000_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1057001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1057001.bnk",
+"blob": "123bda7ee14886e5.bsdiff",
+"sha256": "08ce6034a773c3620cc0f2c5570736376931ba0c50642c34ea4f516288581297",
+"size": 79373982
+}
+]
+}
+}
+}

@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4254",
+"archive": "4254-10377-MantisGoToSleepSporeSlumber File-4254-1-0-1757281551.rar",
+"archive_sha256": "4317d3b46378e8578106ccd4b86d4a81d629a096e4c653db2a3c2f957b0d13fe",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"MantisGoToSleepSporeSlumber_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"MantisGoToSleepSporeSlumber_9999999_P.pak"
+]
+},
+"source": "MantisGoToSleepSporeSlumber_9999999_P",
+"category": "audio",
+"output": "MantisGoToSleepSporeSlumber_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1020001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1020001.bnk",
+"blob": "660717c8d8a59304.bsdiff",
+"sha256": "a0b32a94bec481b344401cb99afbc473c1b1f5b5d0d1e95a88f912084b6e4216",
+"size": 2176050
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

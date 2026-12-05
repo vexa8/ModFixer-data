@@ -1,0 +1,97 @@
+{
+ "format": 2,
+ "mod": "8603",
+ "archive": "8603-22571-Himecut Esu-8603-3-1779326205.zip",
+ "archive_sha256": "3463f30eb5e91c7dd566100a893bc620f271c854e60720a3c97da6399ec143bb",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "_VV_HimeCut_Esu_Fixed_9999999_P.pak",
+  "_VV_HimeCut_Esu_Fixed_9999999_P.ucas",
+  "_VV_HimeCut_Esu_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "!VV_HimeCut_Esu_9999999_P.utoc",
+     "!VV_HimeCut_Esu_9999999_P.ucas",
+     "!VV_HimeCut_Esu_9999999_P.pak"
+    ]
+   },
+   "source": "!VV_HimeCut_Esu_9999999_P",
+   "category": "mesh+anim",
+   "output": "_VV_HimeCut_Esu_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050305/Lobby_Post_1050305_Physics.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050305/Lobby_Post_1050305_Physics.uasset",
+     "blob": "64361ae514360af4.bsdiff",
+     "sha256": "cc2c772b0d204126141243aa6efbdc73ab3be91f39d8ddac5216f9b3bbcd6a3f",
+     "size": 14317
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050305/Lobby_Post_1050305_Physics.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050305/Lobby_Post_1050305_Physics.uexp",
+     "sha256": "88a29882c7adc3a23b41692d1d1e3e063343020a4a34bfc87ab328a18463308b"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050305/Meshes/SK_1050_1050305.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050305/Meshes/SK_1050_1050305.uasset",
+     "blob": "a0dcef93b81b22ad.bsdiff",
+     "sha256": "0cab315c4448f94c42693afbb5382509eba872c6959ae9f5634f40eaf7bfc4d4",
+     "size": 29609
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050305/Meshes/SK_1050_1050305.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050305/Meshes/SK_1050_1050305.uexp",
+     "blob": "ae0f9bb7e7e271b2.bsdiff",
+     "sha256": "1b1c86b0a698e332a643292e5146977207c278e6794ed2d5e4ceb260c1e04ad3",
+     "size": 5832192
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050305/Meshes/SK_1050_1050305_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050305/Meshes/SK_1050_1050305_Lobby.uasset",
+     "blob": "63e0bd0212ec4d3c.bsdiff",
+     "sha256": "27d20003f3b9f76fdcef62720e494f4f15028598a64a47d21e7fcdcb1d3d48ad",
+     "size": 30310
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050305/Meshes/SK_1050_1050305_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050305/Meshes/SK_1050_1050305_Lobby.uexp",
+     "blob": "1b2528e41b84c6ad.bsdiff",
+     "sha256": "854e39b33ab0b65b413ce77a232d44ad574dbe94290528906c0de3030d9849a6",
+     "size": 6248411
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050305/Post_1050305_Physics.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050305/Post_1050305_Physics.uasset",
+     "blob": "8efc0c52e0b8da0c.bsdiff",
+     "sha256": "ff07a2c622c781249d0cf91cd76ea171cd3b0721954f8eea86f0ecba80f9bdcd",
+     "size": 14275
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050305/Post_1050305_Physics.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050305/Post_1050305_Physics.uexp",
+     "sha256": "a687bbe73e3d0625bbad099b5238764176d0b90c13286e182f71ee0ef1fdf43c"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

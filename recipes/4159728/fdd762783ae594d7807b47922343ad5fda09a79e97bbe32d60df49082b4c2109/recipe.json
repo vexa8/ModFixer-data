@@ -1,0 +1,151 @@
+{
+ "format": 2,
+ "mod": "1176",
+ "archive": "1176-7812-Kratos With Axe-1176-1-1748194285.zip",
+ "archive_sha256": "fdd762783ae594d7807b47922343ad5fda09a79e97bbe32d60df49082b4c2109",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "Kratos_Fixed_9999999_P.pak",
+  "Kratos_Fixed_9999999_P.ucas",
+  "Kratos_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Kratos_9999999_P.utoc",
+     "Kratos_9999999_P.ucas",
+     "Kratos_9999999_P.pak"
+    ]
+   },
+   "source": "Kratos_9999999_P",
+   "category": "texture+material+mesh",
+   "output": "Kratos_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Materials/Kratos_Material_inst.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Materials/Kratos_Material_inst.uasset",
+     "blob": "6f00a569d354222d.bsdiff",
+     "sha256": "e6be841ce13942ae31d19d3f4ead1e751fc74b930ccc1349b8565c137e02e17e",
+     "size": 2161
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Materials/Kratos_Material_inst.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Materials/Kratos_Material_inst.uexp",
+     "sha256": "30d182bb4e13e8c8d1b6cd20ad9e12bb542c02ea090a4b5f18980a1f910dd122"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001.uasset",
+     "blob": "f3ed272bc498dbf8.bsdiff",
+     "sha256": "22797fee34bb17906ed0119282112ea4412a3025f8b0491a559d986f3964800a",
+     "size": 13068
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001.uexp",
+     "sha256": "7e7158bfaf2a817e084de478e024f6ef05312dff92eca309d93d981b9485a19e"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_a.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_a.uasset",
+     "sha256": "ac8bb0c45d12ae26b1fc7c1d4b8837591cc7a105ad4dc1a53e6fbd5351f69d1c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_a.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_a.uexp",
+     "sha256": "38c3a375a5d8a01b08b19f8f925333a4434823f43a1fd16923009ded7bb99a75"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_m.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_m.uasset",
+     "sha256": "c6461378cfaefeaec5123b090189bc21e45dbabf1bae64154ebc9c6532a0a2f6"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_m.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_m.uexp",
+     "sha256": "2a46b82a4a7939c39ebe7bf4fb53bd97ae70fc4040f4fe35d02b317e127a2df0"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_n.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_n.uasset",
+     "sha256": "d4d23862b6f8e2c5fa2a73f885454c3e8750e148626fd0d957bca6cb85a8933a"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_n.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Textures/Atlas_n.uexp",
+     "sha256": "8e63e1e41a37165e017a010269e32dc2a3440de8c111ea747c7f449028d2c42f"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Materials/LeviathanAxe_inst.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Materials/LeviathanAxe_inst.uasset",
+     "blob": "3cd89ae1abece043.bsdiff",
+     "sha256": "c34d73e82ddda570f62aeff15ba06bea7d61acaa01cef33f86fae946594c53e0",
+     "size": 2260
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Materials/LeviathanAxe_inst.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Materials/LeviathanAxe_inst.uexp",
+     "sha256": "770f6c8bb6daf277555a8f8e4fda684658ca3a44f4d08d420db0c2f4566911c3"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_a.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_a.uasset",
+     "sha256": "dabb2d73e089660ca13748baae10a6ba131908d98230e417ef1137910af1d002"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_a.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_a.uexp",
+     "sha256": "bac267eaed03a183caef826cf40dfbc3784a79f39cd90811405984e69c1d6053"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_e.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_e.uasset",
+     "sha256": "40b2b4eadefc2b723d2384250541f3902190bf45e868387f6da41194fae7bbed"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_e.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_e.uexp",
+     "sha256": "a4a0b8512568dfc6ee2823ef49a92d291e6c567a666887aba51ef04a0eea9578"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_orm.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_orm.uasset",
+     "sha256": "7ee25927c5715e8bf5108724794a32fd861f09ba7b654ed0a2df45d3f21ca397"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_orm.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Textures/LeviathanAxe_orm.uexp",
+     "sha256": "054b29cd0b31498ac63d142e5109a4ae2dfbd49f5b071be2fa51372277bcf19c"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

@@ -1,0 +1,668 @@
+{
+"format": 2,
+"mod": "11784",
+"archive": "11784-33258-Sunset Spark - Summer Jubilee 11784 1.0.1 2026-09-04T18-48Z iB7AW4RIG.zip",
+"archive_sha256": "23e0eafac2c96110b35da9a9705c4a4312e924bc8dc7f7cfacd6872a280f4582",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"frxgglesSunsetSparkSummerJubilee_Fixed_9999999_P.pak",
+"frxgglesSunsetSparkSummerJubilee_Fixed_9999999_P.ucas",
+"frxgglesSunsetSparkSummerJubilee_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"frxgglesSunsetSparkSummerJubilee_9999999_P.utoc",
+"frxgglesSunsetSparkSummerJubilee_9999999_P.ucas",
+"frxgglesSunsetSparkSummerJubilee_9999999_P.pak"
+]
+},
+"source": "frxgglesSunsetSparkSummerJubilee_9999999_P",
+"category": "other",
+"output": "frxgglesSunsetSparkSummerJubilee_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Materials/Lobby/MI_1064001_Equip_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Materials/Lobby/MI_1064001_Equip_02.uasset",
+"blob": "58997bdb6defbabe.bsdiff",
+"sha256": "a0c26ffcc37fe99abdf75c0c81dbda5a87361575f5db52b4d4ac093e431c538d",
+"size": 2642
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Materials/Lobby/MI_1064001_Equip_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Materials/Lobby/MI_1064001_Equip_02.uexp",
+"sha256": "3b78b0a60cafc2b08015f38cb1094f1b1fa664108eefeaa196e7165cb5b23a01"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Materials/MI_1064001_Equip_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Materials/MI_1064001_Equip_02.uasset",
+"blob": "95294921be1040b2.bsdiff",
+"sha256": "2c40926c4d683546205f326cd945b42e1d3ebf994e56397a0d8c8080698ff475",
+"size": 2460
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Materials/MI_1064001_Equip_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Materials/MI_1064001_Equip_02.uexp",
+"sha256": "88fddc534d887826c7fdcfa4ba14811afb7a843de0e0699c473e525024a70cc5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/hairPhysics.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/hairPhysics.uasset",
+"sha256": "0213b4d13e5ae693bbb7bbaea296b3d3f0a772ba06fed012cbfbbd322f0a6d45"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/hairPhysics.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/hairPhysics.uexp",
+"sha256": "d0bf1b2d77eef5ed16152cb2357c3ec8c782d0b74bdc98982a439699598ddf0d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/hairPhysicsLobby.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/hairPhysicsLobby.uasset",
+"sha256": "f4cc463a4446521b594cc600c4046c9dcf7d08e9ecc81b622829852ea18cae99"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/hairPhysicsLobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/hairPhysicsLobby.uexp",
+"sha256": "c16fa69870c494f4e6e6bbb6223cb0c491a0a62937db153dbd6d34e28c18b587"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001.uasset",
+"blob": "4ff340667d6bc0bf.bsdiff",
+"sha256": "10634977c1402e651e093f9fe548b4ceb1143c2f3e2a8a83022e03730a92c742",
+"size": 16696
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001.uexp",
+"sha256": "ed41b09b2edb161d06b820c5c74437e01cbbf8c67b68e208b958aecb94db44ec"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001_Lobby.uasset",
+"blob": "4e2789e95812da3f.bsdiff",
+"sha256": "b5e9ee402ef34e14acb700eedff9ee3f02a227b9171e740c3fcbb2d0ddc5fd0d",
+"size": 21042
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001_Lobby.uexp",
+"sha256": "f40e00cf34ea859bcbc43d389f86e06df4cc05d91086976741c8c4fe2c1f57af"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/Skeleton/SK_1064_1064001_Lobby_Skeleton.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/Skeleton/SK_1064_1064001_Lobby_Skeleton.uasset",
+"sha256": "81f21a29958462f9f381176a29d198898509cc287bd2fd93e9503e288f2201cd"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/Skeleton/SK_1064_1064001_Lobby_Skeleton.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/Skeleton/SK_1064_1064001_Lobby_Skeleton.uexp",
+"sha256": "2bef192ecabee7fd10a9be7da476d8c24f216f36e19c8bd32d8eefd25f85a78f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/Skeleton/SK_1064_1064001_Skeleton.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/Skeleton/SK_1064_1064001_Skeleton.uasset",
+"sha256": "fe15e2502b621ff3593c466a6175cf1bd504415e02092be4571b44eeb5270cdb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/Skeleton/SK_1064_1064001_Skeleton.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/Skeleton/SK_1064_1064001_Skeleton.uexp",
+"sha256": "8456706abcf989c0185db3ff127997c2c0359284ae6fd590dca9273c7160b5e6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_D.uasset",
+"sha256": "1f807eb852405ca9951736cf052de624e882bf4349a0cd7cd35848712da99141"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_D.uexp",
+"sha256": "5ea00228cea6c72f84e7437a86fd8aece642327cde00da9292d26af961bc0a58"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_N.uasset",
+"sha256": "22ce155bd595a1e82d34139a303d5cbf401d9da42e8a623f70cac3f73f73e35c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_N.uexp",
+"sha256": "d294a7956f22f970a108063dff2d552679dccc268185bc79443cb8a84714ca8c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_ORM.uasset",
+"sha256": "ae19bd1eaf997f9cdca51dc8af68e336af9b0e58987efec52cdfd7483c9e69c5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_ORM.uexp",
+"sha256": "4cef23987eb96d2274f25435e36065193573f47edc572e688fe0983401e1e375"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_S.uasset",
+"sha256": "f30435c69805f9b5393b20254945ed12c6d3078dd3bf2af6d5a0db707fcee856"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Body_S.uexp",
+"sha256": "cd931b856fe4a1df6b0b96b415b22ccd78978960ad03d74e2ef1a65573dc6cc4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_D.uasset",
+"sha256": "b92df3e7864617813148154a11421580474d835d2328814939c03514c16820a4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_D.uexp",
+"sha256": "69f3ba87030b8f44439955569c5e5b468c03f9040875c33bedf5b9d1dc9d5fb8"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_N.uasset",
+"sha256": "f5061109191535ca73a954e12c2cd0a8dd1ade7b0a1dc4513906ff6e3da21ae8"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_N.uexp",
+"sha256": "9c3c774872d758b532a77ab88e7e9ce813504431fd15f0577a45b3b992e3263a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_ORM.uasset",
+"sha256": "2587ec82cfd05f794fcf267d3e580520d004d0d5e235dd79420416d561d23711"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_ORM.uexp",
+"sha256": "302e2231a8d0de6bcbff46db416ff547c622ac2326b8a814615c66c8351efbb1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_S.uasset",
+"sha256": "b6597009f9f75dcffed7b42d6b3307f56f0b6e51cb9cdfbbceb2c3918f02417c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_01_S.uexp",
+"sha256": "a34f9271fd856388333eea8ed22190256abfc11bfbdd6006c1a1747b763f2b86"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_D.uasset",
+"sha256": "6d3aad7c2bc5ec07226fc1cbcaf8d2cfbfbc5d029d6037d57c63fd663b701501"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_D.uexp",
+"sha256": "3bdab4ee05084eaa5c753bc2373d3ff3ca9da66570af23db7b40cf6264b58ff1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_M.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_M.uasset",
+"sha256": "d4e7b5e2b4f8056a8a2a385d4e27e43904fdf5d0aaabf085307ef0cdcd15231e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_M.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_M.uexp",
+"sha256": "870f1befc5717f0b1128a15706ae556dff826b78590aea2e7694c736edd343ae"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_N.uasset",
+"sha256": "0813b5417962202c8dd3e389698d561aba66c2757fd805f1ff86e8dcd6ba6495"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_N.uexp",
+"sha256": "cfd927215d365740b8d416b52021c369a0bae3a28cfd42e991203d2751bdc130"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_ORM.uasset",
+"sha256": "e55be9a6f0babacf6be505fb364fec4fbc690bfada3ab1fe25e4e9b9d5e5e662"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_ORM.uexp",
+"sha256": "e17858cce435942eda9c9601a056b60726cee8570fd53f050fd84656fb4cf2c5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_S.uasset",
+"sha256": "c934e76d255bb00577f12ea0bb0a0cd31469a103a9c146d8fcec9bdb28f12ad1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_02_S.uexp",
+"sha256": "a34f9271fd856388333eea8ed22190256abfc11bfbdd6006c1a1747b763f2b86"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_D.uasset",
+"sha256": "9962c70fa5a3675af0472e5d140594b5117dac97519c7e7d286837859747096f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_D.uexp",
+"sha256": "df6c1269387f4bba0e816efbc20bdefa88791a95bf9e885f6ca4b8cb45e839b6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_N.uasset",
+"sha256": "311eb14141af3144cf653c72532f16ea4f3a4dc61771a84137ed0f6fcab47923"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_N.uexp",
+"sha256": "d81bd166a4ad23eed2261c3aea75c0b33337989279658d99d7364bc1ee5ac41f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_ORM.uasset",
+"sha256": "7de5ea0d0c7e8a0f9f1a58c2b9ef333e05e4129f131714ec6255c7ef2f67dc07"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_ORM.uexp",
+"sha256": "09861fbed304775828c78d6acb8271efdcfbd499f8474d623c2901332ca6bb91"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_S.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_S.uasset",
+"sha256": "08bd6b4ac143b2fe2b4e5c4c8236039464f2edc9a2c659826197e6ec6ec62c53"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_S.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Equip_03_S.uexp",
+"sha256": "a34f9271fd856388333eea8ed22190256abfc11bfbdd6006c1a1747b763f2b86"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Hair_AO.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Hair_AO.uasset",
+"sha256": "b01feac0ab290dbabe2cdd7317b6301028f6ee7569ffeb918bfd798199817800"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Hair_AO.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Hair_AO.uexp",
+"sha256": "289b33515a8c98796dcae444b2c8d8f3e8f32de2279ee186cffcc357d9dc2f20"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_D.uasset",
+"sha256": "b6eb878ef7d338f3e6a33c362a4d8d04f9b498bfce927d559b27650d3b631b9e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_D.uexp",
+"sha256": "bd5d88c0679f9080e021be24c73e1977070c67dabd333f6654138be8807d4317"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_N.uasset",
+"sha256": "097713cc82f3b33ea124d718789d3cd8160192ab1abf6ad2aeaead710e88328e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_N.uexp",
+"sha256": "be4be61c1c784c4b0b7a86fad2bdea3aff7cf5355c774f2e26c348dccc487e41"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_ORM.uasset",
+"sha256": "4fecccc8c33c9269b5e21d8887fe37c97bc13014f06d481195045b9ff2d90739"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064001/Textures/T_1064001_Head_ORM.uexp",
+"sha256": "98ac49dc1aeb805b1a2168773b14e433aceb8bc9ea3db0d597f13ac4e4972fbe"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_01.uasset",
+"blob": "a36308334ec727ec.bsdiff",
+"sha256": "567a54dcd9bb649e28204c1a67fef45e478fd1e5cb28d0d71ffcbd63ac69467b",
+"size": 2825
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_01.uexp",
+"sha256": "a7afefce1d3d788ca626127fe7162b1311581680aaadc0d0f8bdbbaa5403f56b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_02.uasset",
+"blob": "84afa37f95d6e6b0.bsdiff",
+"sha256": "59e0a453c4c4379a0879afb74146a7d315433e0458c669c85ac87e056823e0aa",
+"size": 2575
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_02.uexp",
+"sha256": "910a1b90dfbe1808265b7142e9cd4bdb3612808afdee31f7f4f1650442c34a3a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_03.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_03.uasset",
+"blob": "7beb8eb9c5d43815.bsdiff",
+"sha256": "d8ac105b798d49c7fdd4cccb053cd7ad2e2bb86721401753504a295f31012919",
+"size": 2825
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_03.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/Lobby/MI_1064100_Equip_03.uexp",
+"sha256": "a7afefce1d3d788ca626127fe7162b1311581680aaadc0d0f8bdbbaa5403f56b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_01.uasset",
+"blob": "faab16b0d7c71fb8.bsdiff",
+"sha256": "2f4030cfd68c6d5b9bf55c492a670762a75484834d326ed2871271279018b654",
+"size": 2620
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_01.uexp",
+"sha256": "9d8d615e1c65a7b9372f7f23cdf2762a4aaaea1912ab26bd6e6928fdbf7b66f6"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_02.uasset",
+"blob": "13a8df062ff1a8dc.bsdiff",
+"sha256": "d58ac17ca6b94d6c2034d49d74ec7166b2a7ae143c5311feaa5daf3cda494b95",
+"size": 2460
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_02.uexp",
+"sha256": "fe83cf52fad84ec096ae67e832648c41c7e719492ab6d3c195221ba0223090b7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_03.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_03.uasset",
+"blob": "bf59910c0733ccdc.bsdiff",
+"sha256": "c6fe79347a406f23cf1c3e3476f84e17f00b5902af96a2c926e08b0d4d2591bb",
+"size": 2449
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_03.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Materials/MI_1064100_Equip_03.uexp",
+"sha256": "f9eef03bb3719d232ca44481ba5363d5b41f5963fcefdd74c64298f557b02fcd"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_01_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_01_D.uasset",
+"sha256": "4d9c02f951ebed4ca692149da80f657a145dc8445149ece1eecdf90438dd1eec"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_01_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_01_D.uexp",
+"sha256": "52767e1c63dd32f497c760ccf0b7afd332613fc0be4a7d9db85105d26d63428c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_02_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_02_D.uasset",
+"sha256": "f76f9cfbfe9b1e69a38e6a481fe15838a3ea7def522178993bf91d0b9ccd44c0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_02_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_02_D.uexp",
+"sha256": "c5ddbf02f44c430a914f3d0651146440c1cceea6cd2e9016e2910331e2d7c249"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_03_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_03_D.uasset",
+"sha256": "b2ed1d1f6b4643e557ea3dc7e4af3f1742a4f871065b8550b17f73015a7beb42"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_03_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064100/Textures/T_1064100_Equip_03_D.uexp",
+"sha256": "e299d32836726d7bcb7fb3b66e3478c5d0a59e2877cd7f42257df2e528725b48"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Body.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Body.uasset",
+"blob": "f7935233317368df.bsdiff",
+"sha256": "7dae9350d5650be2839919266013aa3d46c2c82bcbd98d2735b4f8cea409685c",
+"size": 1258
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Body.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Body.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_01.uasset",
+"blob": "661e9c70476f779b.bsdiff",
+"sha256": "a15976ac86d74724b039def4b5d7047f5302c74282e1dcfbfa8004c4a5055a37",
+"size": 2821
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_01.uexp",
+"sha256": "a7afefce1d3d788ca626127fe7162b1311581680aaadc0d0f8bdbbaa5403f56b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_02.uasset",
+"blob": "826e2f9b1072b101.bsdiff",
+"sha256": "2cd723803d6e9a4d822c590721bdb81d88b7580a0ebb2c124f146e910eb9075f",
+"size": 2575
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_02.uexp",
+"sha256": "8a2d7a446c64da8d9cc389033dbf70c0005420110e42d518c2398f2ef3c5a28d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_03.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_03.uasset",
+"blob": "a6ae53701976406d.bsdiff",
+"sha256": "bd474bb1a4d2562b678cd396ad82eac68568bff56d7a9169d8175367d967b2e7",
+"size": 2825
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_03.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/Lobby/MI_1064101_Equip_03.uexp",
+"sha256": "a7afefce1d3d788ca626127fe7162b1311581680aaadc0d0f8bdbbaa5403f56b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Body.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Body.uasset",
+"blob": "cb1e6133fc12ff55.bsdiff",
+"sha256": "493299031471f34eff34f17987c1609064cc7305723302e235a20b2739ae7fc2",
+"size": 1240
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Body.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Body.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_01.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_01.uasset",
+"blob": "7017bf588b9d4294.bsdiff",
+"sha256": "c6dfcc6a222e4a49ac993fb9e003878115097e5c3af8e3eb6749a4a5d1c3a396",
+"size": 2445
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_01.uexp",
+"sha256": "63b112967aab51688b96de1bd430c11f5ec3ad737759e473a958de49f21f0b2e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_02.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_02.uasset",
+"blob": "5a89a2b3210c55fb.bsdiff",
+"sha256": "e60fd339bc0198033a9ea2b349beb99f6124892a39f9a8380c1bdfd115f6864b",
+"size": 2460
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_02.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_02.uexp",
+"sha256": "fedc520d341cee71862883c0f92776e4b50547b00eea3273d02823de2908ab45"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_03.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_03.uasset",
+"blob": "a9967a039482f5e1.bsdiff",
+"sha256": "a445f874cc05ae2e90113e055bdd08168152a19176c34872eaf157641a1895fc",
+"size": 1878
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_03.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Materials/MI_1064101_Equip_03.uexp",
+"sha256": "f6731ebfb7c14839b81ab8c01a4fa1302474e65a342fed0ff288e34ea65f5d13"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_01.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_01.uasset",
+"sha256": "1bee3bba69780a4ec103a0d15db7a19c95d968955d906cc21f8fbe4d24447e94"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_01.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_01.uexp",
+"sha256": "68a37b6032d578f6711527d55b0325abd8aceee5bd72aa63a6831f3ec44a2694"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_02_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_02_D.uasset",
+"sha256": "eae6c52db08412b3837f46d6609f16ffcee575887613cc809d6d1879dc75b598"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_02_D.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_02_D.ubulk",
+"sha256": "9fde485e4d7f85dc725feb854825861a712e9cb023743d5e2b034976dc8e87ba"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_02_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_02_D.uexp",
+"sha256": "477a83251a1c0b671b8d5341aab24f48c7f4d6f3e6de7014e58c242e5fa4bc0e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_03_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_03_D.uasset",
+"sha256": "77aecee6233f63bf176a24ef494069178609f61f79cb354b9c35399418c4d49e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_03_D.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_03_D.ubulk",
+"sha256": "0a96758f77cd6850ae0ba91db502aa22c5347387002cd39bf655b070c2dd25ca"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_03_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1064/1064101/Textures/T_1064101_Equip_03_D.uexp",
+"sha256": "453f9c7b969ceb9597996ce2cad8a33743602fed2d561c9516a66f9ac0527f82"
+}
+]
+}
+}
+}

@@ -1,0 +1,113 @@
+{
+ "format": 2,
+ "mod": "2695",
+ "archive": "2695-7538-Luna Snow as Hatsune Miku-2695-1-1747618463.rar",
+ "archive_sha256": "81b9f69c217da88011a75f0b1deadc34cbb8b79576426e5c70d87efc942ad40f",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "HatsuneLuna_Fixed_9999999_P.pak",
+  "HatsuneLuna_Fixed_9999999_P.ucas",
+  "HatsuneLuna_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "HatsuneLuna_9999999_P.utoc",
+     "HatsuneLuna_9999999_P.ucas",
+     "HatsuneLuna_9999999_P.pak"
+    ]
+   },
+   "source": "HatsuneLuna_9999999_P",
+   "category": "texture+mesh+material",
+   "output": "HatsuneLuna_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Materials/MI_1031001_Tooth_Inst.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Materials/MI_1031001_Tooth_Inst.uasset",
+     "blob": "1e4f21c47c39bc44.bsdiff",
+     "sha256": "9aa9ad66a69681a617857a0b1154146650b0423eb84d0725ab59a7936755acc7",
+     "size": 2246
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Materials/MI_1031001_Tooth_Inst.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Materials/MI_1031001_Tooth_Inst.uexp",
+     "sha256": "b110e77e30ed9636e59a32625c127545c389a1c741713f8cad6ec6354e7870ae"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001.uasset",
+     "blob": "1a6db51dc8dccf79.bsdiff",
+     "sha256": "7c13582a59f65cf51f78165db6fcc9705f322bafca2b61f5a7f46c5105071efa",
+     "size": 12338
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Meshes/SK_1031_1031001.uexp",
+     "sha256": "3c82fb57ed474cbe3c5983205e02d43c1c90e7a07bcd73b870635c9244f945c0"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/Atlas_00049.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/Atlas_00049.uasset",
+     "sha256": "ceeb3c0cc156dfd2f040c7ebf02cc24de22c5f87a9466920016c6706b0bef2ed"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/Atlas_00049.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/Atlas_00049.ubulk",
+     "sha256": "4b42a2f129f376defc87db2050eca76c1ad69c6fcb7affe55ccd6cc4220a042d"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/Atlas_00049.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/Atlas_00049.uexp",
+     "sha256": "6a68dd51ece7e7cc4413db32ce874f3bcb434af7b760c568a696e18543ad8d90"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/NormalMap.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/NormalMap.uasset",
+     "sha256": "eeef2045eef460c71de467ee17e682764f53ef6bf4d3407ae6b5935c6418b8f8"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/NormalMap.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/NormalMap.uexp",
+     "sha256": "ecacf3018f8c875480135299ae94a763f4630819a963a9931996715609bfc902"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/ORM.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/ORM.uasset",
+     "sha256": "86c97e7827b711840f018d16f75d4f2367a2ea8716ed8f51520b75b37758e2f0"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/ORM.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/ORM.ubulk",
+     "sha256": "52e7a56840fa5648206a72e42bebd37f01d3cf00b4368a1a55759496a4589dff"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/ORM.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/Textures/ORM.uexp",
+     "sha256": "a74aecd1f5af6694861ce60af34f130186a7d1a2fa74c5ab1659e56aeefb9971"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

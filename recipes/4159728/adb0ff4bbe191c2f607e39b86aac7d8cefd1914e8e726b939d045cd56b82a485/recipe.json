@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "2289",
+"archive": "2289-11360-halo killstreak-2289-4-5-1760652624.rar",
+"archive_sha256": "adb0ff4bbe191c2f607e39b86aac7d8cefd1914e8e726b939d045cd56b82a485",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Killstreak_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Killstreak_9999999_P.pak"
+]
+},
+"source": "Killstreak_9999999_P",
+"category": "audio",
+"output": "Killstreak_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"blob": "2ebe3bbd92d05a64.bsdiff",
+"sha256": "42e11f87299773ed53a139f1d6e8b116e4f31e82742610750eca2bad2b641d42",
+"size": 13109058
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_system.bnk",
+"blob": "9f42a371d835aff3.bsdiff",
+"sha256": "adf8809696e2f7c2e8a5848c54441258d17f427047844de32fa8656c9928e7d3",
+"size": 5192512
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

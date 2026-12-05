@@ -1,0 +1,163 @@
+{
+ "format": 2,
+ "mod": "8038",
+ "archive": "8038-21068-ChiikawaPlush-8038-1-2-1777241934.7z",
+ "archive_sha256": "1ac141d67793c2b1ab8d6dd7d6a28f6cd66597756d95c93c158bdeecb1c8423c",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "ChiikawaPlush_Fixed_9999999_P.pak",
+  "ChiikawaPlush_Fixed_9999999_P.ucas",
+  "ChiikawaPlush_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "ChiikawaPlush_9999999_P.utoc",
+     "ChiikawaPlush_9999999_P.ucas",
+     "ChiikawaPlush_9999999_P.pak"
+    ]
+   },
+   "source": "ChiikawaPlush_9999999_P",
+   "category": "material+texture+mesh",
+   "output": "ChiikawaPlush_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/bod.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/bod.uasset",
+     "blob": "7a72442b6a130ffe.bsdiff",
+     "sha256": "94089fcfc760f150cfa1d21ab7f5f8ed5eb98c3149b1919ae665bd385914c555",
+     "size": 2082
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/bod.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/bod.uexp",
+     "sha256": "61f2fdf5355410eb0724ed0e4cec8b2a2a2bf4ae70c56bc27a3d94e97a1fe4bc"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/chain.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/chain.uasset",
+     "blob": "e501c8f251bb7128.bsdiff",
+     "sha256": "3899e7154a5e87c3d542caa22ddb30c6e6d52a8229db7c20ad61f5f1134743fd",
+     "size": 1958
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/chain.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/chain.uexp",
+     "sha256": "cab4f40706a109162a75fd7d3156e1b57e1dd3ec85baf6429c06bbac9ddef773"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/Lobby/bodlob.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/Lobby/bodlob.uasset",
+     "blob": "4bc4c2abae228763.bsdiff",
+     "sha256": "3d3387ab94f7841a591f6008d43fb1a18cfe637898f88d48c32e7f1c2f7fda08",
+     "size": 1959
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/Lobby/bodlob.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/Lobby/bodlob.uexp",
+     "sha256": "4a28fa8a63f7d6b2972712f6fe868ec4a4d0edf53f4a9e2833ad74ff82bdfa34"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/Lobby/chainlob.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/Lobby/chainlob.uasset",
+     "blob": "8ef10adc8dc97a1a.bsdiff",
+     "sha256": "708250ebbb43289fdc101cfe5a686ed7e8dea5ab8d6575242c55203a9b8b29dc",
+     "size": 1985
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/Lobby/chainlob.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Materials/Lobby/chainlob.uexp",
+     "sha256": "b896a5d54f4c5cfdce7878182f1b33d501822a2bb067fa31105e06b80363c9ae"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Meshes/SK_Slot_381050_0001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Meshes/SK_Slot_381050_0001.uasset",
+     "blob": "5de62139b264f10b.bsdiff",
+     "sha256": "50d86ab199e74a88eaab7101ac1f02ecb2e919e2edef5a9a0a8967bf1ef7c655",
+     "size": 4860
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Meshes/SK_Slot_381050_0001.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Meshes/SK_Slot_381050_0001.uexp",
+     "sha256": "80080b9ef8f358eebb8c8c86598cdca21a2fe7430e33b9e300f380d2f80b7be1"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Meshes/SK_Slot_381050_0001_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Meshes/SK_Slot_381050_0001_Lobby.uasset",
+     "blob": "87711efd33d0b173.bsdiff",
+     "sha256": "70456fd1238d99e1635e8b9c3a1f8dca5a79a5b0d396730627d03de5e01e81e6",
+     "size": 4947
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Meshes/SK_Slot_381050_0001_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Meshes/SK_Slot_381050_0001_Lobby.uexp",
+     "sha256": "3f27cf0af3ed8c413e28f531e08b426e9f21ed92d5251ff87509868bd6f1965d"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Textures/cement-texture.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Textures/cement-texture.uasset",
+     "sha256": "0a9bdefcec109f295ebc9e45c9e70d52b705f315436525844d29e390bfc049c3"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Textures/cement-texture.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Textures/cement-texture.uexp",
+     "sha256": "bb4889c2a2be65be2a973b36a9174f905d1e4697cb79e122910e0324a20d0a3d"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Textures/chiikawa_face.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Textures/chiikawa_face.uasset",
+     "sha256": "06311680a8f17201a31456455b4d7bbfab316fe746fdb47c75579f9c3a23397a"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Textures/chiikawa_face.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Textures/chiikawa_face.ubulk",
+     "sha256": "d2a951001ae76170fa0b2d102f54d9b11a7dbfe9298a33dfd2cf2da8856fce89"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Textures/chiikawa_face.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Slots/Accessories/3810500001/Textures/chiikawa_face.uexp",
+     "sha256": "75bb1135a6f4b1b1970a4a27cb1c550d0ec48e4c1add5aed0429cb6b3dbd8c38"
+    },
+    {
+     "file": "Marvel/Content/Marvel/UI/SpineAnimation/Pendant/3810500001/Textures/sp_pendant_3810500001_vx.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/UI/SpineAnimation/Pendant/3810500001/Textures/sp_pendant_3810500001_vx.uasset",
+     "sha256": "d32613c04c81fbc2cbafb3bc4558c441c7ddba6fbaa3fa50e15a54c80e87efaf"
+    },
+    {
+     "file": "Marvel/Content/Marvel/UI/SpineAnimation/Pendant/3810500001/Textures/sp_pendant_3810500001_vx.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/UI/SpineAnimation/Pendant/3810500001/Textures/sp_pendant_3810500001_vx.uexp",
+     "sha256": "fe21083f54af7a6a3c47b8ee8f93767546bda7dca6a075cfe3598aa5b0b79c35"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "format": 2,
+ "mod": "4053",
+ "archive": "4053-9863-Raimi Black Suit-4053-1-0-1755559018.zip",
+ "archive_sha256": "2a3a70b3db7d7085c73af4178e24a34ab995c877fea9f2596f4e31fcf41467f8",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "MusicMVP_Fixed_Files_9999999_P.pak",
+  "RaimiBlack_Fixed_9999999_P.pak",
+  "RaimiBlack_Fixed_9999999_P.ucas",
+  "RaimiBlack_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "RaimiBlack_9999999_P.utoc",
+     "RaimiBlack_9999999_P.ucas",
+     "RaimiBlack_9999999_P.pak"
+    ]
+   },
+   "source": "RaimiBlack_9999999_P",
+   "category": "texture+mesh+material",
+   "output": "RaimiBlack_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Materials/Lobby/LowPolySpidahMahnBLACK_Inst.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Materials/Lobby/LowPolySpidahMahnBLACK_Inst.uasset",
+     "blob": "c75e4d854c92b6a3.bsdiff",
+     "sha256": "76379dd54b4c1fd60860a695f1d411b388b9d3f0ada3271e6e3d61576e0b1fad",
+     "size": 2829
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Materials/Lobby/LowPolySpidahMahnBLACK_Inst.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Materials/Lobby/LowPolySpidahMahnBLACK_Inst.uexp",
+     "sha256": "82ba47058886c9070ef7fe0ece7ca39d73afc983a6fb5c01825963a530a041a2"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Materials/LowPolySpidahMahnBLACK_Inst.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Materials/LowPolySpidahMahnBLACK_Inst.uasset",
+     "blob": "f1876f88197ed99a.bsdiff",
+     "sha256": "18369b2109f4a2fba8c400769353dcb1fc252484ee3f36cc14471b4ecf6e2af8",
+     "size": 2817
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Materials/LowPolySpidahMahnBLACK_Inst.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Materials/LowPolySpidahMahnBLACK_Inst.uexp",
+     "sha256": "82ba47058886c9070ef7fe0ece7ca39d73afc983a6fb5c01825963a530a041a2"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Meshes/SK_1036_1036502.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Meshes/SK_1036_1036502.uasset",
+     "blob": "362402a286128972.bsdiff",
+     "sha256": "802ab394422c9e3ccf11a4ed97243397d3e17f7eaef9304fd0790c0ad5980207",
+     "size": 9345
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Meshes/SK_1036_1036502.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Meshes/SK_1036_1036502.uexp",
+     "sha256": "64c05f00b0c476c1c57bf9cd9cd27b592ca95242217c7a6967de4589f6d4ff17"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Meshes/SK_1036_1036502_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Meshes/SK_1036_1036502_Lobby.uasset",
+     "blob": "7b8c1919ad84c547.bsdiff",
+     "sha256": "deb9af7041f1cb0ffd79867e6343a450e4afb795b67b3dbda6e1fb746a918b7d",
+     "size": 9399
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Meshes/SK_1036_1036502_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Meshes/SK_1036_1036502_Lobby.uexp",
+     "sha256": "64c05f00b0c476c1c57bf9cd9cd27b592ca95242217c7a6967de4589f6d4ff17"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/BrickTextureLowPolySpeculargrey.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/BrickTextureLowPolySpeculargrey.uasset",
+     "sha256": "635a17f52d1d3606a260cba3bbeeab2cb3217964a6e17d99a48ea22fad3ed6ab"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/BrickTextureLowPolySpeculargrey.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/BrickTextureLowPolySpeculargrey.uexp",
+     "sha256": "7f780ce9a36ff330019de3f469a808c19933116892002487325e0f9fe1fb85f1"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/LowPolySpidahMahnBLACKBrick.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/LowPolySpidahMahnBLACKBrick.uasset",
+     "sha256": "3bc4308407dfd4be37873f275007f1f4ad1437342c978e585772a6991a896ca6"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/LowPolySpidahMahnBLACKBrick.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/LowPolySpidahMahnBLACKBrick.uexp",
+     "sha256": "94e90a453c168ef95d3e89dde108745681efc42bf238bedbd5b26dc384757df5"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/LowPolySpidahMahnNormals.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/LowPolySpidahMahnNormals.uasset",
+     "sha256": "5de9600b0b24805579463794dc2b35b8f6d177298eb683493f13940d852678a9"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/LowPolySpidahMahnNormals.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/LowPolySpidahMahnNormals.uexp",
+     "sha256": "54e3f6eb2486226962fdf4b2de144b2a21c71c2e9b9be03c5d2fbf127cd276d4"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/NormalMap.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/NormalMap.uasset",
+     "sha256": "77e063a033be54042fa123a33d1eee16daff8904c1f94160b8e66ea47b195176"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/NormalMap.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/NormalMap.uexp",
+     "sha256": "35474b96b21906eb384bae9a1449f31d0d3a8aabacd7a6532849ee4f80e8ac0c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/ORM.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/ORM.uasset",
+     "sha256": "ca1ac9de949d3de51800beb6376881f4e9c5cfd18eb0fe5ae8f76505d90ae3ba"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/ORM.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/ORM.uexp",
+     "sha256": "3bf9a4f9b58db47f294548f82197a5a76608c64b8e157764d8230296c11b1dad"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/Specular.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/Specular.uasset",
+     "sha256": "2ee5abc53d94c7d0b15b3a25f694811e4577407a69129ebd14a84776c4a5e0b6"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/Specular.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Texture/Specular.uexp",
+     "sha256": "746a3747424c2764bdee733b8617f38b27b470c39714357eb8c906e13970ad38"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Meshes/SK_WP_1036502_SpiderMan.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Meshes/SK_WP_1036502_SpiderMan.uasset",
+     "blob": "617ea439984f1feb.bsdiff",
+     "sha256": "1d1f2b43a9bface4f8ac67cdf275de6c05302d4e7b5a72ad36c16dc0fdcd4459",
+     "size": 9519
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Meshes/SK_WP_1036502_SpiderMan.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Meshes/SK_WP_1036502_SpiderMan.uexp",
+     "sha256": "b0bc7f5024f2580291a008ac706ce7db94c69609b1b6f8f33c159df70fcf6dde"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_D.uasset",
+     "sha256": "070b8dae147aedffcae7a90aaf1c9bde2a29884a85b745aa251bb3b6ac672cc1"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_D.uexp",
+     "sha256": "b93c975dd7ded6d9be98e5869becf10b0b8db3cc2ef29b5ca9345f8ce9747420"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_N.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_N.uasset",
+     "sha256": "8ad076c85c125545460c73811cc6e441439783c2422d704e0777edfac56441c4"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_N.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_N.uexp",
+     "sha256": "3d5b7a7d3823d0342764f51cf36fc815ab592998a7997a45368da1c3974844d0"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_ORM.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_ORM.uasset",
+     "sha256": "e841e68745e309e2aaaeb3b6bc53e6f6d389b95f9dac94de5c57dce84cc542b4"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_ORM.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_ORM.uexp",
+     "sha256": "508204742537e2333bcb216102095e5b53d3db82d1e3ceebf090bec6b74e284e"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_S.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_S.uasset",
+     "sha256": "90689fca04a53618f1971aa158422f149cf1b17f4942231ba8ea8e26fcd21183"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_S.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1036/1036502/Weapons/MVP/SpiderMan/Texture/T_WP_1036502_SpiderMan_Body_S.uexp",
+     "sha256": "31b070916ca04eef513f6e64e2dca7f26cdc3b5e399605ded8387600c75c497c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/UI/Textures/Show/Skin/img_skin_1036502.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/UI/Textures/Show/Skin/img_skin_1036502.uasset",
+     "sha256": "e3b6ad483adef76daf0ee36e43d6111d4786f6667226c2e0637e65b8387ff57f"
+    },
+    {
+     "file": "Marvel/Content/Marvel/UI/Textures/Show/Skin/img_skin_1036502.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/UI/Textures/Show/Skin/img_skin_1036502.uexp",
+     "sha256": "19d02049be9d21b786b0faa42b38926af7152a42f2707902af573865caf7412b"
+    },
+    {
+     "file": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1036/T_MVP_1036502.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1036/T_MVP_1036502.uasset",
+     "sha256": "fc6e723bd4a106feef9bcaf39f9ea6e13dc76c16be941bcc39bc5e2da1c3930c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1036/T_MVP_1036502.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1036/T_MVP_1036502.uexp",
+     "sha256": "dbca34a2f19572475617da312f1670aef31a1ad8fa1b704aade33d6bbb0ec781"
+    }
+   ]
+  },
+  "v1": {
+   "unpack": {
+    "Kind": "legacy_pak",
+    "Files": [
+     "MusicMVP_9999999_P.pak"
+    ]
+   },
+   "source": "MusicMVP_9999999_P",
+   "category": "audio",
+   "output": "MusicMVP_Fixed_Files_9999999_P.pak",
+   "status": "ok",
+   "files": [
+    {
+     "file": "chunknames",
+     "op": "same",
+     "from": "chunknames",
+     "sha256": "2809300a5d870ca98c789c87ac83c7bf17e7734a5acad52c8581a810beb771e8"
+    },
+    {
+     "file": "Marvel/Content/WwiseAudio/bnk_display_1036502.bnk",
+     "op": "patch",
+     "from": "Marvel/Content/WwiseAudio/bnk_display_1036502.bnk",
+     "blob": "45e4178d480d8332.bsdiff",
+     "sha256": "3bd28fd661b15e2a8297692c585bf0a89ca0478e222e1a736f19a77d374d98c3",
+     "size": 2586264
+    },
+    {
+     "file": "patched_files",
+     "op": "same",
+     "from": "patched_files",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

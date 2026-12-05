@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "2213",
+"archive": "2213-7745-POWERFUL BEHOLD DARKCHILD - Magik ULTIMATE-2213-3-5-1748102301.rar",
+"archive_sha256": "06ef50392f04a17f719473be990c71bb8425e833aa06fecc65fefc3a3ec9cd2a",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"PowerfulDarkchild_MagikULT_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"PowerfulDarkchild_MagikULT_9999999_P.pak"
+]
+},
+"source": "PowerfulDarkchild_MagikULT_9999999_P",
+"category": "audio",
+"output": "PowerfulDarkchild_MagikULT_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1029001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1029001.bnk",
+"blob": "44629dbcbf2ca8a6.bsdiff",
+"sha256": "e320ccc22af48c81bdc5d71fcf5c5e4010b5b59db5aec0986c1d9e43646e6e98",
+"size": 2048108
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

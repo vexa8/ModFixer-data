@@ -1,0 +1,101 @@
+{
+ "format": 2,
+ "mod": "202",
+ "archive": "202-382-dagger-202-1-1-1-1734986481.rar",
+ "archive_sha256": "b01d304eaee985e4ac8738e03ebcb5aaae53623de814cc500a919b0957418f1f",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "cloakdaggerchange_Fixed_9999999_P.pak",
+  "cloakdaggerchange_Fixed_9999999_P.ucas",
+  "cloakdaggerchange_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "legacy_pak",
+    "Files": [
+     "dagger\\cloakdaggerchange_P.pak"
+    ]
+   },
+   "source": "cloakdaggerchange_P",
+   "category": "texture",
+   "output": "cloakdaggerchange_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Body_D.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Body_D.uasset",
+     "blob": "b81ddc96220831c2.bsdiff",
+     "sha256": "60c56718503665b0aeec6705137d695df57b964b28a9e7196c0b3347eeeab712",
+     "size": 1286
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Body_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Body_D.ubulk",
+     "sha256": "f7e70682786405ccc2f580f253c10dfd9007be065ce2f03a73b207a8818ac566"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Body_D.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Body_D.uexp",
+     "blob": "075cfb9ed345d9fa.bsdiff",
+     "sha256": "c520646f461a3b25cd1de032a0b870c663637a015633d2603344fdd4e770edee",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Equip_01_D.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Equip_01_D.uasset",
+     "blob": "02da73273bb0f980.bsdiff",
+     "sha256": "4af7ab18e118ccac510968060a2d11e82d17b76e3e0f870f5239f9fe3509d94d",
+     "size": 1298
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Equip_01_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Equip_01_D.ubulk",
+     "sha256": "c569b47012af8ca6f7ad0cb9c12d5432993b5568cfe295a63e2630bfd83a8e0d"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Equip_01_D.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Equip_01_D.uexp",
+     "blob": "36c14bcddc75dc3e.bsdiff",
+     "sha256": "6ab6258130703f0708ca0e015cfea30e4c5bba1085dacdbf9fd6e488c16cf0e7",
+     "size": 3064
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Hair_AO.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Hair_AO.uasset",
+     "blob": "095a1330d8049341.bsdiff",
+     "sha256": "7c7819f22ad5bc9ab306547c1f811a9abc3678d92fd8c60b54ea60756606e396",
+     "size": 1245
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Hair_AO.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Hair_AO.ubulk",
+     "sha256": "c8c5a7cf908def683dbd6c04112416ba775f2a8c3ad98ee5e8339d2b7dc16459"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Hair_AO.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025500/Textures/10250/T_1025500_Hair_AO.uexp",
+     "blob": "7d62e62205d7fc64.bsdiff",
+     "sha256": "89856cf05e67133adf845df6792fdd341208d810dc63486caf0da51619602efe",
+     "size": 3045
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

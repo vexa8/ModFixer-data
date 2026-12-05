@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "8842",
+"archive": "8842-22386-DevilDino x Godzilla-8842-20260516-1779157990.rar",
+"archive_sha256": "f9eeb3ceb9d481a4c8507cfc3a24825bbb10431846824ba614ebe4978c117070",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"DDxGodzillaSynced_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DDxGodzillaSynced_9999999_P.pak"
+]
+},
+"source": "DDxGodzillaSynced_9999999_P",
+"category": "audio",
+"output": "DDxGodzillaSynced_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1062001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1062001.bnk",
+"blob": "068837c58f52d7fb.bsdiff",
+"sha256": "4685631501e5a2af288b9594ac20961423f11e3b2c98d028ead2d10ed47cddf8",
+"size": 5638639
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1062001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1062001.bnk",
+"blob": "a31a5ada5ac9ab8e.bsdiff",
+"sha256": "86aeada0a0fb9a86cba6db64b2e578a1652b5d00d796e90e1b92686ab3c7602e",
+"size": 3064196
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

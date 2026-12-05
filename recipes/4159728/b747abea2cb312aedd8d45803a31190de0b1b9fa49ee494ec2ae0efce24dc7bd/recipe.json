@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "1388",
+"archive": "1388-2597-PillarMenMkUlt_P.pak-1388-1-0-1737642990.zip",
+"archive_sha256": "b747abea2cb312aedd8d45803a31190de0b1b9fa49ee494ec2ae0efce24dc7bd",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"PillarMenMkUlt_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"PillarMenMkUlt_P.pak"
+]
+},
+"source": "PillarMenMkUlt_P",
+"category": "audio",
+"output": "PillarMenMkUlt_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1030001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1030001.bnk",
+"blob": "1ada1f32500f0107.bsdiff",
+"sha256": "ec3a881cba16dd533f2885188f5eebc42308d19e205c98cc0f6ea1fb7f5efcbd",
+"size": 10889295
+}
+]
+}
+}
+}

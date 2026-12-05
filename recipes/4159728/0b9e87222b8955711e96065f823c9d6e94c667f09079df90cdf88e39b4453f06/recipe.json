@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "6774",
+"archive": "6774-17066-JeffHelpMe-6774-1-1771369796.zip",
+"archive_sha256": "0b9e87222b8955711e96065f823c9d6e94c667f09079df90cdf88e39b4453f06",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"JeffHelpMe_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"JeffHelpMe_9999999_P.pak"
+]
+},
+"source": "JeffHelpMe_9999999_P",
+"category": "audio",
+"output": "JeffHelpMe_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1047001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1047001.bnk",
+"blob": "82411e326dae3c23.bsdiff",
+"sha256": "22e088ec986ea0efb8747b64ed7d89e90ffccf147218e2c629bec3bd2841db21",
+"size": 1125678
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

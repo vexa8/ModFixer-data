@@ -1,0 +1,53 @@
+{
+ "format": 2,
+ "mod": "18",
+ "archive": "18-18761-skip epilepsy warning-18-1-0-0-4-1774084020.zip",
+ "archive_sha256": "0afa8804f219f9bc3d4965b9bc4e903408e9c13ca6b169f4eea7f2a0796b5e30",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "zSkipEpilepsyWarning_Fixed_9999999_P.pak",
+  "zSkipEpilepsyWarning_Fixed_9999999_P.ucas",
+  "zSkipEpilepsyWarning_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "zSkipEpilepsyWarning_9999999_P.utoc",
+     "zSkipEpilepsyWarning_9999999_P.ucas",
+     "zSkipEpilepsyWarning_9999999_P.pak"
+    ]
+   },
+   "source": "zSkipEpilepsyWarning_9999999_P",
+   "category": "ui",
+   "output": "zSkipEpilepsyWarning_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/UI/Blueprints/Login/WBP_Login_Panel_Warn.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/UI/Blueprints/Login/WBP_Login_Panel_Warn.uasset",
+     "blob": "c80ec3ca922c1d1e.bsdiff",
+     "sha256": "a8e9eda931c3395eb8eb145113a7aaf0ad9307c75fe4117bcba5d9749471eecb",
+     "size": 10073
+    },
+    {
+     "file": "Marvel/Content/Marvel/UI/Blueprints/Login/WBP_Login_Panel_Warn.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/UI/Blueprints/Login/WBP_Login_Panel_Warn.uexp",
+     "blob": "cb0b75fcb790892b.bsdiff",
+     "sha256": "3c58e567576b96210efea76004699075924f38e659b372e21f8e2433394a3f51",
+     "size": 4195
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

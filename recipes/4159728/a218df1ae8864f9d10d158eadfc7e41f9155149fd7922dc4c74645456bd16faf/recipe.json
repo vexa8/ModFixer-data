@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "9418",
+"archive": "9418-23830-Swagpoints-9418-1-1780641862.zip",
+"archive_sha256": "a218df1ae8864f9d10d158eadfc7e41f9155149fd7922dc4c74645456bd16faf",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"swagpoints_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"swagpoints_9999999_P.pak"
+]
+},
+"source": "swagpoints_9999999_P",
+"category": "audio",
+"output": "swagpoints_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"blob": "2ebe3bbd92d05a64.bsdiff",
+"sha256": "568c95e004db1fd373f627b8ea5c1002cdc3313eb596402f862374e253662af4",
+"size": 13824834
+}
+]
+}
+}
+}

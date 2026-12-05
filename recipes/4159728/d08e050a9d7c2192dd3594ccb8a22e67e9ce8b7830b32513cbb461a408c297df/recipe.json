@@ -1,0 +1,504 @@
+{
+ "format": 2,
+ "mod": "13009",
+ "archive": "13009-35463-All In One 13009 1 2026-09-18T20-06Z Djds0O6H8.zip",
+ "archive_sha256": "d08e050a9d7c2192dd3594ccb8a22e67e9ce8b7830b32513cbb461a408c297df",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "_K41_NeapolitanNight_Jubilee_EYES_Fixed_9999999_P.pak",
+  "_K41_NeapolitanNight_Jubilee_EYES_Fixed_9999999_P.ucas",
+  "_K41_NeapolitanNight_Jubilee_EYES_Fixed_9999999_P.utoc",
+  "_K41_NeapolitanNight_Jubilee_HAIR_BLONDE_Fixed_9999999_P.pak",
+  "_K41_NeapolitanNight_Jubilee_HAIR_BLONDE_Fixed_9999999_P.ucas",
+  "_K41_NeapolitanNight_Jubilee_HAIR_BLONDE_Fixed_9999999_P.utoc",
+  "_K41_NeapolitanNight_Jubilee_HAIR_BROWN_Fixed_9999999_P.pak",
+  "_K41_NeapolitanNight_Jubilee_HAIR_BROWN_Fixed_9999999_P.ucas",
+  "_K41_NeapolitanNight_Jubilee_HAIR_BROWN_Fixed_9999999_P.utoc",
+  "_K41_NeapolitanNight_Jubilee_HAIR_NEAPOLITAN_Fixed_9999999_P.pak",
+  "_K41_NeapolitanNight_Jubilee_HAIR_NEAPOLITAN_Fixed_9999999_P.ucas",
+  "_K41_NeapolitanNight_Jubilee_HAIR_NEAPOLITAN_Fixed_9999999_P.utoc",
+  "_K41_NeapolitanNight_Jubilee_HAIR_PINK_Fixed_9999999_P.pak",
+  "_K41_NeapolitanNight_Jubilee_HAIR_PINK_Fixed_9999999_P.ucas",
+  "_K41_NeapolitanNight_Jubilee_HAIR_PINK_Fixed_9999999_P.utoc",
+  "_K41_NeapolitanNight_Jubilee_MAKEUP_Fixed_9999999_P.pak",
+  "_K41_NeapolitanNight_Jubilee_MAKEUP_Fixed_9999999_P.ucas",
+  "_K41_NeapolitanNight_Jubilee_MAKEUP_Fixed_9999999_P.utoc",
+  "_K41_NeapolitanNight_Jubilee_NAILS_Fixed_9999999_P.pak",
+  "_K41_NeapolitanNight_Jubilee_NAILS_Fixed_9999999_P.ucas",
+  "_K41_NeapolitanNight_Jubilee_NAILS_Fixed_9999999_P.utoc",
+  "_K41_NeapolitanNight_Jubilee_OUTFIT_Fixed_9999999_P.pak",
+  "_K41_NeapolitanNight_Jubilee_OUTFIT_Fixed_9999999_P.ucas",
+  "_K41_NeapolitanNight_Jubilee_OUTFIT_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Eyes\\!K41_NeapolitanNight_Jubilee_EYES_9999999_P.utoc",
+     "Eyes\\!K41_NeapolitanNight_Jubilee_EYES_9999999_P.ucas",
+     "Eyes\\!K41_NeapolitanNight_Jubilee_EYES_9999999_P.pak"
+    ]
+   },
+   "source": "!K41_NeapolitanNight_Jubilee_EYES_9999999_P",
+   "category": "texture",
+   "output": "_K41_NeapolitanNight_Jubilee_EYES_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Eyes_D.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Eyes_D.uasset",
+     "blob": "92c0686794bdb4bb.bsdiff",
+     "sha256": "0beb0011b994eb3c57946e13ccc46ddb631d20696dc9b869763895e87dc9d9e3",
+     "size": 1230
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Eyes_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Eyes_D.ubulk",
+     "sha256": "fc22fcfa04f3106658388b80e1d316a3ac37316edc7cefe8a35e8085067d3c06"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Eyes_D.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Eyes_D.uexp",
+     "blob": "295880452d1a697c.bsdiff",
+     "sha256": "9e3dcc2f2912c6071f2ac1dc62adf8090f98dc76813ee74bde6cbb24fb905149",
+     "size": 3045
+    }
+   ]
+  },
+  "v1": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Makeup\\!K41_NeapolitanNight_Jubilee_MAKEUP_9999999_P.utoc",
+     "Makeup\\!K41_NeapolitanNight_Jubilee_MAKEUP_9999999_P.ucas",
+     "Makeup\\!K41_NeapolitanNight_Jubilee_MAKEUP_9999999_P.pak"
+    ]
+   },
+   "source": "!K41_NeapolitanNight_Jubilee_MAKEUP_9999999_P",
+   "category": "texture",
+   "output": "_K41_NeapolitanNight_Jubilee_MAKEUP_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Head_D.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Head_D.uasset",
+     "blob": "22d07ca780550388.bsdiff",
+     "sha256": "e78f734ee5eb7929422d96a5a1d233f2d55f0e59cbae6d475ae9ea80cdf1b178",
+     "size": 1274
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Head_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Head_D.ubulk",
+     "sha256": "b7957f03a8451a35c48bf709d9b21ca5e75ab4599f9380039725ebee88c87a99"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Head_D.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Head_D.uexp",
+     "blob": "5951242dc31a9aff.bsdiff",
+     "sha256": "a24674319a0cb18da9d8902ddc6718507040036a7c18f83c6cc331ed9ee62dc9",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Head_D.uptnl",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Head_D.uptnl",
+     "sha256": "a6016251850d0bb482964bb4582bb30df8bf0b586b0e33c84031555ff9d85187"
+    }
+   ]
+  },
+  "v2": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Nails\\!K41_NeapolitanNight_Jubilee_NAILS_9999999_P.utoc",
+     "Nails\\!K41_NeapolitanNight_Jubilee_NAILS_9999999_P.ucas",
+     "Nails\\!K41_NeapolitanNight_Jubilee_NAILS_9999999_P.pak"
+    ]
+   },
+   "source": "!K41_NeapolitanNight_Jubilee_NAILS_9999999_P",
+   "category": "texture",
+   "output": "_K41_NeapolitanNight_Jubilee_NAILS_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Body_D.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Body_D.uasset",
+     "blob": "f799ac39ec353ee0.bsdiff",
+     "sha256": "1042d65bd68674b7d47483aaadc0f3fc1e5ae684526da72d3965e933e1edc6ff",
+     "size": 1274
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Body_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Body_D.ubulk",
+     "sha256": "bb7aa7fef05accaacb63b8c64a153518c7c6222a71163fd0ebb348d4d6d2ef88"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Body_D.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Body_D.uexp",
+     "blob": "91b2d4875dc3c94a.bsdiff",
+     "sha256": "5a56ce9668d6749326b8cf216dbcdac0bf32e8e94873457f7f36ebddc09fbbc7",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Body_D.uptnl",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Body_D.uptnl",
+     "sha256": "ec73769071ecfc3e092fbe0d7b16d9a1f664d4e1194a4178ff76e112f71560a0"
+    }
+   ]
+  },
+  "v3": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Outfit\\!K41_NeapolitanNight_Jubilee_OUTFIT_9999999_P.utoc",
+     "Outfit\\!K41_NeapolitanNight_Jubilee_OUTFIT_9999999_P.ucas",
+     "Outfit\\!K41_NeapolitanNight_Jubilee_OUTFIT_9999999_P.pak"
+    ]
+   },
+   "source": "!K41_NeapolitanNight_Jubilee_OUTFIT_9999999_P",
+   "category": "texture",
+   "output": "_K41_NeapolitanNight_Jubilee_OUTFIT_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_01_D.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_01_D.uasset",
+     "blob": "182d7182f951a081.bsdiff",
+     "sha256": "18bf5ce21707decc059ed44489a43b069c3e161f9770370f5b33cb1502f8ad3a",
+     "size": 1286
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_01_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_01_D.ubulk",
+     "sha256": "817fbaf1bcb9b6a2cb699042d943f79b7f2b3c66a14150f147338303622597e4"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_01_D.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_01_D.uexp",
+     "blob": "5d719fe74e394e33.bsdiff",
+     "sha256": "5e09550a316183ddb852fc437be3f367b3956dcf9dcdd854a4d6713110d77871",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_01_D.uptnl",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_01_D.uptnl",
+     "sha256": "a45858a6f9003eb85c431ff391f8fec3f3457a5e9fb97090a98d805b15f80f2a"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_02_D.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_02_D.uasset",
+     "blob": "6916fed8af32fe6c.bsdiff",
+     "sha256": "a2c5881717c5ab42dbcd96eaffc690d9e16ed8a701e891f9f8a6e94a2a761943",
+     "size": 1286
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_02_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_02_D.ubulk",
+     "sha256": "7961fd153d2fbb13730c2f699fbb5be28acc43acb0c8ec0c7935a1faac34202c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_02_D.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_02_D.uexp",
+     "blob": "52ee476408907d44.bsdiff",
+     "sha256": "7cac7d7fd1d1baef2331bcdecc497650f6f56fe74bc3bb095a9955e157af1e52",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_02_D.uptnl",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Equip_02_D.uptnl",
+     "sha256": "3d81664da5808a7b40e72224ddd190b52a4590c93995596215f63e59299fa23d"
+    }
+   ]
+  },
+  "v4": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Hair\\Blonde\\!K41_NeapolitanNight_Jubilee_HAIR_BLONDE_9999999_P.utoc",
+     "Hair\\Blonde\\!K41_NeapolitanNight_Jubilee_HAIR_BLONDE_9999999_P.ucas",
+     "Hair\\Blonde\\!K41_NeapolitanNight_Jubilee_HAIR_BLONDE_9999999_P.pak"
+    ]
+   },
+   "source": "!K41_NeapolitanNight_Jubilee_HAIR_BLONDE_9999999_P",
+   "category": "texture",
+   "output": "_K41_NeapolitanNight_Jubilee_HAIR_BLONDE_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uasset",
+     "blob": "8f13b5c3cafbf20f.bsdiff",
+     "sha256": "41da8dd508a3f887af64e5aa8bef48918638826cc71520d8a407b36b1b0d6394",
+     "size": 1233
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.ubulk",
+     "sha256": "3dc72cceee4234f8d2f727d642e1a6148ceced8f7abb9aad517d8263c4df0c93"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uexp",
+     "blob": "86d668d8a98e5c6d.bsdiff",
+     "sha256": "32374b56fe04697d965ee0e6d386472f35179ce5cd612a3777b7731bed482804",
+     "size": 3045
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uasset",
+     "blob": "46a3e0b67ecaaec2.bsdiff",
+     "sha256": "83e7079d798c69f932b6a2c2fcd4672be289fe734eea128c6ddc2f466a1f19c7",
+     "size": 1274
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.ubulk",
+     "sha256": "d88611fc540916c88d2efc9b29cdff8612a4598ffb7f9f9d96f4b64ee540ce13"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uexp",
+     "blob": "bf3a77ad8586ed6a.bsdiff",
+     "sha256": "e6b0bd3c1833a14cf5e88c81e9d115be151714b3fdcc13c0c55d80d808732e18",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uptnl",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uptnl",
+     "sha256": "c772e593e4e24eec3e3a58092e83bf62fbdfa734df5366e3d22112e042d55d40"
+    }
+   ]
+  },
+  "v5": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Hair\\Brown\\!K41_NeapolitanNight_Jubilee_HAIR_BROWN_9999999_P.utoc",
+     "Hair\\Brown\\!K41_NeapolitanNight_Jubilee_HAIR_BROWN_9999999_P.ucas",
+     "Hair\\Brown\\!K41_NeapolitanNight_Jubilee_HAIR_BROWN_9999999_P.pak"
+    ]
+   },
+   "source": "!K41_NeapolitanNight_Jubilee_HAIR_BROWN_9999999_P",
+   "category": "texture",
+   "output": "_K41_NeapolitanNight_Jubilee_HAIR_BROWN_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uasset",
+     "blob": "2a4ad3381663cc4a.bsdiff",
+     "sha256": "41da8dd508a3f887af64e5aa8bef48918638826cc71520d8a407b36b1b0d6394",
+     "size": 1233
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.ubulk",
+     "sha256": "35e2f1f93f8b252ee8c1bddb0097e4a00d3bd138af90a766a86f0f200d33c844"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uexp",
+     "blob": "d5685216fd17fc36.bsdiff",
+     "sha256": "c544dd3a01b89d5aa0f9f25ecf7b66414daa4099e2c55e794a1d35ff43c2dab0",
+     "size": 3045
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uasset",
+     "blob": "cf5b223171c2b4a8.bsdiff",
+     "sha256": "83e7079d798c69f932b6a2c2fcd4672be289fe734eea128c6ddc2f466a1f19c7",
+     "size": 1274
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.ubulk",
+     "sha256": "d88611fc540916c88d2efc9b29cdff8612a4598ffb7f9f9d96f4b64ee540ce13"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uexp",
+     "blob": "d1ddb4bb5e2f5eba.bsdiff",
+     "sha256": "e6b0bd3c1833a14cf5e88c81e9d115be151714b3fdcc13c0c55d80d808732e18",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uptnl",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uptnl",
+     "sha256": "c772e593e4e24eec3e3a58092e83bf62fbdfa734df5366e3d22112e042d55d40"
+    }
+   ]
+  },
+  "v6": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Hair\\Neapolitan\\!K41_NeapolitanNight_Jubilee_HAIR_NEAPOLITAN_9999999_P.utoc",
+     "Hair\\Neapolitan\\!K41_NeapolitanNight_Jubilee_HAIR_NEAPOLITAN_9999999_P.ucas",
+     "Hair\\Neapolitan\\!K41_NeapolitanNight_Jubilee_HAIR_NEAPOLITAN_9999999_P.pak"
+    ]
+   },
+   "source": "!K41_NeapolitanNight_Jubilee_HAIR_NEAPOLITAN_9999999_P",
+   "category": "texture",
+   "output": "_K41_NeapolitanNight_Jubilee_HAIR_NEAPOLITAN_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uasset",
+     "blob": "5500338d27a39710.bsdiff",
+     "sha256": "41da8dd508a3f887af64e5aa8bef48918638826cc71520d8a407b36b1b0d6394",
+     "size": 1233
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.ubulk",
+     "sha256": "53fc037801f495ed56abbc6d15f236b74fe66f10f7fc1c3e64891ca9a135ded4"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uexp",
+     "blob": "1012a0ac6ec8fbcb.bsdiff",
+     "sha256": "5a0b72a0aa28c4b1b7eb642cab0bda67d8ee57df18e96f8a8b823c0fbcec9a26",
+     "size": 3045
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uasset",
+     "blob": "8e461e19bcc6b560.bsdiff",
+     "sha256": "83e7079d798c69f932b6a2c2fcd4672be289fe734eea128c6ddc2f466a1f19c7",
+     "size": 1274
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.ubulk",
+     "sha256": "d88611fc540916c88d2efc9b29cdff8612a4598ffb7f9f9d96f4b64ee540ce13"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uexp",
+     "blob": "6fe8673bebe29129.bsdiff",
+     "sha256": "e6b0bd3c1833a14cf5e88c81e9d115be151714b3fdcc13c0c55d80d808732e18",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uptnl",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uptnl",
+     "sha256": "c772e593e4e24eec3e3a58092e83bf62fbdfa734df5366e3d22112e042d55d40"
+    }
+   ]
+  },
+  "v7": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Hair\\Pink\\!K41_NeapolitanNight_Jubilee_HAIR_PINK_9999999_P.utoc",
+     "Hair\\Pink\\!K41_NeapolitanNight_Jubilee_HAIR_PINK_9999999_P.ucas",
+     "Hair\\Pink\\!K41_NeapolitanNight_Jubilee_HAIR_PINK_9999999_P.pak"
+    ]
+   },
+   "source": "!K41_NeapolitanNight_Jubilee_HAIR_PINK_9999999_P",
+   "category": "texture",
+   "output": "_K41_NeapolitanNight_Jubilee_HAIR_PINK_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uasset",
+     "blob": "401f15f715bd52f1.bsdiff",
+     "sha256": "41da8dd508a3f887af64e5aa8bef48918638826cc71520d8a407b36b1b0d6394",
+     "size": 1233
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.ubulk",
+     "sha256": "1089d2d8f11eae2355c34a8b5b01b54f634541e654990168736a584f77e9ca0b"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_AO.uexp",
+     "blob": "4efa026c148d3d5e.bsdiff",
+     "sha256": "93cd9ac604ed4b489617c19657316ad542d31926d56bd10a03d726a32766ab8a",
+     "size": 3045
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uasset",
+     "blob": "bb22babbbdc3bb6c.bsdiff",
+     "sha256": "83e7079d798c69f932b6a2c2fcd4672be289fe734eea128c6ddc2f466a1f19c7",
+     "size": 1274
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.ubulk",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.ubulk",
+     "sha256": "d88611fc540916c88d2efc9b29cdff8612a4598ffb7f9f9d96f4b64ee540ce13"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uexp",
+     "blob": "ee8906e882076bf9.bsdiff",
+     "sha256": "e6b0bd3c1833a14cf5e88c81e9d115be151714b3fdcc13c0c55d80d808732e18",
+     "size": 3061
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uptnl",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064300/Textures/T_1064300_Hair_D.uptnl",
+     "sha256": "c772e593e4e24eec3e3a58092e83bf62fbdfa734df5366e3d22112e042d55d40"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "format": 2,
+ "mod": "10358",
+ "archive": "10358-38539-Pink Wolverine 10358 4 2026-10-21T03-11Z EpCXaIqel.zip",
+ "archive_sha256": "cf6f8d2ebad0a373e52bd133215caff99173e9c4cf999ed2da34253af2e52000",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "MC_PinkCollection-Wolverine_Fixed_9999999_P.pak",
+  "MC_PinkCollection-Wolverine_Fixed_9999999_P.ucas",
+  "MC_PinkCollection-Wolverine_Fixed_9999999_P.utoc",
+  "MC_PinkCollectionEffects-Wolverine_Fixed_9999999_P.pak",
+  "MC_PinkCollectionEffects-Wolverine_Fixed_9999999_P.ucas",
+  "MC_PinkCollectionEffects-Wolverine_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "WolvPinkKO\\MC_PinkCollection-Wolverine_9999999_P.utoc",
+     "WolvPinkKO\\MC_PinkCollection-Wolverine_9999999_P.ucas",
+     "WolvPinkKO\\MC_PinkCollection-Wolverine_9999999_P.pak"
+    ]
+   },
+   "source": "MC_PinkCollection-Wolverine_9999999_P",
+   "category": "other",
+   "output": "MC_PinkCollection-Wolverine_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/WBP_Battle_Kill_1049_V3.uasset",
+     "op": "patch",
+     "from": "WBP_Battle_Kill_1049_V3.uasset",
+     "blob": "1a5d412f984c22c0.bsdiff",
+     "sha256": "ec8de9e1ab87d96c061e38a9905fd8bcd97848d7ae4a89ffd129258ac87c63e1",
+     "size": 80015
+    },
+    {
+     "file": "Marvel/Content/WBP_Battle_Kill_1049_V3.uexp",
+     "op": "same",
+     "from": "WBP_Battle_Kill_1049_V3.uexp",
+     "sha256": "b882d76974cc390b051491d11c8770904a39f9ae732e53926e36617fed65303a"
+    }
+   ]
+  },
+  "v1": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "WolvPinkKO\\MC_PinkCollectionEffects-Wolverine_9999999_P.utoc",
+     "WolvPinkKO\\MC_PinkCollectionEffects-Wolverine_9999999_P.ucas",
+     "WolvPinkKO\\MC_PinkCollectionEffects-Wolverine_9999999_P.pak"
+    ]
+   },
+   "source": "MC_PinkCollectionEffects-Wolverine_9999999_P",
+   "category": "ui",
+   "output": "MC_PinkCollectionEffects-Wolverine_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadein.uasset",
+     "op": "same",
+     "from": "IronFist/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadein.uasset",
+     "sha256": "4991ddd939d251c47e20ddc89b15da7e65d3d32bbd2e31c66b6be922dde9c8b7"
+    },
+    {
+     "file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadein.uexp",
+     "op": "same",
+     "from": "IronFist/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadein.uexp",
+     "sha256": "cafe53649b468f3acb6c784970a6d14e10ad91e14d4d8f63c6db4daba5ce8c31"
+    },
+    {
+     "file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadeout.uasset",
+     "op": "same",
+     "from": "IronFist/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadeout.uasset",
+     "sha256": "13757086f442386f028cef94d8b870ca49d28e0c0d3b60f7c8112db9e64b4531"
+    },
+    {
+     "file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadeout.uexp",
+     "op": "same",
+     "from": "IronFist/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadeout.uexp",
+     "sha256": "6643cd1ae4ccdf1c433cf3f9c9672c0477a83eef870f88f11aa4311151b6c356"
+    },
+    {
+     "file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02loop.uasset",
+     "op": "same",
+     "from": "IronFist/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02loop.uasset",
+     "sha256": "8cc67b6afafbfdd57d4e18d474dd4a508e43fae18ae9cee02d9e41ff8a607f56"
+    },
+    {
+     "file": "Marvel/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02loop.uexp",
+     "op": "same",
+     "from": "IronFist/Content/Marvel/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02loop.uexp",
+     "sha256": "8b2d205fc2083ffc121ab149e385d698903670cdabcc018cab23ac558a687b82"
+    },
+    {
+     "file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadein.uasset",
+     "op": "same",
+     "from": "IronFist/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadein.uasset",
+     "sha256": "d2ceee03b6d45513567a5e58311eb8563b5c9c2ccfaf313d92cdb7f9f00c8ec9"
+    },
+    {
+     "file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadein.uexp",
+     "op": "same",
+     "from": "IronFist/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadein.uexp",
+     "sha256": "cafe53649b468f3acb6c784970a6d14e10ad91e14d4d8f63c6db4daba5ce8c31"
+    },
+    {
+     "file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadeout.uasset",
+     "op": "same",
+     "from": "IronFist/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadeout.uasset",
+     "sha256": "e9b87ff7a6bb30558ae277fa100ebcafdf7b874ba52c85a9e583e9627684765e"
+    },
+    {
+     "file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadeout.uexp",
+     "op": "same",
+     "from": "IronFist/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02fadeout.uexp",
+     "sha256": "6643cd1ae4ccdf1c433cf3f9c9672c0477a83eef870f88f11aa4311151b6c356"
+    },
+    {
+     "file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02loop.uasset",
+     "op": "same",
+     "from": "IronFist/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02loop.uasset",
+     "sha256": "dcf8340616b73e591b1bc73c22b3fb96e8b87d464486f54875ebb4b20c31c9ff"
+    },
+    {
+     "file": "Marvel/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02loop.uexp",
+     "op": "same",
+     "from": "IronFist/Content/Marvel_LQ/UI/Textures/Battle/Kill/Custom_Kill/1049/fb_battlekill_1049_vx02loop.uexp",
+     "sha256": "8b2d205fc2083ffc121ab149e385d698903670cdabcc018cab23ac558a687b82"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

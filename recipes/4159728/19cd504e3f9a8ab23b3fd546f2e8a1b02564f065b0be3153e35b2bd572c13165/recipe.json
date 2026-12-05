@@ -1,0 +1,61 @@
+{
+ "format": 2,
+ "mod": "3974",
+ "archive": "3974-9655-Robe of Further Relaxation-3974-1-0-1754938974.zip",
+ "archive_sha256": "19cd504e3f9a8ab23b3fd546f2e8a1b02564f065b0be3153e35b2bd572c13165",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "CoH-Loki_RoR-RobeTransparent_Fixed_9999999_P.pak",
+  "CoH-Loki_RoR-RobeTransparent_Fixed_9999999_P.ucas",
+  "CoH-Loki_RoR-RobeTransparent_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Loki_RoR-TransparentRobe\\CoH-Loki_RoR-RobeTransparent_9999999_P.utoc",
+     "Loki_RoR-TransparentRobe\\CoH-Loki_RoR-RobeTransparent_9999999_P.ucas",
+     "Loki_RoR-TransparentRobe\\CoH-Loki_RoR-RobeTransparent_9999999_P.pak"
+    ]
+   },
+   "source": "CoH-Loki_RoR-RobeTransparent_9999999_P",
+   "category": "texture",
+   "output": "CoH-Loki_RoR-RobeTransparent_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1016/1016301/Textures/T_1016301_Equip_01_M.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1016/1016301/Textures/T_1016301_Equip_01_M.uasset",
+     "sha256": "88ad6ba1e991029614bdc941ea46ba384fa848c577d0a76739f584cf7ba7d188"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1016/1016301/Textures/T_1016301_Equip_01_M.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1016/1016301/Textures/T_1016301_Equip_01_M.uexp",
+     "sha256": "6f948b8584ede8169b919924da2197ad71ded9ab693fd8cb240de153867e43cf"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1016/1016303/Textures/T_1016303_Equip_01_M.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1016/1016303/Textures/T_1016303_Equip_01_M.uasset",
+     "sha256": "c8cdacd4217e41aca67729ca328bc439051214ecea5f24fb5e22dda5c7371c46"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1016/1016303/Textures/T_1016303_Equip_01_M.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1016/1016303/Textures/T_1016303_Equip_01_M.uexp",
+     "sha256": "20daaf4d82477a814c4aababb47e0a56e11385ba22d62a0aa89a880e3f70c06d"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

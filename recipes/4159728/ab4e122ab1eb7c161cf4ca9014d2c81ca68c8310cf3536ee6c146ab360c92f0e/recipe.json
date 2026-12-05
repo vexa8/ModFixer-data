@@ -1,0 +1,40 @@
+{
+"format": 2,
+"mod": "13469",
+"archive": "13469-36690-Cyclops_GroupUp 13469 1 2026-10-03T21-01Z HT9vBGlkN.zip",
+"archive_sha256": "ab4e122ab1eb7c161cf4ca9014d2c81ca68c8310cf3536ee6c146ab360c92f0e",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"CykeGroupUp_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Cyclops_GroupUp\\CykeGroupUp_9999999_P.pak"
+]
+},
+"source": "CykeGroupUp_9999999_P",
+"category": "audio",
+"output": "CykeGroupUp_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "build-log.txt",
+"op": "same",
+"from": "build-log.txt",
+"sha256": "f0c97016e39b17566ad9aeeff059863c3ef9630a38e186c0777cd04e0fa7c645"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1063001.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1063001.bnk",
+"sha256": "bc0eda57bb97fb25a111d5d10ba5f687cb06f1b5424e3dc0d1e1b61ffec20b92"
+}
+]
+}
+}
+}

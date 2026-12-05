@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "556",
+"archive": "556-7711-ME EAT YOU UP - Jeff Majin Boo ULT-556-3-5-1748100041.rar",
+"archive_sha256": "5275ce7d211e6fed22d028177ff0f5e816c2a0f350db3252935a3c93c30af863",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"JeffMeEatYouUp_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"JeffMeEatYouUp_9999999_P.pak"
+]
+},
+"source": "JeffMeEatYouUp_9999999_P",
+"category": "audio",
+"output": "JeffMeEatYouUp_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1047001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1047001.bnk",
+"blob": "5d08d8fcd7b5906a.bsdiff",
+"sha256": "a5e1538f568420dc53813ff7c804252465a2bc2f40c96d964b65d037156bd728",
+"size": 1292792
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

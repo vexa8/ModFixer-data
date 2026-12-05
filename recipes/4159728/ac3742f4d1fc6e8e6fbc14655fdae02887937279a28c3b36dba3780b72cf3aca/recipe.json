@@ -1,0 +1,79 @@
+{
+ "format": 2,
+ "mod": "1215",
+ "archive": "1215-2164-Invisible Woman Reshape-1215-1-0-1736840565.rar",
+ "archive_sha256": "ac3742f4d1fc6e8e6fbc14655fdae02887937279a28c3b36dba3780b72cf3aca",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "zInvis_Fixed_9999999_P.pak",
+  "zInvis_Fixed_9999999_P.ucas",
+  "zInvis_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "legacy_pak",
+    "Files": [
+     "zInvis_p.pak"
+    ]
+   },
+   "source": "zInvis_p",
+   "category": "mesh+anim",
+   "output": "zInvis_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001.uasset",
+     "blob": "056b4bf370de9c26.bsdiff",
+     "sha256": "b893c2e05ea97f0aeda66656d4bb837acea0f63b922280a593a063fe9823a1b0",
+     "size": 9372
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001.uexp",
+     "blob": "bf988ce1bbcda5f7.bsdiff",
+     "sha256": "9466eeab806a5dc54531e9278721f331372c940e6c9419190950c8ffec7fa33e",
+     "size": 3831941
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001_Lobby.uasset",
+     "blob": "e7435e455ff06806.bsdiff",
+     "sha256": "ba00d8a4679a11a263dfc7d3e161c67e04216c1002c8890da561b9f13ac7c31e",
+     "size": 10274
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001_Lobby.uexp",
+     "blob": "5ccfd9cc05dc46db.bsdiff",
+     "sha256": "43664ccaf4fa382447d08466657fe906d8011ad573bc8190907453d5f9b5e5ee",
+     "size": 3845270
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001_Lobby_Skeleton_AnimBlueprint.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001_Lobby_Skeleton_AnimBlueprint.uasset",
+     "sha256": "f61f10743b7497480cf1865d08d1ab4f431f5488d708b84d643a4bd4cb81b3b9"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001_Lobby_Skeleton_AnimBlueprint.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050001/Meshes/SK_1050_1050001_Lobby_Skeleton_AnimBlueprint.uexp",
+     "sha256": "2d42f0fc960fd3a3517c306881716c6995c2f3592802364268a100ba47ad56bb"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

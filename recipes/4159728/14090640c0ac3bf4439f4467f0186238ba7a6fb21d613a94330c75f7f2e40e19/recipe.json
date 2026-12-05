@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "169",
+"archive": "169-313-CJ Voice Pack for Winter Soldier (SCREAMING AGAIN)-169-1-0-1734895194.zip",
+"archive_sha256": "14090640c0ac3bf4439f4467f0186238ba7a6fb21d613a94330c75f7f2e40e19",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"zCJVoicePackM0dZ_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"zCJVoicePackM0dZ_P.pak"
+]
+},
+"source": "zCJVoicePackM0dZ_P",
+"category": "audio",
+"output": "zCJVoicePackM0dZ_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1041001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1041001.bnk",
+"blob": "1fc5f8ce4446bf93.bsdiff",
+"sha256": "300120f59258a972ba0d0a435207bc76f6ea1b7fb7b8ab393a48b74da2033cac",
+"size": 51397584
+}
+]
+}
+}
+}

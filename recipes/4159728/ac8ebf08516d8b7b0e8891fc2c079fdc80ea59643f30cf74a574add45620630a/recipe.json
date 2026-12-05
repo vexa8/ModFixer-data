@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "6700",
+"archive": "6700-16920-Loud Version x Wolf Cap-6700-1-0-1-1771201068.zip",
+"archive_sha256": "ac8ebf08516d8b7b0e8891fc2c079fdc80ea59643f30cf74a574add45620630a",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Captain_America_Ult_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Captain_America_Ult_9999999_P.pak"
+]
+},
+"source": "Captain_America_Ult_9999999_P",
+"category": "audio",
+"output": "Captain_America_Ult_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1022001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1022001.bnk",
+"blob": "052a2891bffa746b.bsdiff",
+"sha256": "5e9018a8235469518f7e27e5a59ec4f2243c88752ecb2d8ea6a0c104af6f3765",
+"size": 4459406
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

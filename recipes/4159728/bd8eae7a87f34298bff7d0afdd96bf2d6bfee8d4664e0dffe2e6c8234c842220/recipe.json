@@ -1,0 +1,658 @@
+{
+"format": 2,
+"mod": "4751",
+"archive": "4751-14806-Batman - Moon Knight - Mesh Mod-4751-1-3-1768175244.zip",
+"archive_sha256": "bd8eae7a87f34298bff7d0afdd96bf2d6bfee8d4664e0dffe2e6c8234c842220",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"A_Batman_Fixed_9999999_P.pak",
+"A_Batman_Fixed_9999999_P.ucas",
+"A_Batman_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"A_Batman_9999999_P.utoc",
+"A_Batman_9999999_P.ucas",
+"A_Batman_9999999_P.pak"
+]
+},
+"source": "A_Batman_9999999_P",
+"category": "texture+material+mesh",
+"output": "A_Batman_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatarangV2_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatarangV2_Inst.uasset",
+"blob": "041f730051e23a27.bsdiff",
+"sha256": "af5ae1705837977a40126c24412ebc79e7966a52bf74c5dd651360715579ad62",
+"size": 2410
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatarangV2_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatarangV2_Inst.uexp",
+"sha256": "59dba6dd728ea0b4f913be7a795420bd4ed6bc77b6ced7eb1fef6c2e433f7f22"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtArms_Low_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtArms_Low_Inst.uasset",
+"blob": "edebedc84d181692.bsdiff",
+"sha256": "f43c1cc6b4bf3899a83d32b976ec1922e0659d032bb8f73da27c59a5409e733d",
+"size": 2405
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtArms_Low_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtArms_Low_Inst.uexp",
+"sha256": "30eee9a2ece261ebe096b28bb8380fcaf7f69994d220f982e294dbaa204ead9c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtBelt_Low_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtBelt_Low_Inst.uasset",
+"blob": "8e70227695663f6a.bsdiff",
+"sha256": "7b9226ec0b076b456fbe64e375044c7cb1200b71d3b5b13abad364d408b6401c",
+"size": 2405
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtBelt_Low_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtBelt_Low_Inst.uexp",
+"sha256": "30eee9a2ece261ebe096b28bb8380fcaf7f69994d220f982e294dbaa204ead9c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtCape_Inst.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtCape_Inst.uasset",
+"sha256": "5f9d1806b3568c9d40d76701af6cd35ac76ac4a3a614b9b6aeb3d330617d3722"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtCape_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtCape_Inst.uexp",
+"sha256": "0b7e6aee1f8ec0b361483993bcd80267b3967ec64f7e259d58137ebedfd6155d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtChest_Low_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtChest_Low_Inst.uasset",
+"blob": "67b3c6f2831c59aa.bsdiff",
+"sha256": "0cc62c7c0ce0beedb9972e975a9b74c22d0e92dc8b97391dc6e222ad93149a34",
+"size": 2485
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtChest_Low_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtChest_Low_Inst.uexp",
+"sha256": "cf404d4523e17216e36f027ac221e41985ab2e7e16167a104a65b1f5b2d45dbb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtChestExtra_Low_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtChestExtra_Low_Inst.uasset",
+"blob": "3b4502fc286400fa.bsdiff",
+"sha256": "c017cf6fb055b97e76a0bad3abf7a9115cff2419292349d5e4b2d68c338aa62e",
+"size": 2459
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtChestExtra_Low_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtChestExtra_Low_Inst.uexp",
+"sha256": "30eee9a2ece261ebe096b28bb8380fcaf7f69994d220f982e294dbaa204ead9c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtFace_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtFace_Inst.uasset",
+"blob": "51ac3c059c63827a.bsdiff",
+"sha256": "dc80910a83fdb07018de0597ecb7d19e7332ebc5678142e9b0618270e9a719cd",
+"size": 2433
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtFace_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtFace_Inst.uexp",
+"sha256": "2618113c1e1737b3fdabb67ab58769d35f2c4b6300e32c230a1bc9cd3a52c5ee"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtHand_Low_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtHand_Low_Inst.uasset",
+"blob": "46b6e057ec228702.bsdiff",
+"sha256": "acd7afd3f5d2d2a00182e2049552156788999662db405762d51331295b2af548",
+"size": 2405
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtHand_Low_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtHand_Low_Inst.uexp",
+"sha256": "655690dcc1d2eb04600cb4ad39de3fb5324511c7dc3af38bbc59ebe950a689b7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtHead_Low_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtHead_Low_Inst.uasset",
+"blob": "cabd62ebe8b5da0e.bsdiff",
+"sha256": "44198eb8b5502a9ff4dc2176127fe43f4df658c7fe909dc1e7dff947553ba10c",
+"size": 2405
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtHead_Low_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtHead_Low_Inst.uexp",
+"sha256": "655690dcc1d2eb04600cb4ad39de3fb5324511c7dc3af38bbc59ebe950a689b7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtLegs_Low_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtLegs_Low_Inst.uasset",
+"blob": "e8ff929ac36b4ee7.bsdiff",
+"sha256": "d8f236ec136598a0116b6aeb3fab6beaa80166a2472db364387731f473b0880d",
+"size": 2476
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtLegs_Low_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtLegs_Low_Inst.uexp",
+"sha256": "7c29888b0735e99c9413b736dc6b1c28d64ccdb86b3f990317d61c84061eb11f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtNeck_Low_Inst.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtNeck_Low_Inst.uasset",
+"blob": "c22c908a03d6ed85.bsdiff",
+"sha256": "616b489e58dd8a2ec6487c1edf2ee0dffe6918838df6ddd6f3fe9aef3669d146",
+"size": 2405
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtNeck_Low_Inst.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/Lobby/BatmanArtNeck_Low_Inst.uexp",
+"sha256": "655690dcc1d2eb04600cb4ad39de3fb5324511c7dc3af38bbc59ebe950a689b7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/MI_1030001_Equip_03.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/MI_1030001_Equip_03.uasset",
+"blob": "eb75b71022c23a69.bsdiff",
+"sha256": "0df290486921271dd944d03a7a314a6fb84431656b8e2f328e3c56c38d830ad2",
+"size": 1213
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/MI_1030001_Equip_03.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Materials/MI_1030001_Equip_03.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_1030_1030001.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_1030_1030001.uasset",
+"blob": "7adcd441f53ae56f.bsdiff",
+"sha256": "974e3bb72c870e6895176f775e1370549d4811cf4f941b4a976dbd7955fdcfa4",
+"size": 13637
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_1030_1030001.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_1030_1030001.uexp",
+"blob": "af93af11187909be.bsdiff",
+"sha256": "2225e52bb4b0c0b8261431318a6ea8975c821b8558eadeb5bf95eb0f500ff439",
+"size": 30148130
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_1030_1030001_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_1030_1030001_Lobby.uasset",
+"blob": "04ac4d71e990871f.bsdiff",
+"sha256": "122ece779201507f4511d4084c3372b0ef349fd3f47fdbe929f8c1e8b8c89834",
+"size": 13835
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_1030_1030001_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_1030_1030001_Lobby.uexp",
+"sha256": "ff899186fe3a702bd3093cae8ca8a2dc8a2eb09d463042d999a6d0971741833d"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_Shell_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_Shell_Lobby.uasset",
+"blob": "0c1cf5b521675153.bsdiff",
+"sha256": "a559334bb2c835873513252910bb7b8e71c5e3d8641f65d7c2afa5e06504e136",
+"size": 21024
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_Shell_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Meshes/SK_Shell_Lobby.uexp",
+"sha256": "9733789da0e9742092c01134a6e68572fd7e0643b325ea3706ad395276e02e11"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_D.uasset",
+"sha256": "bb7889bf7ef79c5cd99b42c5fe6d442bce2b215e8a924d7c21587a1d2e6800c4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_D.uexp",
+"sha256": "1901f2f3dbea7f33ac0c1b16ed33021c229e21c56791012d5f96de3ae9e1d33f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_N.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_N.uasset",
+"sha256": "ab3a8a16889e9163d75a6d0113d11e613e771d64dfbf74ca6080eb6071b4b3cb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_N.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_N.uexp",
+"sha256": "9a90c98847401138ffca43f2bf1f8ff902d4262c1d479d02d02431314d6bf0e5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_ORM.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_ORM.uasset",
+"sha256": "97637c1fae01acb07d4ffaaa9bce167bd1fa162baca288e4819cf4850bc194cf"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_ORM.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatarangV2_ORM.uexp",
+"sha256": "ff39d4711a3a1391288b07c03fe28bf77af10d8e627151aae692eb4053cf8a35"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsAlbedo.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsAlbedo.uasset",
+"sha256": "bde867231dccd24557d1bbd2ea396f47ea839d9f6c4dfedbe2a232609e3008f1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsAlbedo.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsAlbedo.uexp",
+"sha256": "7eb2e01d4ad903263472ccf9e7ddcc2547e03aef6c97e99b2b86f9fddd424fc4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsNormal.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsNormal.uasset",
+"sha256": "4e56cfcc0b180d23a4eac90ff67d864d76280140195d4aed97cdaa789cf62851"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsNormal.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsNormal.uexp",
+"sha256": "58f124f25bc3accde233d0949dadf2a6c7f442fef6ed1067890eab4b32a2ffbb"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsOcc.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsOcc.uasset",
+"sha256": "8923f7bcf6e8292f280af20fb6c0cff6fc82f9386f5932f2f772c9566aec8a6c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsOcc.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanArmsOcc.uexp",
+"sha256": "18bdcd9c7fbd820143c24031153c04f6fc3d728d9c42f4f929d41cff7ec94644"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltAlbedo.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltAlbedo.uasset",
+"sha256": "6a00c8909ec456a718cbaac3ce052bb3b01f6abbf7a52bc007a5c3ca8dd9a316"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltAlbedo.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltAlbedo.uexp",
+"sha256": "f96682dd3f989d1719351f19a312f5a712d26107b8fce5c4bb3ff328d50b5667"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltNormal.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltNormal.uasset",
+"sha256": "00f48b76e0da57621267217d24eb6ea10c3056377f17ff259ee3824ec58cb3a8"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltNormal.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltNormal.uexp",
+"sha256": "869ce2bb6a84d020783f73d443488e4328d32a45e961f49a8f3c091fddd411bc"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltOcc.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltOcc.uasset",
+"sha256": "cdeb2c6d5f12900a20b3b802e0066fa29d0fa5130448866a63b6b2d6c9ac51c8"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltOcc.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanBeltOcc.uexp",
+"sha256": "20c44d19112a0a7f43bc1038f9bdefc4aa5bba95a12cd6283ae586f8f6fa6300"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeAlbedo.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeAlbedo.uasset",
+"sha256": "e6b6503824f1b912a4abb3ab86cb6eaf2a499ff41a8fd211faf69cc025a9ed7c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeAlbedo.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeAlbedo.uexp",
+"sha256": "c3b0e13b7c35163469eee5b939a369c07cefed01eda95a7a37af5b5188e36701"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeNormal.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeNormal.uasset",
+"sha256": "72faf55048ccc2b9d11bfb804bf613b2efe015cc718fa308a8c82c992568bdd1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeNormal.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeNormal.uexp",
+"sha256": "01aa8acdc79539b0a367527615b3c0aa5c42fd6a6fc6efbb3313b70af5dd2f50"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeOcc.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeOcc.uasset",
+"sha256": "0d1c27160acb552be53e0eba6dc6b7cf4ce5a9c8233e4b46b6816558c3147318"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeOcc.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanCapeOcc.uexp",
+"sha256": "a40081e10b3719bee153e90e44f8b09839ad25937312ceb9e0220090a1a1e39c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestAlbedo.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestAlbedo.uasset",
+"sha256": "75cfeb2c7991b17483dd20f84b1ea0b6761736fd5df4b43fa91f2b8babf6dac7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestAlbedo.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestAlbedo.uexp",
+"sha256": "89e9ce8552df5f73a83ea7395c0ba414e15144cd268e4e3c2749ef1013cf467e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraAlbedo.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraAlbedo.uasset",
+"sha256": "9ea7cf99791dab7b7d4a21162985a5face4367455e042b418b67def781472349"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraAlbedo.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraAlbedo.uexp",
+"sha256": "6961ba9766a8bbd96eac35a6df84a1073b6b7465f22944f041b5f58cbea22734"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraNormal.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraNormal.uasset",
+"sha256": "82a9ec50a6ff7c10c1107e481cd543fd926b161b50a82a2be2c444ba20e4e564"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraNormal.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraNormal.uexp",
+"sha256": "316d3506a1222d83d65533de6aaaf1df293cbd28978b9ff5e0b0b81ea0f80a47"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraOcc.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraOcc.uasset",
+"sha256": "f4d27060963d04ee645ad44ad76e6df710d99a4b23b953fcbd756df8a6a089f7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraOcc.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestExtraOcc.uexp",
+"sha256": "b54914b6e973cc2164bdb9afdfd58acea19cf95c5e905faf8db5c5b8586b63c4"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestNormal.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestNormal.uasset",
+"sha256": "fe86a2415a0c906b392186b7ceaaf2acb729cd2cb2e1be0a69e35763003a9b4f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestNormal.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestNormal.uexp",
+"sha256": "d2859dcc16168ee92a06fdc5bef74c3d8f3b58262d19c5ed02a7929168997fd9"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestOcc.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestOcc.uasset",
+"sha256": "19aa3f8e22b04164fa574f31b6bc103579d216f6cee34c61c477ada5dfc9125c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestOcc.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanChestOcc.uexp",
+"sha256": "8ea885a3924b0055491930154244dc90fa7ad044612617f37bc28d5b30cdc075"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanFace_E.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanFace_E.uasset",
+"sha256": "a95f04641c0e422e159073bb63a2892fed2d4b8c9da4533858d75b7b690e33bc"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanFace_E.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanFace_E.uexp",
+"sha256": "579aaa427db2901112f1ca24986fab1b3adc9e1b7b19f8db0102bb14a0ee765f"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandAlbedo.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandAlbedo.uasset",
+"sha256": "5e334c5f47cc27970d282bd5d40ab42d08829a0b5c5d6b0785c1d982a590bf79"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandAlbedo.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandAlbedo.uexp",
+"sha256": "d6a7c1299566471887d8c6fbf3369ab8a153e89312f7c301b2802d521c951ce0"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandNormal.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandNormal.uasset",
+"sha256": "6e2f7975222e4b6eb65a456d793806f3865f067efbcccbc0c188ff4204c12e74"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandNormal.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandNormal.uexp",
+"sha256": "b88a7267fcd44a5db9296d6ba4efd6075ee5731dd0ef11a1f2be663a59d3b51c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandOcc.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandOcc.uasset",
+"sha256": "8b7197974a899edf1f95b83953683d645b7195381fcc504cc2121cc67574ca5a"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandOcc.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHandOcc.uexp",
+"sha256": "79c1422b73855e3ed0c99d100936da72499e83a73303b8208e9ff61cd0ea3125"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadAlbedo.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadAlbedo.uasset",
+"sha256": "d9da8a675c93851c926ce6810a080c61b05e90377966b42f77c75f52fff2898e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadAlbedo.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadAlbedo.uexp",
+"sha256": "cb36d88a2b89a7c323935bece165740657f6ee15c82ca60a18c403efbb97d148"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadNormal.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadNormal.uasset",
+"sha256": "d65d4be22d50798c5415c0fd68acb130322df09295c712f46e9109b7b0a7f74c"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadNormal.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadNormal.uexp",
+"sha256": "ee3738c6b9a742cd69b4c24a173144b44938573003622feff52820d1a4bcbeee"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadOcc.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadOcc.uasset",
+"sha256": "e675b6460f00ef283975ff51ea4f37b5aad8d891b8f7dd0421af61e89d2d0e87"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadOcc.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanHeadOcc.uexp",
+"sha256": "b538ad8eab9def6117b12dc61d1455ff0644f7170aec49f6bb732553370875ee"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsAlbedo.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsAlbedo.uasset",
+"sha256": "bab46dd772d8b995e317d1ae792f35b9b7e49fd28af99b97b5585e8c942f3663"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsAlbedo.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsAlbedo.uexp",
+"sha256": "8ee6435f2fab87b4029097665b87ab9e0f6519133e3767a3bed110298eaecade"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsNormal.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsNormal.uasset",
+"sha256": "df76b2a7ea9c5254b57682abd6ab65d8672e45e51f4084eb601894a8ad481403"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsNormal.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsNormal.uexp",
+"sha256": "bd47c6192aee0ac6f059f5d10ffe3548dfb675ae61447e57b27f317f293429be"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsOcc.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsOcc.uasset",
+"sha256": "600a5c34cc678063e958f15261bfc66e79e3799a5eb5e8c16b7b91dc7b7e6f77"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsOcc.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanLegsOcc.uexp",
+"sha256": "481933d0d2ccb11c8529eb47dd2b5081c40f0df68c41991a5afeaaabe9c23ca2"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckAlbedo.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckAlbedo.uasset",
+"sha256": "8685b6746f449a872cc9904f2e762d50f88a81f8112e9626eb9ba9701c27a2f9"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckAlbedo.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckAlbedo.uexp",
+"sha256": "8cb7eb3dae9d790879ee46ea135e57d42d4f6efc2c4044106feec65e0be0f028"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckNormal.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckNormal.uasset",
+"sha256": "f8c1c961b36a3715e5b01a689265627c9db9f944b6666da3e12042f3713f3a53"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckNormal.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckNormal.uexp",
+"sha256": "45ed53711fbc29fbfea91566959acdf826a69249094f8da8b52b6644a4ebb7e2"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckOcc.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckOcc.uasset",
+"sha256": "a17602c590fc7e81b0e83e46516d32e28ef443d54fefe0921e73919b13bcbccc"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckOcc.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Texture/BatmanNeckOcc.uexp",
+"sha256": "9c91d9edc1a01ce30e23b84db90dee8f2b84b0c85da49df5c426cef0e9ce250e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Weapons/Anka/Meshes/SK_WP_1030001_Anka.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Weapons/Anka/Meshes/SK_WP_1030001_Anka.uasset",
+"blob": "e5efab7caca7ce3d.bsdiff",
+"sha256": "e62e5b2313122502c6c1f1e02fe4a36e70404372beddd1e842ff3fc1c0ee3cfe",
+"size": 4146
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Weapons/Anka/Meshes/SK_WP_1030001_Anka.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Weapons/Anka/Meshes/SK_WP_1030001_Anka.uexp",
+"sha256": "e98cc30e665c4b27d5d25e075628e1a52325ab621ec9296f0d79ffd7602c871b"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Weapons/CrescentDarts/Meshes/SK_WP_1030001_CrescentDarts.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Weapons/CrescentDarts/Meshes/SK_WP_1030001_CrescentDarts.uasset",
+"blob": "b7c54b8094028221.bsdiff",
+"sha256": "98a820ff5d9c0c3ba1b7f86ba1e9fb45ec634a844221d6169d03748a110a999e",
+"size": 4239
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030001/Weapons/CrescentDarts/Meshes/SK_WP_1030001_CrescentDarts.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030001/Weapons/CrescentDarts/Meshes/SK_WP_1030001_CrescentDarts.uexp",
+"blob": "af6e3a2098e50f01.bsdiff",
+"sha256": "2968729a52d7622a47739f636bcd5d04f53df8ddd873704f7f5f53e85a866d59",
+"size": 218343
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030100/Materials/MI_1030100_Equip_03.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1030/1030100/Materials/MI_1030100_Equip_03.uasset",
+"blob": "dcbe53d43789905f.bsdiff",
+"sha256": "4af5bdbdde97f467a5c4652a8854f1c69bdbeb0c0796870216768125387892f4",
+"size": 1213
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1030/1030100/Materials/MI_1030100_Equip_03.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1030/1030100/Materials/MI_1030100_Equip_03.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+}
+]
+}
+}
+}

@@ -1,0 +1,173 @@
+{
+ "format": 2,
+ "mod": "5186",
+ "archive": "5186-13141-Male Luna Snow (Cherry Delight)-5186-1-0-1-1765362852.zip",
+ "archive_sha256": "2f105179b2e9ebfa5e2a8478db8b0ac144166d2508738dab3fb7563faa050c35",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "MaleLunaSnow_Dessert-Windows_Fixed_9999999_P.pak",
+  "MaleLunaSnow_Dessert-Windows_Fixed_9999999_P.ucas",
+  "MaleLunaSnow_Dessert-Windows_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "MaleLunaSnow_Dessert\\MaleLunaSnow_Dessert-Windows_9999999_P.utoc",
+     "MaleLunaSnow_Dessert\\MaleLunaSnow_Dessert-Windows_9999999_P.ucas",
+     "MaleLunaSnow_Dessert\\MaleLunaSnow_Dessert-Windows_9999999_P.pak"
+    ]
+   },
+   "source": "MaleLunaSnow_Dessert-Windows_9999999_P",
+   "category": "mesh+texture+anim",
+   "output": "MaleLunaSnow_Dessert-Windows_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/MaleLuna_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/MaleLuna_Lobby.uasset",
+     "blob": "e332bcfe056e3020.bsdiff",
+     "sha256": "6c9df773dea033d0097f826922881db33dfee343517b2147df7e6889374fe45e",
+     "size": 5956
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031001/MaleLuna_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031001/MaleLuna_Lobby.uexp",
+     "sha256": "7efc06cd9e64f327d17c6c5cf22aec8aa10eb4c8945c356665612c5ef63c396c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031308/Meshes/SK_1031_1031308.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031308/Meshes/SK_1031_1031308.uasset",
+     "blob": "4299a9e9ffd2bce0.bsdiff",
+     "sha256": "df2b25f1f15af0c2f8c7846f75b415f2f8280670329f218e56285852b4d6e550",
+     "size": 20094
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031308/Meshes/SK_1031_1031308.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031308/Meshes/SK_1031_1031308.uexp",
+     "blob": "8efc46c120a7b155.bsdiff",
+     "sha256": "3ebd0e26662a21c852cb67c56ebbc9bdc9d009d01552da8e4b00441ecc8784d2",
+     "size": 8297709
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031308/Meshes/SK_1031_1031308_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031308/Meshes/SK_1031_1031308_Lobby.uasset",
+     "blob": "7f9cc20add183124.bsdiff",
+     "sha256": "0ec0cd242d6ec8022b280898c1e5138e17daf9c078c4a726bb243d873cc007e1",
+     "size": 29303
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031308/Meshes/SK_1031_1031308_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031308/Meshes/SK_1031_1031308_Lobby.uexp",
+     "sha256": "5d2bc8c11f687c6b5a22b4ed16fa9920dea46cec91d8704dca13575419152b08"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_D.uasset",
+     "sha256": "409c579e992041899849caa8d06d23aff92b1f1aa2a85159c1ddd3f22b06e459"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_D.uexp",
+     "sha256": "6d9a2e75a103f55cf1993dad22bf79cb4e35656acfa6ee5fd38b4bb09777e263"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_N.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_N.uasset",
+     "sha256": "84bbf83813fb4d598c98b63060a10e8d87e8f3af72358aa84ffdab3c2c9a27cd"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_N.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_N.uexp",
+     "sha256": "c693a0bc7457dbfbf272462d1968e477329c188eb685fb0711e6807476fc3860"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_S.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_S.uasset",
+     "sha256": "2e9be501dd277862b1bdac88bbbe582304960fd01af9f4e89161f1f0edf74241"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_S.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031308/Texture/T_1031308_Head_S.uexp",
+     "sha256": "1fec6e6568e6fbee80ea202bdf0b264f47d0537dea55068308b6b12b9d066791"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031310/Meshes/SK_LunaSnow_1031310.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031310/Meshes/SK_LunaSnow_1031310.uasset",
+     "blob": "8d953fee944d30f5.bsdiff",
+     "sha256": "93f93bbd2dc6691c5fb6bad5f2e0b6942795d574d6ace5a1f2b9bf35af7caf1b",
+     "size": 20481
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031310/Meshes/SK_LunaSnow_1031310.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031310/Meshes/SK_LunaSnow_1031310.uexp",
+     "sha256": "6743839e8e023fe22aa27cab83b173acadef52c431f835af0960a19d3ed1feec"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031310/Meshes/SK_LunaSnow_1031310_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031310/Meshes/SK_LunaSnow_1031310_Lobby.uasset",
+     "blob": "de29963e71d42d3e.bsdiff",
+     "sha256": "8ea54e3b398bdb25ef9c525dc01048172e5e11cd5137afef062a9922497f4f05",
+     "size": 29550
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031310/Meshes/SK_LunaSnow_1031310_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031310/Meshes/SK_LunaSnow_1031310_Lobby.uexp",
+     "sha256": "94a92878b3247acf8b1c11c21ee35fd184474d8c73f002f4d4b123caad4c0629"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031311/Meshes/SK_LunaSnow_1031311.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031311/Meshes/SK_LunaSnow_1031311.uasset",
+     "blob": "becca9d8b5bf3aac.bsdiff",
+     "sha256": "bf2b511f74c7955d1b09fd0ad75f1b866b974a753c1a4abded5eb3d1f1abf108",
+     "size": 20263
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031311/Meshes/SK_LunaSnow_1031311.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031311/Meshes/SK_LunaSnow_1031311.uexp",
+     "sha256": "7188eb05feddc3aea502c49b496c3ba02af9cc36f18c35e38a16cbce0a4c5d8c"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031311/Meshes/SK_LunaSnow_1031311_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031311/Meshes/SK_LunaSnow_1031311_Lobby.uasset",
+     "blob": "bb50d19e77aa9e5a.bsdiff",
+     "sha256": "50a60cd37d66994c2056e332cdb774014eac46e61a91276cc668f01ba9923106",
+     "size": 29874
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1031/1031311/Meshes/SK_LunaSnow_1031311_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1031/1031311/Meshes/SK_LunaSnow_1031311_Lobby.uexp",
+     "sha256": "dee11c94f4ebe3377b4d5ece4147c6cfcf764380c4cd2322c41cff4106de2ee0"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

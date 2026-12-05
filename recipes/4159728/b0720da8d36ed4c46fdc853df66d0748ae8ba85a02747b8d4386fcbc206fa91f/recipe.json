@@ -1,0 +1,134 @@
+{
+"format": 2,
+"mod": "14102",
+"archive": "14102-38951-Scenario 14102 1 2026-10-24T04-40Z tiXf6ZLFs.zip",
+"archive_sha256": "b0720da8d36ed4c46fdc853df66d0748ae8ba85a02747b8d4386fcbc206fa91f",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Scenario_Emote_Fixed_9999999_P.pak",
+"Scenario_Emote_Fixed_9999999_P.ucas",
+"Scenario_Emote_Fixed_9999999_P.utoc",
+"Scenario_Music_70Percent_Fixed_Files_9999999_P.pak",
+"Scenario_Music_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Scenario_Emote\\Scenario_Emote_9999999_P.utoc",
+"Scenario_Emote\\Scenario_Emote_9999999_P.ucas",
+"Scenario_Emote\\Scenario_Emote_9999999_P.pak"
+]
+},
+"source": "Scenario_Emote_9999999_P",
+"category": "anim",
+"output": "Scenario_Emote_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110.uasset",
+"blob": "d0a9003dcb5870ee.bsdiff",
+"sha256": "59f77eeba2cf7fefe839d9ed57a98081a9ec97d6441f691ace37f915898665f6",
+"size": 2318
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110.uexp",
+"sha256": "6a08ca2544efd21866b59e0917e0d8b24dd73c02c7a49dfb142e8153f5ba8225"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_Lobby.uasset",
+"blob": "72aaabd309a231b3.bsdiff",
+"sha256": "8934cd1983f5ecda487b9c6283d658b7f86f9c3a1510d68b58046827be148b7e",
+"size": 2348
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_Lobby.uexp",
+"sha256": "a504c1d8f9342583bf9bdbb1327f2d2fad3706faaa21e6ae438e91672f75f89e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_Lobby_MT.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_Lobby_MT.uasset",
+"blob": "38b7122d5251f830.bsdiff",
+"sha256": "2b71a288dded816974bc4632302bc7f46daf8959822d5d33250d8a31f7716720",
+"size": 7413
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_Lobby_MT.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_Lobby_MT.uexp",
+"sha256": "2e08882d1eec01b19052a9f5c8c4e12cfe718e078b5552939943611f23b96230"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_MT.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_MT.uasset",
+"blob": "8e2a7f192c727b3b.bsdiff",
+"sha256": "12b48889b7dd785e0a57021e0339e9d461abf441f1a644ddb733db7d6cc9ca72",
+"size": 7247
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_MT.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1036/1036001/Animations/Emotes/Emote_10365082110_MT.uexp",
+"sha256": "ee089fca129a44629a36d697c5f80f0c2abe5de4cb280557acdd101c2097822a"
+}
+]
+},
+"v1": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Scenario_Music\\Scenario_Music_9999999_P.pak"
+]
+},
+"source": "Scenario_Music_9999999_P",
+"category": "empty",
+"output": "Scenario_Music_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1036508.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1036508.bnk",
+"blob": "46dd5a3a21c0c413.bsdiff",
+"sha256": "4d5408633f0797e857fdcd7453d28e7ef50dd2868965f1621bfb4af7d10908f6",
+"size": 1450152
+}
+]
+},
+"v2": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Scenario_Music_70Percent\\Scenario_Music_70Percent_9999999_P.pak"
+]
+},
+"source": "Scenario_Music_70Percent_9999999_P",
+"category": "empty",
+"output": "Scenario_Music_70Percent_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1036508.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1036508.bnk",
+"blob": "0d85d67e2e961780.bsdiff",
+"sha256": "686d03bf656974d5a711ed517da4bb1b58a0ed4e7771f8549737cecb4468d61d",
+"size": 1450157
+}
+]
+}
+}
+}

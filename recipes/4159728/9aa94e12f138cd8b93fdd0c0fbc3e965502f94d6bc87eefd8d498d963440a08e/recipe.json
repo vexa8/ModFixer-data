@@ -1,0 +1,38 @@
+{
+"format": 2,
+"mod": "2291",
+"archive": "2291-7013-Bonk_with_metal_pipe_9999999_P-2291-1-0-1746525640.zip",
+"archive_sha256": "9aa94e12f138cd8b93fdd0c0fbc3e965502f94d6bc87eefd8d498d963440a08e",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Bonk_with_metal_pipe_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"Bonk_with_metal_pipe_9999999_P.utoc",
+"Bonk_with_metal_pipe_9999999_P.ucas",
+"Bonk_with_metal_pipe_9999999_P.pak"
+]
+},
+"source": "Bonk_with_metal_pipe_9999999_P",
+"category": "audio",
+"output": "Bonk_with_metal_pipe_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"blob": "2ebe3bbd92d05a64.bsdiff",
+"sha256": "873fd565d6279c6679c2eb4a3e999e2ccab2a047d8122301ce8914cf6903a177",
+"size": 13649346
+}
+]
+}
+}
+}

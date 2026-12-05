@@ -1,0 +1,65 @@
+{
+ "format": 2,
+ "mod": "3747",
+ "archive": "3747-10704-Remove Cover Up Top and Accessories-3747-4-0-1758318531.zip",
+ "archive_sha256": "5ae74c957cb88db5bfed2f1c8f6bccebb2ad28bcf416f65b67c46591c5c78478",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "psy502RemovedAcc_Fixed_9999999_P.pak",
+  "psy502RemovedAcc_Fixed_9999999_P.ucas",
+  "psy502RemovedAcc_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "psy502RemovedAcc_9999999_P.utoc",
+     "psy502RemovedAcc_9999999_P.ucas",
+     "psy502RemovedAcc_9999999_P.pak"
+    ]
+   },
+   "source": "psy502RemovedAcc_9999999_P",
+   "category": "mesh",
+   "output": "psy502RemovedAcc_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048502/Meshes/SK_1048_1048502.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048502/Meshes/SK_1048_1048502.uasset",
+     "blob": "c64616513a34a824.bsdiff",
+     "sha256": "8d40c80f5e0d36c2cefcd3005df0b07b3d7bf45297464e433df65a8e5991d753",
+     "size": 13473
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048502/Meshes/SK_1048_1048502.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048502/Meshes/SK_1048_1048502.uexp",
+     "sha256": "b4f2fef5a8cfd933e607d11a1ca4219a166850726d636b39c81e882dd719de14"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048502/Meshes/SK_1048_1048502_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048502/Meshes/SK_1048_1048502_Lobby.uasset",
+     "blob": "f835bab0de0bf221.bsdiff",
+     "sha256": "79242f96c8e503145621a152ef4c809868ba08a6a540e9efba3c0afe5f691494",
+     "size": 25182
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1048/1048502/Meshes/SK_1048_1048502_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1048/1048502/Meshes/SK_1048_1048502_Lobby.uexp",
+     "sha256": "258ab67d4e88722a07270e288df1a7279abb64b69d5414b2794f74954268f2e6"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

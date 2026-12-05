@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4858",
+"archive": "4858-13128-YuGiOh Ult Heart of the cards File-4858-2-0-1765340877.rar",
+"archive_sha256": "28a2c6cb0001fa95e9692515b9385e6b33a85dd436dfec8ebe9384afc0357c71",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"YugiMutoGambitUltHeart_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"YugiMutoGambitUltHeart_9999999_P.pak"
+]
+},
+"source": "YugiMutoGambitUltHeart_9999999_P",
+"category": "audio",
+"output": "YugiMutoGambitUltHeart_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1058001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1058001.bnk",
+"blob": "8f990a005195998f.bsdiff",
+"sha256": "e0ca4e19d875fd4303aceb1772e53e14dfad67f8bb316b0602e1f8ed16f85e62",
+"size": 1812939
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

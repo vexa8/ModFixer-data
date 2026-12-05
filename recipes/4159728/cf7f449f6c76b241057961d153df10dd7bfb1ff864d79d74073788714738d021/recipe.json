@@ -1,0 +1,69 @@
+{
+ "format": 2,
+ "mod": "6189",
+ "archive": "6189-15561-Disco Invis long hair-6189-1-1769257770.rar",
+ "archive_sha256": "cf7f449f6c76b241057961d153df10dd7bfb1ff864d79d74073788714738d021",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "DiscoInvis_Fixed_9999999_P.pak",
+  "DiscoInvis_Fixed_9999999_P.ucas",
+  "DiscoInvis_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "DiscoInvisLonghair\\DiscoInvis_9999999_P.utoc",
+     "DiscoInvisLonghair\\DiscoInvis_9999999_P.ucas",
+     "DiscoInvisLonghair\\DiscoInvis_9999999_P.pak"
+    ]
+   },
+   "source": "DiscoInvis_9999999_P",
+   "category": "mesh",
+   "output": "DiscoInvis_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050302/Meshes/SK_1050_1050302.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050302/Meshes/SK_1050_1050302.uasset",
+     "blob": "ef2d126a67c9615c.bsdiff",
+     "sha256": "cb6739126cc59dd13c5653295c584c99d1976d13e22b1f493f0393887300c053",
+     "size": 14554
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050302/Meshes/SK_1050_1050302.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050302/Meshes/SK_1050_1050302.uexp",
+     "blob": "21ecc2d7d575ea75.bsdiff",
+     "sha256": "d01a0eae18517e14c1040321a3c765f4748b11d6f3ffb7a08df6e3e6f58d27c5",
+     "size": 5565466
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050302/Meshes/SK_1050_1050302_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050302/Meshes/SK_1050_1050302_Lobby.uasset",
+     "blob": "a6fdf4827ebf6827.bsdiff",
+     "sha256": "eb5d96e31e4d8b7e6a50c2157e95d847b59ac359e7cd3d88769f1c3707809d5e",
+     "size": 14602
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1050/1050302/Meshes/SK_1050_1050302_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1050/1050302/Meshes/SK_1050_1050302_Lobby.uexp",
+     "blob": "c05b96ca8f191bef.bsdiff",
+     "sha256": "5a2c2f9f2b793d678ced76f97a6b206cc3a32ff2f2df06ccd19400141a3462ef",
+     "size": 5566511
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

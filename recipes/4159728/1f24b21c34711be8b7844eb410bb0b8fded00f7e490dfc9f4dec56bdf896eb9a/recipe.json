@@ -1,0 +1,48 @@
+{
+"format": 2,
+"mod": "4849",
+"archive": "4849-12039-Gambit Ult Replacer-4849-1-1763141868.rar",
+"archive_sha256": "1f24b21c34711be8b7844eb410bb0b8fded00f7e490dfc9f4dec56bdf896eb9a",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Gambit_ULT_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Gambit_ULT_9999999_P.pak"
+]
+},
+"source": "Gambit_ULT_9999999_P",
+"category": "audio",
+"output": "Gambit_ULT_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "chunknames",
+"op": "same",
+"from": "chunknames",
+"sha256": "c291ec1fa112ecf411960a500ba54cf187d739dbc0c56c8d9b06597274878bd4"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1058001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1058001.bnk",
+"blob": "dbdb10e2eda52531.bsdiff",
+"sha256": "493d07929836083a6d89fa1b308b3bd97fb5251875fa5161cc693eef53f4830a",
+"size": 1570955
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

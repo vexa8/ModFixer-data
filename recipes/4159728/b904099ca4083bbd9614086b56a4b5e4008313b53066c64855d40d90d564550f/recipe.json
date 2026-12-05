@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "665",
+"archive": "665-6202-XiaoHongShu.v2.zip download-665-2-0-1743196701.zip",
+"archive_sha256": "b904099ca4083bbd9614086b56a4b5e4008313b53066c64855d40d90d564550f",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Iron-Fist-XiaoHongShu_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Iron-Fist-XiaoHongShu_9999999_P.pak"
+]
+},
+"source": "Iron-Fist-XiaoHongShu_9999999_P",
+"category": "audio",
+"output": "Iron-Fist-XiaoHongShu_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1052001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1052001.bnk",
+"blob": "a17543c2f1695d40.bsdiff",
+"sha256": "66f239a42a10dea4d4ecc21416811e66e902fa1bec46291539a9d440a17402fb",
+"size": 1814916
+}
+]
+}
+}
+}

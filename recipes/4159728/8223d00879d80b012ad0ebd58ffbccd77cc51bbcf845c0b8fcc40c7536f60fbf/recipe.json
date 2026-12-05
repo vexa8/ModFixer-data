@@ -1,0 +1,62 @@
+{
+"format": 2,
+"mod": "6828",
+"archive": "6828-17241-Mesh-6828-1-0-1771605707.rar",
+"archive_sha256": "8223d00879d80b012ad0ebd58ffbccd77cc51bbcf845c0b8fcc40c7536f60fbf",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"CG_EmmaPirate_MeshEdit_Fixed_9999999_P.pak",
+"CG_EmmaPirate_MeshEdit_Fixed_9999999_P.ucas",
+"CG_EmmaPirate_MeshEdit_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"CG_EmmaPirate_MeshEdit_9999999_P.utoc",
+"CG_EmmaPirate_MeshEdit_9999999_P.ucas",
+"CG_EmmaPirate_MeshEdit_9999999_P.pak"
+]
+},
+"source": "CG_EmmaPirate_MeshEdit_9999999_P",
+"category": "mesh",
+"output": "CG_EmmaPirate_MeshEdit_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1053/1053502/Meshes/SK_1053_1053502.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1053/1053502/Meshes/SK_1053_1053502.uasset",
+"blob": "5628542e53dd83c1.bsdiff",
+"sha256": "893610191761e8d3a9a3c7e6ef666c2efb4e5b9444d8d7e895810b945048f21c",
+"size": 15947
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1053/1053502/Meshes/SK_1053_1053502.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1053/1053502/Meshes/SK_1053_1053502.uexp",
+"blob": "e3ff8c3d2d9122a2.bsdiff",
+"sha256": "d7211c478523e1b9a9c9629899a0808e67d6b2557dcc4ddb89874efc68526823",
+"size": 7219201
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1053/1053502/Meshes/SK_1053_1053502_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1053/1053502/Meshes/SK_1053_1053502_Lobby.uasset",
+"blob": "051914bc799404c0.bsdiff",
+"sha256": "eebc91412c67808997c732a3f990753258a5b0ffc3fc219345c539726f3a45c3",
+"size": 15958
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1053/1053502/Meshes/SK_1053_1053502_Lobby.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1053/1053502/Meshes/SK_1053_1053502_Lobby.uexp",
+"sha256": "c01e74b4b0e11923274a1d0e6d9b04f84e4eb7c1883573d4ae5cb948fac557ec"
+}
+]
+}
+}
+}

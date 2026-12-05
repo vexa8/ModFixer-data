@@ -1,0 +1,128 @@
+{
+"format": 2,
+"mod": "5686",
+"archive": "5686-14261-Twilight Duo Long Hair Dagger-5686-1-0-1767137304.rar",
+"archive_sha256": "3ddbbbf64c9c7e3b3be4bbcf587e3d09432e6caaee0e1a17259703cc75859552",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"TwilightDuoDaggerLongHair_Fixed_9999999_P.pak",
+"TwilightDuoDaggerLongHair_Fixed_9999999_P.ucas",
+"TwilightDuoDaggerLongHair_Fixed_9999999_P.utoc"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "iostore",
+"Files": [
+"TwilightDuoDaggerLongHair_9999999_P.utoc",
+"TwilightDuoDaggerLongHair_9999999_P.ucas",
+"TwilightDuoDaggerLongHair_9999999_P.pak"
+]
+},
+"source": "TwilightDuoDaggerLongHair_9999999_P",
+"category": "mesh+material+texture",
+"output": "TwilightDuoDaggerLongHair_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Materials/10250/Hair.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Materials/10250/Hair.uasset",
+"blob": "4da43de602591871.bsdiff",
+"sha256": "fe31b4640dca52c0580ade1bfa166ba951027ba7e029363b54168f444b2dd8b6",
+"size": 2509
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Materials/10250/Hair.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Materials/10250/Hair.uexp",
+"sha256": "31434593593c5dff0ce86c7c59cd7339205096c8f7de8b52567f728463f33482"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Materials/10250/Lights.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Materials/10250/Lights.uasset",
+"blob": "3504655faae31ae3.bsdiff",
+"sha256": "a4b83b87a0404812eb0be0ec12d49787ac6ff567f1932aeb58460ba4cc59041d",
+"size": 1232
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025001/Materials/10250/Lights.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025001/Materials/10250/Lights.uexp",
+"sha256": "0214805033d468e82d3fb7680678cf380c868f2693f3d8ecc7cac786abc1cdd7"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301.uasset",
+"blob": "ec1c32cc96160467.bsdiff",
+"sha256": "743baa9da6ef28655075b4734448939fbc59ede2b622695fdf80a5c9d4c0b717",
+"size": 19437
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301.uexp",
+"blob": "a3b60ce0f350f0bc.bsdiff",
+"sha256": "e64f13d2696ae3b47253c9878ab71b340fe128ba7e239cc3c9b404a140a21e0b",
+"size": 10612801
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_Lobby.uasset",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_Lobby.uasset",
+"blob": "ca0cd2b2841f3a78.bsdiff",
+"sha256": "31c991cfabdfdfa70fb5bfce0645e1a37d0369bf2145a0805dea57e983ac74c2",
+"size": 30131
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_Lobby.uexp",
+"op": "patch",
+"from": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_Lobby.uexp",
+"blob": "3f566a41cefc04c8.bsdiff",
+"sha256": "c31978dcb185e4330823d58539d9a5e158fd51c509a3e874329737bf06286b51",
+"size": 11011010
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_Lobby_PhysicsAsset.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_Lobby_PhysicsAsset.uasset",
+"sha256": "540875eddcf706f63ddf4cd594764d696361ac133e0f447f987ec3408dce43d5"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_Lobby_PhysicsAsset.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_Lobby_PhysicsAsset.uexp",
+"sha256": "890279720958d22b18183b84ce46d3657adec6f8049654303e8119ebada4acd1"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_PhysicsAsset.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_PhysicsAsset.uasset",
+"sha256": "dbd6b92e2d25be5b332f20d2acf94fdcf47c984c45ea980747a738e82d0a8a7e"
+},
+{
+"file": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_PhysicsAsset.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/Characters/1025/1025301/Meshes/10250/SK_10250_1025301_PhysicsAsset.uexp",
+"sha256": "e8fecad3741fc6e124c3af874968b1b236e56052eebe31a97195442f8496ea06"
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1025/T_MVP_1025301.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1025/T_MVP_1025301.uasset",
+"sha256": "6949b4854c3be2734402e6fa956e7d6de5ad26461becd1eb651b18dc5d746e8e"
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1025/T_MVP_1025301.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/VFX/Textures/MVP/LastFrame/1025/T_MVP_1025301.uexp",
+"sha256": "60a21d2cfc009d9911914654240db452b98c6086c83696cf65c22434702d3bfb"
+}
+]
+}
+}
+}

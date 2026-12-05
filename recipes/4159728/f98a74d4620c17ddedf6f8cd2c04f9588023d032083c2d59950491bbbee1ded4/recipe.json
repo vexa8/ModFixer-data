@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "6215",
+"archive": "6215-15850-Invisible Woman - John Cena Ult Music Mod-6215-1-0-1-1769659562.zip",
+"archive_sha256": "f98a74d4620c17ddedf6f8cd2c04f9588023d032083c2d59950491bbbee1ded4",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"InvisibleWomanJohnCena_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"InvisibleWomanJohnCena_9999999_P.pak"
+]
+},
+"source": "InvisibleWomanJohnCena_9999999_P",
+"category": "audio",
+"output": "InvisibleWomanJohnCena_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1050001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1050001.bnk",
+"blob": "e759917baa1a021c.bsdiff",
+"sha256": "6994ab05e1ffcb7ef0cb1fae4885d6c49ed704f5718c7944553bc42676ce654a",
+"size": 8642908
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

@@ -1,0 +1,73 @@
+{
+ "format": 2,
+ "mod": "9606",
+ "archive": "9606-24329-RedWithReflection 9606 1 2026-06-12T14-33Z KVc4D2Or9.zip",
+ "archive_sha256": "57dc55ea2f473ad5b9e68746dc8683381dfbb99b16776204f448d0a039a585e0",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "TheDarkPhoenix_Fixed_9999999_P.pak",
+  "TheDarkPhoenix_Fixed_9999999_P.ucas",
+  "TheDarkPhoenix_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "TheDarkPhoenix_9999999_P.utoc",
+     "TheDarkPhoenix_9999999_P.ucas",
+     "TheDarkPhoenix_9999999_P.pak"
+    ]
+   },
+   "source": "TheDarkPhoenix_9999999_P",
+   "category": "other",
+   "output": "TheDarkPhoenix_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Body_01_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Body_01_D.uasset",
+     "sha256": "5557a773b5595e89cb0f695e816a41b057786140c94d92e32f699965945b1fb7"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Body_01_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Body_01_D.uexp",
+     "sha256": "9b6fb093caf26149992c8edc11d4f500e33e4488b41b08529331759ba515b431"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Equip_01_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Equip_01_D.uasset",
+     "sha256": "ed86d46dc22eff40b6d2829e1e5173b2a51ce978f577198cc58fcb63f41d7c38"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Equip_01_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Equip_01_D.uexp",
+     "sha256": "bf8c9f32b012910e5aa8a1a2414edf74c2d8271127e574e1a33cc0ebf16e6335"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Head_D.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Head_D.uasset",
+     "sha256": "8e189c4f45aa82961ca7710c14ee092584a5136d3b34aa8fce0f4f8da03db691"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Head_D.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1054/1054503/Texture/T_1054503_Head_D.uexp",
+     "sha256": "3f13c452f135fd7e1e93f378acaf5d9164f11a4569d665ccb6c654e670737af1"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

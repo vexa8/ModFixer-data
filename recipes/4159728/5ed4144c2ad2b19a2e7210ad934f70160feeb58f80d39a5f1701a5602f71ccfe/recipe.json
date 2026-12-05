@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "3969",
+"archive": "3969-9671-IronmanMVCOverhallV2-3969-2-0-1754984232.rar",
+"archive_sha256": "5ed4144c2ad2b19a2e7210ad934f70160feeb58f80d39a5f1701a5602f71ccfe",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"IronmanMVCoverhallV2_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"IronmanMVCoverhallV2_9999999_P.pak"
+]
+},
+"source": "IronmanMVCoverhallV2_9999999_P",
+"category": "audio",
+"output": "IronmanMVCoverhallV2_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1034001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1034001.bnk",
+"blob": "bada7a2a831a04f4.bsdiff",
+"sha256": "3743347ab2f5cbab0cf73fba8a84f91cf18e303314db7f41b9a8765ae5eb9db7",
+"size": 14959540
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1034001.bnk",
+"blob": "8506b6b252d25acb.bsdiff",
+"sha256": "0bf6dca70c113833ca477d5d8d15678bf55621c5a36bcd99e024856acd281eca",
+"size": 27953437
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

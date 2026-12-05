@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "6523",
+"archive": "6523-21807-Peni - Kickstart My Heart (Loud)-6523-2-1778463826.zip",
+"archive_sha256": "49bfca34a552f729c3e5cfcdc9263aabbe0f5cb377c3cddf6695e13e626a8271",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"PeniParkerKickstartMyHeart_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"PeniParkerKickstartMyHeart_9999999_P.pak"
+]
+},
+"source": "PeniParkerKickstartMyHeart_9999999_P",
+"category": "audio",
+"output": "PeniParkerKickstartMyHeart_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1042001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1042001.bnk",
+"blob": "c35ae971ab52a517.bsdiff",
+"sha256": "447c7e517568c8c698a45b47c74f11a3222de73f47de43dd29c4a5691174448d",
+"size": 1415415
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

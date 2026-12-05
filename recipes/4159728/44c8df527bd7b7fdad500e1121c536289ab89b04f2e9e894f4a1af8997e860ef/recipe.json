@@ -1,0 +1,40 @@
+{
+"format": 2,
+"mod": "9293",
+"archive": "9293-23547-Sonic Trailblazer Luna with RuPaul-9293-1-1780325003.zip",
+"archive_sha256": "44c8df527bd7b7fdad500e1121c536289ab89b04f2e9e894f4a1af8997e860ef",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Sonic-Trailblazer-Luna-MVP_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Sonic-Trailblazer-Luna-MVP_9999999_P.pak"
+]
+},
+"source": "Sonic-Trailblazer-Luna-MVP_9999999_P",
+"category": "audio",
+"output": "Sonic-Trailblazer-Luna-MVP_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_display_1031313.bnk",
+"op": "same",
+"from": "Marvel/Content/WwiseAudio/bnk_display_1031313.bnk",
+"sha256": "94eac0119f103e081b537100ec11e297184a6c65d35d8fe230c41d717a95b585"
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

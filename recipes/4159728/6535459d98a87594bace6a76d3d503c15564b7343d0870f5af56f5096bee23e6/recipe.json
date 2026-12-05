@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "10887",
+"archive": "10887-28268-Ping KillSFX 10887 1 2026-07-14T03-39Z F8lWvDTt7.zip",
+"archive_sha256": "6535459d98a87594bace6a76d3d503c15564b7343d0870f5af56f5096bee23e6",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"PING_KILLSFX_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"PING_KILLSFX_9999999_P.pak"
+]
+},
+"source": "PING_KILLSFX_9999999_P",
+"category": "audio",
+"output": "PING_KILLSFX_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_ui_battle.bnk",
+"blob": "2ebe3bbd92d05a64.bsdiff",
+"sha256": "cc598855b53fe6fbafa8064dfdbd7b50dbbebd9e15904ceabf4971e9020c1039",
+"size": 12761810
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

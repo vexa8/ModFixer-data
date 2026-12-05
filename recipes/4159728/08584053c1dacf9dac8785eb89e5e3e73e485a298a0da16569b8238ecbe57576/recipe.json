@@ -1,0 +1,63 @@
+{
+"format": 2,
+"mod": "1467",
+"archive": "1467-2799-MamaCoco-1467-1-0-1738084575.zip",
+"archive_sha256": "08584053c1dacf9dac8785eb89e5e3e73e485a298a0da16569b8238ecbe57576",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"MamaCoco_Fixed_9999999_P.pak",
+"MamaCoco_Fixed_9999999_P.ucas",
+"MamaCoco_Fixed_9999999_P.utoc",
+"MamaCoco_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"MamaCoco_P.pak"
+]
+},
+"source": "MamaCoco_P",
+"category": "texture+audio",
+"output": "MamaCoco_Fixed_9999999_P",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/Marvel/VFX/Textures/Characters/1018/T_Others_26_010_D.png",
+"op": "same",
+"from": "Marvel/Content/Marvel/VFX/Textures/Characters/1018/T_Others_26_010_D.png",
+"sha256": "7175ec6ec396ce0765b2476a6d835c203303868ba288b5179b73ce8e438f8f7f"
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Textures/Characters/1018/T_Others_26_010_D.uasset",
+"op": "same",
+"from": "Marvel/Content/Marvel/VFX/Textures/Characters/1018/T_Others_26_010_D.uasset",
+"sha256": "f8f9bd737b4917b4f582aca7cb53c3225d2aa504c7e955bb2dc4f069bdcdbd2b"
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Textures/Characters/1018/T_Others_26_010_D.ubulk",
+"op": "same",
+"from": "Marvel/Content/Marvel/VFX/Textures/Characters/1018/T_Others_26_010_D.ubulk",
+"sha256": "4fe47dd2b32318b7b9d81fe4100cff0e4d6d7fdf125dd49e015db9658dd9178f"
+},
+{
+"file": "Marvel/Content/Marvel/VFX/Textures/Characters/1018/T_Others_26_010_D.uexp",
+"op": "same",
+"from": "Marvel/Content/Marvel/VFX/Textures/Characters/1018/T_Others_26_010_D.uexp",
+"sha256": "86e911a7df7bac6aa14af3dce2a1d432fbfc67e023a7638306bdffd2d67bcc9f"
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1018001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1018001.bnk",
+"blob": "401ec1ecb469fa07.bsdiff",
+"sha256": "2e718458a97b35adcccedb7297c3626de264133ee4bdb52a81cc4fe33657d0f2",
+"size": 1585243
+}
+]
+}
+}
+}

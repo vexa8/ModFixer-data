@@ -1,0 +1,50 @@
+{
+"format": 2,
+"mod": "12824",
+"archive": "12824-35038-Bayonetta The Hood (Audio) 12824 3 2026-09-16T03-30Z Qb2JNErOy.zip",
+"archive_sha256": "28a299a01012f7c3b16e163b6f24badba9f01d45443c88799d320a37394f9a12",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"BayonettaTheHoodaudio_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"BayonettaTheHoodaudio_9999999_P.pak"
+]
+},
+"source": "BayonettaTheHoodaudio_9999999_P",
+"category": "audio",
+"output": "BayonettaTheHoodaudio_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1066001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_display_breath_1066001.bnk",
+"blob": "b8bd9ae2489f4f24.bsdiff",
+"sha256": "10d754f8fe756d918b085ab560dc36e7754fb105ec08b2d53a410aafab8afc67",
+"size": 4021
+},
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1066001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1066001.bnk",
+"blob": "457a3822eeb9a009.bsdiff",
+"sha256": "a8e4aec53426ccfaf3d12549e339922b92400380a3fa502f543ba4bab0fbd890",
+"size": 52787157
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

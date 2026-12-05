@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "4920",
+"archive": "4920-12308-POWERFUL ULTIMATE - Gambit-4920-1-0-1763498710.rar",
+"archive_sha256": "7923c4ad82ac7434a0c93b2c5c9e702218e011133f600d4baac3479afa482110",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"POWERFUL_Gambit_ULTIMATE_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"POWERFUL_Gambit_ULTIMATE_P.pak"
+]
+},
+"source": "POWERFUL_Gambit_ULTIMATE_P",
+"category": "audio",
+"output": "POWERFUL_Gambit_ULTIMATE_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1058001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1058001.bnk",
+"blob": "dbdb10e2eda52531.bsdiff",
+"sha256": "5d6b8b9dbe228d055a73853cd04f0dd5b841efab7efa8d669d967b4f6f453eb2",
+"size": 1550603
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

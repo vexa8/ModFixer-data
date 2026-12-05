@@ -1,0 +1,69 @@
+{
+ "format": 2,
+ "mod": "7549",
+ "archive": "7549-19393-ReMesh-7549-1-1774784142.zip",
+ "archive_sha256": "50b412e0f3947387ae167e3afdb91e228a2e6f9d0fef3a5b7d08d814852aeddc",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "DaringDuoReMeshHoD_Fixed_9999999_P.pak",
+  "DaringDuoReMeshHoD_Fixed_9999999_P.ucas",
+  "DaringDuoReMeshHoD_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "ReMesh\\DaringDuoReMeshHoD_9999999_P.utoc",
+     "ReMesh\\DaringDuoReMeshHoD_9999999_P.ucas",
+     "ReMesh\\DaringDuoReMeshHoD_9999999_P.pak"
+    ]
+   },
+   "source": "DaringDuoReMeshHoD_9999999_P",
+   "category": "other",
+   "output": "DaringDuoReMeshHoD_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025304/Meshes/10250/SK_10250_1025304.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025304/Meshes/10250/SK_10250_1025304.uasset",
+     "blob": "c729f867b6000d2d.bsdiff",
+     "sha256": "a6b69f1f8f1ef9515a823660012683aa12ffc74675185ac149ddfe9ead70f9a5",
+     "size": 12787
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025304/Meshes/10250/SK_10250_1025304.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025304/Meshes/10250/SK_10250_1025304.uexp",
+     "blob": "1be5159697cccb09.bsdiff",
+     "sha256": "7d4896518be5bbf8ab78f7577ffd41ca6ab297b912577210650bd3f7eae3402c",
+     "size": 4730361
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025304/Meshes/10250/SK_10250_1025304_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025304/Meshes/10250/SK_10250_1025304_Lobby.uasset",
+     "blob": "2fc7b91f8c79f21c.bsdiff",
+     "sha256": "b7a982ecf59a9ec893590dca487aefe75eab606a4eec18e0daf5d0ba5709f5f7",
+     "size": 22516
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1025/1025304/Meshes/10250/SK_10250_1025304_Lobby.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1025/1025304/Meshes/10250/SK_10250_1025304_Lobby.uexp",
+     "blob": "7b2c9845facd728a.bsdiff",
+     "sha256": "2191590f5d9ab55544a06b9c3c34e04bbc20818d00b0d2e35fb01d6793f37b52",
+     "size": 4924148
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

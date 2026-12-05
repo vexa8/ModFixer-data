@@ -1,0 +1,65 @@
+{
+ "format": 2,
+ "mod": "10708",
+ "archive": "10708-33507-Jubi Jacket Removal(Fixed) 10708 3 2026-09-05T20-21Z 6WwSE9mRy.zip",
+ "archive_sha256": "3eb9c0edd26b7bae27e8ecf863ffc8e4fa1738f12231acadad233d7233ea6b20",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "Jubi_Jacket_Removal_Updated_Fixed_9999999_P.pak",
+  "Jubi_Jacket_Removal_Updated_Fixed_9999999_P.ucas",
+  "Jubi_Jacket_Removal_Updated_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Jubi Jacket Removal\\Jubi_Jacket_Removal_Updated_9999999_P.utoc",
+     "Jubi Jacket Removal\\Jubi_Jacket_Removal_Updated_9999999_P.ucas",
+     "Jubi Jacket Removal\\Jubi_Jacket_Removal_Updated_9999999_P.pak"
+    ]
+   },
+   "source": "Jubi_Jacket_Removal_Updated_9999999_P",
+   "category": "mesh",
+   "output": "Jubi_Jacket_Removal_Updated_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001.uasset",
+     "blob": "4ff340667d6bc0bf.bsdiff",
+     "sha256": "7179dd5f52706fb05ce11adcdfbcc0c506979243a1e4045b0677ff14b27a1353",
+     "size": 22673
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001.uexp",
+     "sha256": "feee8fbd1653ec99e057ef61a6db11591899e5832f4ff33c80575dfbfd4c30f6"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001_Lobby.uasset",
+     "blob": "4e2789e95812da3f.bsdiff",
+     "sha256": "d14660b89d6fcacfc20e826cf3bde6bd63e9a42bebf77ad6cc9d0d46964d0f2a",
+     "size": 31701
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1064/1064001/Meshes/SK_1064_1064001_Lobby.uexp",
+     "sha256": "711f3397e41443a4501472e3d52879492c24eabe3c5bd1ae690e7fd48bc91baa"
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

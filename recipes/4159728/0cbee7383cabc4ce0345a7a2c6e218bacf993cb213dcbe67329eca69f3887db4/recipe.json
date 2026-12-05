@@ -1,0 +1,143 @@
+{
+ "format": 2,
+ "mod": "4055",
+ "archive": "4055-9861-PEKKA Thor-4055-1-0-1755556129.rar",
+ "archive_sha256": "0cbee7383cabc4ce0345a7a2c6e218bacf993cb213dcbe67329eca69f3887db4",
+ "game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+ "pipeline": "2026-11-24-L44b",
+ "global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+ "outputs": [
+  "Pekka_Thor_Fixed_9999999_P.pak",
+  "Pekka_Thor_Fixed_9999999_P.ucas",
+  "Pekka_Thor_Fixed_9999999_P.utoc"
+ ],
+ "variants": {
+  "v0": {
+   "unpack": {
+    "Kind": "iostore",
+    "Files": [
+     "Pekka_Thor_9999999_P.utoc",
+     "Pekka_Thor_9999999_P.ucas",
+     "Pekka_Thor_9999999_P.pak"
+    ]
+   },
+   "source": "Pekka_Thor_9999999_P",
+   "category": "texture+mesh+material",
+   "output": "Pekka_Thor_Fixed_9999999_P",
+   "status": "ok",
+   "files": [
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Materials/PEKKA_Inst.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Materials/PEKKA_Inst.uasset",
+     "blob": "02d96be43a5fdabb.bsdiff",
+     "sha256": "347f3f0e511656b60ca2671d7484b3c19b82c589f59609b8023d171ec0f376fb",
+     "size": 2383
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Materials/PEKKA_Inst.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Materials/PEKKA_Inst.uexp",
+     "sha256": "3ff5657c35eb80c3dede207fc49a0134ed03a7e229bcfb8bf1bf35aecdf27346"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001.uasset",
+     "blob": "f3ed272bc498dbf8.bsdiff",
+     "sha256": "e33d07a8fa771f3168794d55847c135432ac5803640673fdd7d603c9a1e61475",
+     "size": 12905
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001.uexp",
+     "sha256": "251803ee648f6c5af1f227b1ccc98768b2d71a241a3464ed781f3d215a3ec364"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001_Lobby.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001_Lobby.uasset",
+     "blob": "967b3b999e3a1f95.bsdiff",
+     "sha256": "ba6c165f7cc6582a5c8551d4d66c0e9af74ac59645c8e5201033b6bb00e3408f",
+     "size": 12963
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001_Lobby.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Meshes/SK_1039_1039001_Lobby.uexp",
+     "sha256": "251803ee648f6c5af1f227b1ccc98768b2d71a241a3464ed781f3d215a3ec364"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABody_Metallic_Notcolored.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABody_Metallic_Notcolored.uasset",
+     "sha256": "fff13271e6dae7bba8065c7ae38870d3b99a316831de98205e76f3575165093b"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABody_Metallic_Notcolored.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABody_Metallic_Notcolored.uexp",
+     "sha256": "7fe7280eb64c48100e1fcd2766133eaa9ac0e5468e54a83f838677ade02e7ecd"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABody_Roughness.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABody_Roughness.uasset",
+     "sha256": "2df02ed86be7c654ced57ccbfa8cf027e3d0c9012aca7c17999c21b30493c755"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABody_Roughness.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABody_Roughness.uexp",
+     "sha256": "fec9db4b8c31743f086d316337d5d839f3491a25245b9eee2cc7daa48a94cf8b"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABodyC1_002.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABodyC1_002.uasset",
+     "sha256": "442c402fd3b159ea1633a791cab4fbbc26a84f6cb51903d33a70a8a536e08842"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABodyC1_002.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABodyC1_002.uexp",
+     "sha256": "214b742070f9209e0240116176136d823a26c88720ad5ca2bf652c8b699cf178"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABodyN_002.uasset",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABodyN_002.uasset",
+     "sha256": "5cb9a94806ca3c45abb0a01b50750cdb3373ca0d85e56ca5143a0a4257270408"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABodyN_002.uexp",
+     "op": "same",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Texture/PEKKABodyN_002.uexp",
+     "sha256": "d53490cd63d19f9a202218ceb1623ae8e46858551636b04e7fe3196df726faf6"
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Hammer/Meshes/SK_WP_1039001_Hammer.uasset",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Hammer/Meshes/SK_WP_1039001_Hammer.uasset",
+     "blob": "44c14bdce96f69ef.bsdiff",
+     "sha256": "b76383d6926af1342d4d492672200330c43b86794342bc7e6d76d2b22b4f925a",
+     "size": 4288
+    },
+    {
+     "file": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Hammer/Meshes/SK_WP_1039001_Hammer.uexp",
+     "op": "patch",
+     "from": "Marvel/Content/Marvel/Characters/1039/1039001/Weapons/Hammer/Meshes/SK_WP_1039001_Hammer.uexp",
+     "blob": "c23d73f843e2782c.bsdiff",
+     "sha256": "17980dc9336d55f042b95ba3569e99bdf75cf246e1eaa514718632e0626f34e1",
+     "size": 20861
+    }
+   ]
+  }
+ },
+ "rekeyed_from": {
+  "build": "4117081",
+  "global_utoc_sha256": "d94b79021ee105ff3ca7d01b0a02b42ffbb08dc979e984929fe9b9c6025a8192",
+  "game_build": "5.3.2-4117081+++depot_marvel+S11.0_release-Marvel.usmap"
+ }
+}

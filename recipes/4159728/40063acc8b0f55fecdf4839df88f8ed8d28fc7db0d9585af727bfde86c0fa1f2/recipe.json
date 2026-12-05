@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "3635",
+"archive": "3635-8809-POWERFUL You Are Nothing - Phoenix ULTIMATE-3635-2-0-1752328246.rar",
+"archive_sha256": "40063acc8b0f55fecdf4839df88f8ed8d28fc7db0d9585af727bfde86c0fa1f2",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"POWERFUL_Phoenix_ULTIMATE_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"POWERFUL_Phoenix_ULTIMATE_9999999_P.pak"
+]
+},
+"source": "POWERFUL_Phoenix_ULTIMATE_9999999_P",
+"category": "audio",
+"output": "POWERFUL_Phoenix_ULTIMATE_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1054001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1054001.bnk",
+"blob": "99e7911382d74b21.bsdiff",
+"sha256": "a8dea450c56ae9962ca0bff112fd0e92fe68dbd3c2b4b91f6dc0f1ffb0d278c0",
+"size": 1876905
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

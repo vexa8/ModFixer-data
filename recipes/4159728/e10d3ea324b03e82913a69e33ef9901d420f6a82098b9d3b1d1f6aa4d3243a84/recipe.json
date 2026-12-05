@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "8833",
+"archive": "8833-22583-DeadpoolPink-8833-3-1779334378.zip",
+"archive_sha256": "e10d3ea324b03e82913a69e33ef9901d420f6a82098b9d3b1d1f6aa4d3243a84",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"DeadpoolLikeMeWnk_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DeadpoolLikeMeWnk_9999999_P.pak"
+]
+},
+"source": "DeadpoolLikeMeWnk_9999999_P",
+"category": "audio",
+"output": "DeadpoolLikeMeWnk_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/bnk_sfx_1057001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/bnk_sfx_1057001.bnk",
+"blob": "f808683ccb76468e.bsdiff",
+"sha256": "a64a68fa6725092d1f593c3a30d38d36548e5f9d9f819b6f9f9e9912af1b07bd",
+"size": 28834537
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

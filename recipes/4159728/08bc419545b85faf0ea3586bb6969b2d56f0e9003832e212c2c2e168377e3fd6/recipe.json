@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "9166",
+"archive": "9166-32479-Spider-Gwen 9166 4 2026-08-24T15-56Z L6P1oz4ia.rar",
+"archive_sha256": "08bc419545b85faf0ea3586bb6969b2d56f0e9003832e212c2c2e168377e3fd6",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"SpiderGwenVOS9_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"SpiderGwenVOS9_9999999_P.pak"
+]
+},
+"source": "SpiderGwenVOS9_9999999_P",
+"category": "audio",
+"output": "SpiderGwenVOS9_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1036001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1036001.bnk",
+"blob": "e9ae28167fac74ec.bsdiff",
+"sha256": "2648bfcf82c3e3e23325860a46972fa4397f53939f94561546a42211007dd236",
+"size": 159654632
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

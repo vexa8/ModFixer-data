@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "726",
+"archive": "726-1172-Symbiote Spider-Man Ult VO-726-1-0-1735952927.zip",
+"archive_sha256": "d34aeb36e30d80b2b7f01c7f604b105ad3b83b24fc300c82c54aac1d6563422d",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"SymbioteSpidermanULTVO_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"SymbioteSpidermanULTVO_P\\SymbioteSpidermanULTVO_P.pak"
+]
+},
+"source": "SymbioteSpidermanULTVO_P",
+"category": "audio",
+"output": "SymbioteSpidermanULTVO_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1036001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1036001.bnk",
+"blob": "e9ae28167fac74ec.bsdiff",
+"sha256": "e4e125b64e365c1116196cd39a353919841f6556c8d7ff208e87c6ccc689a6a1",
+"size": 1927151
+}
+]
+}
+}
+}

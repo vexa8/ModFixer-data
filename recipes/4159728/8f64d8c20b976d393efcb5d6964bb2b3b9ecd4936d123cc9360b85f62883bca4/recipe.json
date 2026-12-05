@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "2058",
+"archive": "2058-7695-HAWK TUAH - Jeff's Spit After Ultimate-2058-3-0-1748098605.rar",
+"archive_sha256": "8f64d8c20b976d393efcb5d6964bb2b3b9ecd4936d123cc9360b85f62883bca4",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"Hawk_Tuah_JEFF_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"Hawk_Tuah_JEFF_9999999_P.pak"
+]
+},
+"source": "Hawk_Tuah_JEFF_9999999_P",
+"category": "audio",
+"output": "Hawk_Tuah_JEFF_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/bnk_sfx_1047001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/bnk_sfx_1047001.bnk",
+"blob": "8211d2122e78a8bb.bsdiff",
+"sha256": "108a408d90e8bc9b54314b4e70fba564408e80fb571d9bb3cd9f8fb526388693",
+"size": 9176641
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

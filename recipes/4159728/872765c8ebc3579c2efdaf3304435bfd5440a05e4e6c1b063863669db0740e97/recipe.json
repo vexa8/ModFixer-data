@@ -1,0 +1,36 @@
+{
+"format": 2,
+"mod": "200",
+"archive": "200-387-Live and Learn Chorus Loud-200-1-0-0-1734987398.zip",
+"archive_sha256": "872765c8ebc3579c2efdaf3304435bfd5440a05e4e6c1b063863669db0740e97",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"LiveAndLearnChorusLoud_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"LiveAndLearnChorusLoud.pak"
+]
+},
+"source": "LiveAndLearnChorusLoud",
+"category": "audio",
+"output": "LiveAndLearnChorusLoud_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/bnk_sfx_1031001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/bnk_sfx_1031001.bnk",
+"blob": "1143b8b7ec1c2011.bsdiff",
+"sha256": "86a83729759c19ced354565db69ed7599d0b8bcb715dae20917a37185acc35ba",
+"size": 10115935
+}
+]
+}
+}
+}

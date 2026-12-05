@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "7979",
+"archive": "7979-20621-McuUlt 9999999 P-7979-1-1776615506.rar",
+"archive_sha256": "4ca3aec0b1679e2ad84ef7d296aff07f7f894e6e3183b81ce38a8d82194d11b0",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"McuUlt_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"McuUlt_9999999_P.pak"
+]
+},
+"source": "McuUlt_9999999_P",
+"category": "audio",
+"output": "McuUlt_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1018001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WwiseAudio/English(US)/bnk_vo_1018001.bnk",
+"blob": "401ec1ecb469fa07.bsdiff",
+"sha256": "bec9dd1e3842986fd3d7ddbbc10318100a730de1f3844b2930cd88036c4dfa32",
+"size": 2884235
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}

@@ -1,0 +1,42 @@
+{
+"format": 2,
+"mod": "578",
+"archive": "578-7716-PLANETARY DEVASTATION - Magneto ULT-578-3-5-1748100422.rar",
+"archive_sha256": "01343aeecba028d138601fa972b4f3b5eb544ef8833958664f5f13d6b0384890",
+"game_build": "5.3.2-4159728+++depot_marvel+S11.0_release-Marvel.usmap",
+"pipeline": "2026-11-24-L44b",
+"global_utoc_sha256": "997138c75ccd6ef50e645df850748612512ef5c65678f52d70e04bbb7f2c742f",
+"outputs": [
+"DevastationMagnULT_Fixed_Files_9999999_P.pak"
+],
+"variants": {
+"v0": {
+"unpack": {
+"Kind": "legacy_pak",
+"Files": [
+"DevastationMagnULT_9999999_P.pak"
+]
+},
+"source": "DevastationMagnULT_9999999_P",
+"category": "audio",
+"output": "DevastationMagnULT_Fixed_Files_9999999_P.pak",
+"status": "ok",
+"files": [
+{
+"file": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1037001.bnk",
+"op": "patch",
+"from": "Marvel/Content/WWiseAudio/English(US)/bnk_vo_1037001.bnk",
+"blob": "14b9e0bace4cbb94.bsdiff",
+"sha256": "8672eef075d634f0595f5c9be289133968e2f9f6dc46c34475352a461da70f2e",
+"size": 2743650
+},
+{
+"file": "patched_files",
+"op": "same",
+"from": "patched_files",
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
+]
+}
+}
+}
